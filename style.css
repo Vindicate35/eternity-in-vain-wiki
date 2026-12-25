@@ -438,3 +438,44 @@ h1, h2, h3, .section-title, .tagline, .meta-line {
   margin: -22px -22px 16px -22px;
   height: 195px;
 }
+
+/* === v3: Buyuk Logo + Studio Ikonu + Tam Oyun Fontu === */
+body, button, input, select, textarea,
+.era-btn, .tab, .pill, .btn, .search-box,
+.spoiler-control, .spoiler-control select, .studio-badge {
+  font-family: "Alegreya", Georgia, serif !important;
+}
+
+h1, h2, h3, .section-title, .brand h1, .hero h2, .card h3 {
+  font-family: "Cormorant Garamond", Georgia, serif !important;
+}
+
+.brand-logo {
+  height: 84px !important;
+  width: auto;
+}
+
+.studio-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+}
+
+.studio-icon {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid var(--accent);
+  vertical-align: middle;
+}
+
+.footer-brand {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}

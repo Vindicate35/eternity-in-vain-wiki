@@ -74,7 +74,6 @@ function renderOverview() {
       ${stats.map(s => wrapCard(`stat-${s.id}`, s.color, 0, `
         <div class="stat-head"><img class="stat-icon" src="assets/img/icon_${esc(s.id)}.webp" alt="${esc(s.name)}" loading="lazy" /><h3>${esc(s.name)}</h3></div>
         <div class="meta-line">Başlangıç: ${s.start}/100 • Eşik: ${esc(s.danger)}</div>
-        <div class="stat-meter"><span style="width:${s.start}%;background:${esc(s.color)}"></span></div>
         <p>${esc(s.desc)}</p>
       `)).join("") || `<div class="empty-state">Aramaya uygun gösterge bulunamadı.</div>`}
     </div>
