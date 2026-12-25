@@ -1,0 +1,569 @@
+{
+  "meta": {
+    "title": "Eternity in Vain",
+    "subtitle": "Corvina Evren Kodeksi",
+    "studio": "Pale Lantern Studios",
+    "version": "v0.5.0 Playtest",
+    "updated": "2026-12-25",
+    "tagline_1026": "Kızıl Hafta • Meşale, kan ve kırılmamış mühürlerin Corvina'sı.",
+    "tagline_2026": "Örtü Altı • Yağmur, neon ve bin yıllık sırların Corvina'sı.",
+    "summary": "Dört türün (insan, vampir, kurtadam, cadı) kanıyla dövülen Kızıl Relik kırıldığında, Zaman Yankısı Soyu'nun son üyesi Aras'ın bilinci bin yıl geriye — 1026 Corvina'sına — savrulur. Önünde yalnızca yedi gece vardır."
+  },
+  "spoiler_levels": [
+    {
+      "id": 0,
+      "label": "Önsöz & Temel (Güvenli)",
+      "desc": "İlk kez oynayanlar için sıfır spoiler."
+    },
+    {
+      "id": 1,
+      "label": "Perde I: Gece 1–3",
+      "desc": "1026 ilk karşılaşmaları ve Kızıl Kuruluş Balosu."
+    },
+    {
+      "id": 2,
+      "label": "Perde I: Gece 4–7",
+      "desc": "Dış bölgeler, baskın ve Perde I finali."
+    }
+  ],
+  "time_slots": [
+    {
+      "id": "dusk",
+      "name": "Alacakaranlık",
+      "desc": "Gecenin açılışı; şehir henüz ayaktadır."
+    },
+    {
+      "id": "midnight",
+      "name": "Gece Yarısı",
+      "desc": "Sarnıç Çarşısı / Neon Altgeçit ve Demir Sürü sınırı açılır."
+    },
+    {
+      "id": "late_night",
+      "name": "Gece Geç Saat",
+      "desc": "Sokaklar boşalır; gizli görüşmeler derinleşir."
+    },
+    {
+      "id": "deep_night",
+      "name": "Derin Gece",
+      "desc": "Yalnızca doğaüstü güçlerin hüküm sürdüğü saatler (Kronikçi Kulesi / Şehir Gazetesi hariç)."
+    },
+    {
+      "id": "pre_dawn",
+      "name": "Şafak Öncesi",
+      "desc": "Uyarı dilimi! Güneş doğmadan Taş Mahzen / Sığınak'a dönülmezse ölümcül risk."
+    }
+  ],
+  "stats": [
+    {
+      "id": "blood",
+      "name": "Kan",
+      "color": "#D93848",
+      "start": 70,
+      "danger": "25 ve altı (Kan Humması / Açlık riski)",
+      "desc": "Vampir güçlerinin ve hayatta kalmanın temel kaynağı. Çok düşerse açlık krizi tetiklenir; sıfırlanırsa canavar kontrolü ele alır."
+    },
+    {
+      "id": "humanity",
+      "name": "İnsanlık",
+      "color": "#E8C682",
+      "start": 80,
+      "danger": "25 altı (Karanlık eğilim & yozlaşma)",
+      "desc": "Ölümlü vicdanın ve öz kontrolün. Düşük İnsanlık daha acımasız, karanlık diyalogların ve yozlaşma yollarının kapısını açar."
+    },
+    {
+      "id": "veil",
+      "name": "Örtü",
+      "color": "#9E8CE8",
+      "start": 100,
+      "danger": "25 altı kritik • 0 = Konsey infazı",
+      "desc": "Gece dünyasının ölümlülerden gizli kalmasını sağlayan Gece Konseyi yasası. Örtü çökerse Avcılar ve Konsey baskısı infaza kadar gider."
+    },
+    {
+      "id": "strain",
+      "name": "Aşınma",
+      "color": "#5CD6FF",
+      "start": 10,
+      "danger": "Ters çalışır! 50 ve üstü uyarı • 100 = Paradoks",
+      "desc": "Zaman yankısının zihnine ve bedene bindirdiği yük. Diğer çubukların aksine yükseldikçe tehlikelidir; 100'e ulaşırsa on asır tek saniyede çöker."
+    }
+  ],
+  "factions": [
+    {
+      "id": "vampires",
+      "color": "#D93848",
+      "spoiler": 0,
+      "name_1026": "Kurucu Meclis",
+      "name_2026": "Gece Konseyi",
+      "leader": "Valeria (ve 2026'da Roderik'in baskıcı kanadı)",
+      "hub_1026": "Kadife Konak",
+      "hub_2026": "Kadife Mahzen",
+      "desc_1026": "Üç Kapı Surları içindeki Kadife Konak'ta toplanan vampir aristokrasisi. Tüzük oylaması ve taht dengeleriyle şehrin geleceğini şekillendirir.",
+      "desc_2026": "Örtü yasasını demir yumrukla koruyan yönetici vampir konseyi. 1340–1890 Suskunluk Tasfiyesi ile Zaman Yankısı Soyu'nu arşivlerden sildi."
+    },
+    {
+      "id": "shadow_weave",
+      "color": "#A569BD",
+      "spoiler": 0,
+      "name_1026": "Sarnıç Çarşısı",
+      "name_2026": "Gölge Örüsü Ağı",
+      "leader": "Nyx (Ozan'ın desteğiyle)",
+      "hub_1026": "Sarnıç Çarşısı",
+      "hub_2026": "Neon Altgeçit",
+      "desc_1026": "Bin Sütun Sarnıcı'nda meşale ışığında dönen yeraltı bilgi pazarı. Gece yarısından önce kimse ağzını açmaz.",
+      "desc_2026": "Kameraların kör noktalarında çalışan fısıltı ve istihbarat ağı. Şehirdeki her baskını ve sırrı ilk duyanlar arasındadır."
+    },
+    {
+      "id": "werewolves",
+      "color": "#B0724A",
+      "spoiler": 0,
+      "name_1026": "Demir Sürü",
+      "name_2026": "Demir Sürü",
+      "leader": "Kaira",
+      "hub_1026": "Eski Tersane",
+      "hub_2026": "Demir Rıhtım",
+      "desc_1026": "Sis Limanı sınırını koruyan gururlu kurtadam sürüsü. Davetsiz vampirler sınırda hoş karşılanmaz.",
+      "desc_2026": "Liman Hattı'nda konuşlu kurtadam topluluğu. 1026'dan beri süren gerilimin ve Kızıl Relik'in izini taşır."
+    },
+    {
+      "id": "hunters",
+      "color": "#D4A017",
+      "spoiler": 0,
+      "name_1026": "Şafak Gözcüleri",
+      "name_2026": "Şafak Gözcüleri",
+      "leader": "Başgözcü (kâtip-avcı: Defne)",
+      "hub_1026": "Kronikçi Kulesi",
+      "hub_2026": "Şehir Gazetesi (arşiv izleri)",
+      "desc_1026": "Surlar Meydanı'ndaki Kronikçi Kulesi'nden geceyi gözetleyen kayıtçılar ve gümüş silahlı avcı tarikatı.",
+      "desc_2026": "Eski arşivleri ve söylenceleri yüzyıllar sonra hâlâ izleyen gözcüler. Selin'in araştırmaları bu arşivlere uzanır."
+    },
+    {
+      "id": "occult",
+      "color": "#2ECC71",
+      "spoiler": 2,
+      "name_1026": "Kadim Çember",
+      "name_2026": "Kadim Çember",
+      "leader": "Mirela (Elçi)",
+      "hub_1026": "Zümrüt Hane",
+      "hub_2026": "Zümrüt Galeri",
+      "desc_1026": "Doğu kervan yolundaki taş simya konağında faaliyet gösteren simyacı ve cadı topluluğu.",
+      "desc_2026": "Dışarıdan seçkin bir antika ve mücevher galerisi; alt katında okült arşiv saklanır."
+    }
+  ],
+  "locations": [
+    {
+      "id": "haven",
+      "faction": null,
+      "spoiler": 0,
+      "slots": [
+        "Alacakaranlık",
+        "Gece Yarısı",
+        "Gece Geç Saat",
+        "Derin Gece",
+        "Şafak Öncesi"
+      ],
+      "unlock": "Başlangıçtan itibaren açık",
+      "era_1026": {
+        "name": "Taş Mahzen",
+        "district": "Taş Mahzen Hanı Altı",
+        "desc": "Hanın altındaki kayalık mahzen. Güneş doğmadan dönmen gereken tek güvenli yer."
+      },
+      "era_2026": {
+        "name": "Sığınak",
+        "district": "Eski Apartman",
+        "desc": "Güneş doğmadan dönmen gereken güvenli dairen."
+      }
+    },
+    {
+      "id": "velvet_crypt",
+      "faction": "vampires",
+      "spoiler": 0,
+      "slots": [
+        "Alacakaranlık",
+        "Gece Yarısı",
+        "Gece Geç Saat",
+        "Derin Gece",
+        "Şafak Öncesi"
+      ],
+      "unlock": "Başlangıçtan itibaren açık",
+      "era_1026": {
+        "name": "Kadife Konak",
+        "district": "Üç Kapı Surları İçi",
+        "desc": "Valeria'nın Venedik esintili konağı. Kurucu Meclis burada toplanıyor."
+      },
+      "era_2026": {
+        "name": "Kadife Mahzen",
+        "district": "Finans Merkezi",
+        "desc": "Valeria'nın lüks gece kulübü. Vampir siyasetinin kalbi."
+      }
+    },
+    {
+      "id": "neon_underpass",
+      "faction": "shadow_weave",
+      "spoiler": 0,
+      "slots": [
+        "Gece Yarısı",
+        "Gece Geç Saat",
+        "Derin Gece",
+        "Şafak Öncesi"
+      ],
+      "unlock": "Gece yarısından itibaren açık",
+      "era_1026": {
+        "name": "Sarnıç Çarşısı",
+        "district": "Bin Sütun Sarnıcı",
+        "desc": "Nyx'in meşale ışığında kurduğu bilgi pazarı. Gece yarısından önce kimse konuşmaz."
+      },
+      "era_2026": {
+        "name": "Neon Altgeçit",
+        "district": "Arka Sokaklar",
+        "desc": "Nyx'in bilgi ağı. Gece yarısından önce kimse konuşmaz."
+      }
+    },
+    {
+      "id": "city_gazette",
+      "faction": "hunters",
+      "spoiler": 0,
+      "slots": [
+        "Alacakaranlık",
+        "Gece Yarısı",
+        "Gece Geç Saat"
+      ],
+      "unlock": "İnsan çalışma düzeni nedeniyle Derin Gece ve Şafak Öncesi kapalı",
+      "era_1026": {
+        "name": "Kronikçi Kulesi",
+        "district": "Surlar Meydanı",
+        "desc": "Şafak Gözcüleri'nin arşiv ve gözcü kulesi. Defne geç saatlere kadar kayıt tutar."
+      },
+      "era_2026": {
+        "name": "Şehir Gazetesi",
+        "district": "Merkez Meydan",
+        "desc": "Selin'in geç saatlere kadar çalıştığı haber ve araştırma bürosu."
+      }
+    },
+    {
+      "id": "iron_docks",
+      "faction": "werewolves",
+      "spoiler": 2,
+      "slots": [
+        "Gece Yarısı",
+        "Gece Geç Saat",
+        "Derin Gece",
+        "Şafak Öncesi"
+      ],
+      "unlock": "Perde I ilerleyişinde (Sis Limanı açıldığında) erişilir",
+      "era_1026": {
+        "name": "Eski Tersane",
+        "district": "Sis Limanı",
+        "desc": "Sis Limanı'nın terk edilmiş tersanesi. Demir Sürü'nün sınırı; davetsiz vampirler hoş karşılanmaz."
+      },
+      "era_2026": {
+        "name": "Demir Rıhtım",
+        "district": "Liman Hattı",
+        "desc": "Demir Sürü'nün sınır bölgesi. Davetsiz vampirler hoş karşılanmaz."
+      }
+    },
+    {
+      "id": "emerald_sanctum",
+      "faction": "occult",
+      "spoiler": 2,
+      "slots": [
+        "Alacakaranlık",
+        "Gece Yarısı",
+        "Gece Geç Saat",
+        "Derin Gece"
+      ],
+      "unlock": "Perde I ilerleyişinde Ozan'ın rehberliğiyle açılır",
+      "era_1026": {
+        "name": "Zümrüt Hane",
+        "district": "Doğu Kervansarayı",
+        "desc": "Doğu kervan yolunun taş simya konağı. Kadim Çember'in elçisi Mirela burada konaklıyor."
+      },
+      "era_2026": {
+        "name": "Zümrüt Galeri",
+        "district": "Eski Şehir Antikacılar",
+        "desc": "Dışarıdan seçkin bir antika ve mücevher galerisi; alt katında Kadim Çember'in okült arşivi bulunur."
+      }
+    }
+  ],
+  "characters": [
+    {
+      "id": "aras",
+      "name": "Aras",
+      "color": "#ECE4D8",
+      "faction": "Zaman Yankısı Soyu",
+      "spoiler": 0,
+      "title_1026": "Zaman Yolcusu (Son Yankı)",
+      "title_2026": "Zaman Yankısı'nın Son Üyesi",
+      "appearance": "Siyah dağınık saçlı, keskin bakışlı, uzun koyu palto / gotik takım giyen genç erkek vampir. Sağ avucunda buz mavisi parlayan zaman çatlağı izi bulunur.",
+      "bio_1026": "2026 infazından sonra Kızıl Relik kırılırken bilinci bin yıl geriye savrulur. Önündeki yedi gecede ittifakları yeniden kurmaya çalışır.",
+      "bio_2026": "Suskunluk Tasfiyesi'nden sağ kalan son kişi. Yıllarca tarafsız kalmaya çalışsa da Kızıl Relik ve Selin'in araştırması onu fırtınanın merkezine çeker."
+    },
+    {
+      "id": "valeria",
+      "name": "Valeria",
+      "color": "#D93848",
+      "faction": "vampires",
+      "spoiler": 0,
+      "title_1026": "Kadife Konak'ın Hanımı",
+      "title_2026": "Kızıl Taç Hükümdarı",
+      "appearance": "Uzun koyu dalgalı saçlı, belirgin kırmızı gözlü, bordo-altın işlemeli gotik elbiseler giyen asil vampir leydisi. Baloda kırmızı-altın maske takar.",
+      "bio_1026": "Genç ama keskin zekâlı siyasetçi. Kurucu Meclis içindeki güç savaşında her hamlesini satranç tahtası gibi planlar.",
+      "bio_2026": "Kadife Mahzen'in ve vampir siyasetinin kalbindeki güç figürü. Kadife Defter ve kan sözleşmeleri üzerinden hükmeder."
+    },
+    {
+      "id": "nyx",
+      "name": "Nyx",
+      "color": "#A569BD",
+      "faction": "shadow_weave",
+      "spoiler": 0,
+      "title_1026": "Sarnıç Çarşısı'nın Yöneticisi",
+      "title_2026": "Gölge Örüsü Lideri",
+      "appearance": "Koyu mor-siyah kısa saçlı, belirgin mor gözlü, siyah-mor dantelli kıyafetler giyen keskin zekâlı vampir. Baloda siyah-gümüş maske takar.",
+      "bio_1026": "Bin Sütun Sarnıcı'nın gölgelerinde fısıltıları ve sırları yönetir; bilgiyi altına ve sadakate tercih eder.",
+      "bio_2026": "Neon Altgeçit'teki istihbarat ağının başında. Aras'a ilk uyarıları ulaştıran gölge dost."
+    },
+    {
+      "id": "defne_selin",
+      "name": "Defne / Selin",
+      "color": "#D4A017",
+      "faction": "hunters",
+      "spoiler": 0,
+      "title_1026": "Defne — Kronikçi Kulesi Kâtibi & Avcı",
+      "title_2026": "Selin — Şehir Gazetesi Muhabiri",
+      "appearance": "Açık kahverengi / altın tonlu saçlı, keskin bakışlı genç kadın. 1026'da deri ciltli not defteri ve gümüş hançer taşır.",
+      "bio_1026": "Şafak Gözcüleri arşivinde geç saatlere kadar kayıt tutan zeki kâtip ve avcı. Ataları üzerinden bin yıllık izin başlangıcıdır.",
+      "bio_2026": "Defne'nin torunu ve Aras'ın gece dünyası dışındaki tek insan bağı. Şafak Gözcüleri arşivlerini kurcalayarak Kızıl Relik'in izine ulaşır."
+    },
+    {
+      "id": "kaira",
+      "name": "Kaira",
+      "color": "#B0724A",
+      "faction": "werewolves",
+      "spoiler": 0,
+      "title_1026": "Demir Sürü Lideri",
+      "title_2026": "Demir Sürü Lideri",
+      "appearance": "Güçlü yapılı, bronz / kızıl tonlu saçlı, vahşi ve gururlu kadın kurtadam lideri.",
+      "bio_1026": "Sis Limanı'ndaki Eski Tersane'de sürüsünü ayakta tutar; vampirlerin sözlerine değil, eylemlerine bakar.",
+      "bio_2026": "Demir Rıhtım hattında sürüsünün başındadır. Kızıl Relik'in kurtadamların dolunay bağını zehirlediğini unutmaz."
+    },
+    {
+      "id": "mirela",
+      "name": "Mirela",
+      "color": "#2ECC71",
+      "faction": "occult",
+      "spoiler": 2,
+      "title_1026": "Kadim Çember Elçisi",
+      "title_2026": "Zümrüt Galeri Muhafızı",
+      "appearance": "Zümrüt yeşili cüppeli, gizemli ve bilge kadın simyacı / cadı.",
+      "bio_1026": "Doğu Kervansarayı'ndaki Zümrüt Hane'de simya ve kadim mühür dengelerini gözetir.",
+      "bio_2026": "Zümrüt Galeri'nin altındaki okült arşivi yönetir."
+    },
+    {
+      "id": "ozan",
+      "name": "Ozan",
+      "color": "#D9A86C",
+      "faction": "shadow_weave",
+      "spoiler": 0,
+      "title_1026": "Rehber & Bilgi Taciri",
+      "title_2026": "Ölümlü Bilgi Taciri",
+      "appearance": "Sıcak gülümsemeli, esprili, koyu palto giyen ölümlü dost.",
+      "bio_1026": "Şehrin gizli yollarını ve dış bölgelere giden kervan bağlantılarını bilen güvenilir müttefik.",
+      "bio_2026": "Aras'ın gölge dünyasındaki insan bağlantısı; her kapının ardındaki fısıltıyı bilir."
+    },
+    {
+      "id": "boran",
+      "name": "Boran",
+      "color": "#8FA4B8",
+      "faction": "vampires",
+      "spoiler": 0,
+      "title_1026": "Dürüst Savaşçı",
+      "title_2026": "Konsey Güvenlik Komutanı",
+      "appearance": "İri yapılı, zırhlı / ağır paltolu, sert bakışlı, dürüst ve sadık savaşçı.",
+      "bio_1026": "Zümrüt Hane ve baskın süreçlerinde onuru ve sadakatiyle öne çıkan ağır silahlı savaşçı.",
+      "bio_2026": "Onur ile emir arasında sıkışmış güvenlik komutanı; infaz gecesinin kilit tanığıdır."
+    },
+    {
+      "id": "roderik",
+      "name": "Roderik",
+      "color": "#C27D56",
+      "faction": "vampires",
+      "spoiler": 0,
+      "title_1026": "Meclis Stratejisti",
+      "title_2026": "Konsey Başstratejisti",
+      "appearance": "Yaşlı, gümüş saçlı, soğuk ve acımasız vampir lordu.",
+      "bio_1026": "Kurucu Meclis içinde baskıcı ve kontrolcü kanadın sözcüsü.",
+      "bio_2026": "1340'tan bu yana Suskunluk Tasfiyesi'ni yöneten soğuk akıl; Zaman Yankısı'nın tamamen silinmesini ister."
+    },
+    {
+      "id": "chief_watcher",
+      "name": "Başgözcü",
+      "color": "#95A5A6",
+      "faction": "hunters",
+      "spoiler": 2,
+      "title_1026": "Şafak Gözcüleri Komutanı",
+      "title_2026": "Tarikat Efsanesi",
+      "appearance": "Gümüş zırhlı, acımasız vampir avcıları tarikatının komutanı.",
+      "bio_1026": "Gümüş silahlı birliğiyle Gümüş Gece Baskını'nı yöneten tavizsiz komutan.",
+      "bio_2026": "Adı hâlâ Şafak Gözcüleri arşivlerinde yankılanan tarihi figür."
+    }
+  ],
+  "skill_branches": [
+    {
+      "id": "telkin",
+      "name": "Telkin",
+      "color": "#c44dff",
+      "desc": "Zihinlere yön veren, yalanı ve belleği eğen gölge sanatı.",
+      "skills": [
+        {
+          "tier": 1,
+          "cost": 1,
+          "spoiler": 0,
+          "name": "Fısıltı",
+          "short": "Yalanları sezer; +1 Telkin Zarı."
+        },
+        {
+          "tier": 2,
+          "cost": 1,
+          "spoiler": 0,
+          "name": "Sisli Hafıza",
+          "short": "Tanık belleğini siler; Örtü korur."
+        },
+        {
+          "tier": 3,
+          "cost": 2,
+          "spoiler": 2,
+          "name": "Kukla İpi",
+          "short": "Güçlü iradeleri büker; +2 Telkin Zarı."
+        },
+        {
+          "tier": 4,
+          "cost": 3,
+          "spoiler": 2,
+          "name": "Gölge Çemberi",
+          "short": "Topluluk algısını yönetir; alarmı kısar."
+        },
+        {
+          "tier": 5,
+          "cost": 4,
+          "spoiler": 2,
+          "name": "Zihin Mimarisi",
+          "short": "PİR: Meclis ve avcı saflarını yeniden yazar."
+        }
+      ]
+    },
+    {
+      "id": "kan",
+      "name": "Kızıl Damar",
+      "color": "#d93848",
+      "desc": "Kanın ham yırtıcılığı: sezgi, direnç ve kadim otorite.",
+      "skills": [
+        {
+          "tier": 1,
+          "cost": 1,
+          "spoiler": 0,
+          "name": "Avcı Sezgisi",
+          "short": "Pusuları sezer; Kusursuz Av (+35 Kan)."
+        },
+        {
+          "tier": 2,
+          "cost": 1,
+          "spoiler": 0,
+          "name": "Kan Zırhı",
+          "short": "Ölümcül darbeleri soğurur; +1 Zar."
+        },
+        {
+          "tier": 3,
+          "cost": 2,
+          "spoiler": 2,
+          "name": "Kadim Hüküm",
+          "short": "Odayı kan otoritesiyle susturur; +2 Zar."
+        },
+        {
+          "tier": 4,
+          "cost": 3,
+          "spoiler": 2,
+          "name": "Kızıl Fırtına",
+          "short": "Asıl Doğa çarpışmalarında mutlak üstünlük."
+        },
+        {
+          "tier": 5,
+          "cost": 4,
+          "spoiler": 2,
+          "name": "Kan Hükümdarı",
+          "short": "PİR: Gündüz Yürüyüşü + Kritik Çatlak (1) bağışıklığı."
+        }
+      ]
+    },
+    {
+      "id": "yanki",
+      "name": "Zaman Yankısı",
+      "color": "#5cd6ff",
+      "desc": "Silinen zaman çizgisinin Aras'ta bıraktığı kader çatlakları.",
+      "skills": [
+        {
+          "tier": 1,
+          "cost": 1,
+          "spoiler": 0,
+          "name": "Dejavu Çatlağı",
+          "short": "Öngörü diyalogları; Aşınma -22 denge."
+        },
+        {
+          "tier": 2,
+          "cost": 1,
+          "spoiler": 0,
+          "name": "Kırık Saniye",
+          "short": "Kritik pazarlıkta ikinci şans; +1 Zar."
+        },
+        {
+          "tier": 3,
+          "cost": 2,
+          "spoiler": 2,
+          "name": "Mühür Okuma",
+          "short": "Kızıl Relik şifrelerini çözer; +2 Zar."
+        },
+        {
+          "tier": 4,
+          "cost": 3,
+          "spoiler": 2,
+          "name": "Zaman Çıpası",
+          "short": "Aşınma bedelini yarılar; Paradoks kalkanı."
+        },
+        {
+          "tier": 5,
+          "cost": 4,
+          "spoiler": 2,
+          "name": "Zamanın Mühürdarı",
+          "short": "PİR: Relik Zarını geri sar + Gerçek Zaman Çizgisi."
+        }
+      ]
+    }
+  ],
+  "comics": [
+    {
+      "issue": "Sayı 1",
+      "title": "Kırılan Mühür (Önsöz)",
+      "status": "Yayına Hazır",
+      "pages": 13,
+      "spoiler": 0,
+      "file": "assets/comics/sayi1.pdf",
+      "desc": "2026 Corvina'da Suskunluk Tasfiyesi'nin son gecesi, İnfaz Salonu'nda Kızıl Relik'in kırılışı ve 1026'ya savruluş."
+    },
+    {
+      "issue": "Sayı 2",
+      "title": "İlk Geceler ve Kızıl Kuruluş Balosu",
+      "status": "Yayına Hazır",
+      "pages": null,
+      "spoiler": 1,
+      "file": "assets/comics/sayi2.pdf",
+      "desc": "Taş Mahzen uyanışı, Kadife Konak, Sarnıç Çarşısı, Kronikçi Kulesi ve tüm grupların buluştuğu Kızıl Kuruluş Balosu."
+    },
+    {
+      "issue": "Sayı 3",
+      "title": "Gümüş Gece Baskını ve Dolunay Finali",
+      "status": "Yayına Hazır",
+      "pages": null,
+      "spoiler": 2,
+      "file": "assets/comics/sayi3.pdf",
+      "desc": "Eski Tersane ve Zümrüt Hane ittifakları, Gümüş Gece Baskını ve Dolunay Sunağı'ndaki büyük hesaplaşma."
+    }
+  ]
+}
