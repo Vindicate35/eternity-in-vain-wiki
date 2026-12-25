@@ -72,7 +72,7 @@ function renderOverview() {
     <h2 class="section-title">Temel Göstergeler (HUD Mekanikleri)</h2>
     <div class="grid">
       ${stats.map(s => wrapCard(`stat-${s.id}`, s.color, 0, `
-        <h3>${esc(s.name)}</h3>
+        <div class="stat-head"><img class="stat-icon" src="assets/img/icon_${esc(s.id)}.webp" alt="${esc(s.name)}" loading="lazy" /><h3>${esc(s.name)}</h3></div>
         <div class="meta-line">Başlangıç: ${s.start}/100 • Eşik: ${esc(s.danger)}</div>
         <div class="stat-meter"><span style="width:${s.start}%;background:${esc(s.color)}"></span></div>
         <p>${esc(s.desc)}</p>
@@ -94,9 +94,12 @@ function renderOverview() {
               const hidden = isLocked(sk.spoiler, skId);
               return `
                 <div class="skill-row">
-                  <div>
-                    <strong>K${sk.tier} — ${hidden ? "???" : esc(sk.name)}</strong><br>
-                    <span class="meta-line">${hidden ? "İleri perde yeteneği (Spoiler Kalkanı)" : esc(sk.short)}</span>
+                  <div class="skill-left">
+                    <img class="skill-icon ${hidden ? "is-locked" : ""}" src="assets/img/skill_${esc(b.id)}_${sk.tier}.webp" alt="" loading="lazy" />
+                    <div>
+                      <strong>K${sk.tier} — ${hidden ? "???" : esc(sk.name)}</strong><br>
+                      <span class="meta-line">${hidden ? "İleri perde yeteneği (Spoiler Kalkanı)" : esc(sk.short)}</span>
+                    </div>
                   </div>
                   <div class="skill-cost">
                     ${sk.cost} Öz
@@ -158,6 +161,7 @@ function renderLocations() {
       ${items.map(l => {
         const e = is1026 ? l.era_1026 : l.era_2026;
         return wrapCard(`loc-${l.id}`, "var(--accent)", l.spoiler, `
+          <div class="loc-banner"><img src="assets/img/bg_${esc(l.id)}_${esc(state.era)}.webp" alt="${esc(e.name)}" loading="lazy" /></div>
           <h3>${esc(e.name)}</h3>
           <div class="meta-line">${esc(e.district)} • ${esc(factionName(l.faction))}</div>
           <p>${esc(e.desc)}</p>
@@ -179,8 +183,13 @@ function renderFactions() {
     <h2 class="section-title">Fraksiyonlar & Güç Dengesi (${state.era})</h2>
     <div class="grid">
       ${items.map(f => wrapCard(`fac-${f.id}`, f.color, f.spoiler, `
-        <h3>${esc(is1026 ? f.name_1026 : f.name_2026)}</h3>
-        <div class="meta-line">Merkez: ${esc(is1026 ? f.hub_1026 : f.hub_2026)}</div>
+        <div class="faction-head">
+          <img class="faction-emblem" src="assets/img/emblem_${esc(f.id)}.webp" alt="" loading="lazy" />
+          <div>
+            <h3>${esc(is1026 ? f.name_1026 : f.name_2026)}</h3>
+            <div class="meta-line">Merkez: ${esc(is1026 ? f.hub_1026 : f.hub_2026)}</div>
+          </div>
+        </div>
         <span class="pill accent">Lider: ${esc(f.leader)}</span>
         <p>${esc(is1026 ? f.desc_1026 : f.desc_2026)}</p>
       `)).join("")}
