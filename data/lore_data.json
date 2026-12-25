@@ -295,7 +295,9 @@
       "title_2026": "Zaman Yankısı'nın Son Üyesi",
       "appearance": "Siyah dağınık saçlı, keskin bakışlı, uzun koyu palto / gotik takım giyen genç erkek vampir. Sağ avucunda buz mavisi parlayan zaman çatlağı izi bulunur.",
       "bio_1026": "2026 infazından sonra Kızıl Relik kırılırken bilinci bin yıl geriye savrulur. Önündeki yedi gecede ittifakları yeniden kurmaya çalışır.",
-      "bio_2026": "Suskunluk Tasfiyesi'nden sağ kalan son kişi. Yıllarca tarafsız kalmaya çalışsa da Kızıl Relik ve Selin'in araştırması onu fırtınanın merkezine çeker."
+      "bio_2026": "Suskunluk Tasfiyesi'nden sağ kalan son kişi. Yıllarca tarafsız kalmaya çalışsa da Kızıl Relik ve Selin'in araştırması onu fırtınanın merkezine çeker.",
+      "img_1026": "assets/img/aras_1026.webp",
+      "img_2026": "assets/img/aras_2026.webp"
     },
     {
       "id": "valeria",
@@ -307,7 +309,9 @@
       "title_2026": "Kızıl Taç Hükümdarı",
       "appearance": "Uzun koyu dalgalı saçlı, belirgin kırmızı gözlü, bordo-altın işlemeli gotik elbiseler giyen asil vampir leydisi. Baloda kırmızı-altın maske takar.",
       "bio_1026": "Genç ama keskin zekâlı siyasetçi. Kurucu Meclis içindeki güç savaşında her hamlesini satranç tahtası gibi planlar.",
-      "bio_2026": "Kadife Mahzen'in ve vampir siyasetinin kalbindeki güç figürü. Kadife Defter ve kan sözleşmeleri üzerinden hükmeder."
+      "bio_2026": "Kadife Mahzen'in ve vampir siyasetinin kalbindeki güç figürü. Kadife Defter ve kan sözleşmeleri üzerinden hükmeder.",
+      "img_1026": "assets/img/valeria_1026.webp",
+      "img_2026": "assets/img/valeria_2026.webp"
     },
     {
       "id": "nyx",
@@ -319,7 +323,9 @@
       "title_2026": "Gölge Örüsü Lideri",
       "appearance": "Koyu mor-siyah kısa saçlı, belirgin mor gözlü, siyah-mor dantelli kıyafetler giyen keskin zekâlı vampir. Baloda siyah-gümüş maske takar.",
       "bio_1026": "Bin Sütun Sarnıcı'nın gölgelerinde fısıltıları ve sırları yönetir; bilgiyi altına ve sadakate tercih eder.",
-      "bio_2026": "Neon Altgeçit'teki istihbarat ağının başında. Aras'a ilk uyarıları ulaştıran gölge dost."
+      "bio_2026": "Neon Altgeçit'teki istihbarat ağının başında. Aras'a ilk uyarıları ulaştıran gölge dost.",
+      "img_1026": "assets/img/nyx_1026.webp",
+      "img_2026": "assets/img/nyx_2026.webp"
     },
     {
       "id": "defne_selin",
@@ -331,7 +337,9 @@
       "title_2026": "Selin — Şehir Gazetesi Muhabiri",
       "appearance": "Açık kahverengi / altın tonlu saçlı, keskin bakışlı genç kadın. 1026'da deri ciltli not defteri ve gümüş hançer taşır.",
       "bio_1026": "Şafak Gözcüleri arşivinde geç saatlere kadar kayıt tutan zeki kâtip ve avcı. Ataları üzerinden bin yıllık izin başlangıcıdır.",
-      "bio_2026": "Defne'nin torunu ve Aras'ın gece dünyası dışındaki tek insan bağı. Şafak Gözcüleri arşivlerini kurcalayarak Kızıl Relik'in izine ulaşır."
+      "bio_2026": "Defne'nin torunu ve Aras'ın gece dünyası dışındaki tek insan bağı. Şafak Gözcüleri arşivlerini kurcalayarak Kızıl Relik'in izine ulaşır.",
+      "img_1026": "assets/img/defne_1026.webp",
+      "img_2026": "assets/img/selin_2026.webp"
     },
     {
       "id": "kaira",
@@ -343,7 +351,9 @@
       "title_2026": "Demir Sürü Lideri",
       "appearance": "Güçlü yapılı, bronz / kızıl tonlu saçlı, vahşi ve gururlu kadın kurtadam lideri.",
       "bio_1026": "Sis Limanı'ndaki Eski Tersane'de sürüsünü ayakta tutar; vampirlerin sözlerine değil, eylemlerine bakar.",
-      "bio_2026": "Demir Rıhtım hattında sürüsünün başındadır. Kızıl Relik'in kurtadamların dolunay bağını zehirlediğini unutmaz."
+      "bio_2026": "Demir Rıhtım hattında sürüsünün başındadır. Kızıl Relik'in kurtadamların dolunay bağını zehirlediğini unutmaz.",
+      "img_1026": "assets/img/kaira_1026.webp",
+      "img_2026": "assets/img/kaira_2026.webp"
     },
     {
       "id": "mirela",
@@ -355,7 +365,9 @@
       "title_2026": "Zümrüt Galeri Muhafızı",
       "appearance": "Zümrüt yeşili cüppeli, gizemli ve bilge kadın simyacı / cadı.",
       "bio_1026": "Doğu Kervansarayı'ndaki Zümrüt Hane'de simya ve kadim mühür dengelerini gözetir.",
-      "bio_2026": "Zümrüt Galeri'nin altındaki okült arşivi yönetir."
+      "bio_2026": "Zümrüt Galeri'nin altındaki okült arşivi yönetir.",
+      "img_1026": "assets/img/mirela_1026.webp",
+      "img_2026": "assets/img/mirela_1026.webp"
     },
     {
       "id": "ozan",
@@ -367,7 +379,9 @@
       "title_2026": "Ölümlü Bilgi Taciri",
       "appearance": "Sıcak gülümsemeli, esprili, koyu palto giyen ölümlü dost.",
       "bio_1026": "Şehrin gizli yollarını ve dış bölgelere giden kervan bağlantılarını bilen güvenilir müttefik.",
-      "bio_2026": "Aras'ın gölge dünyasındaki insan bağlantısı; her kapının ardındaki fısıltıyı bilir."
+      "bio_2026": "Aras'ın gölge dünyasındaki insan bağlantısı; her kapının ardındaki fısıltıyı bilir.",
+      "img_1026": "assets/img/ozan_1026.webp",
+      "img_2026": "assets/img/ozan_2026.webp"
     },
     {
       "id": "boran",
@@ -379,7 +393,9 @@
       "title_2026": "Konsey Güvenlik Komutanı",
       "appearance": "İri yapılı, zırhlı / ağır paltolu, sert bakışlı, dürüst ve sadık savaşçı.",
       "bio_1026": "Zümrüt Hane ve baskın süreçlerinde onuru ve sadakatiyle öne çıkan ağır silahlı savaşçı.",
-      "bio_2026": "Onur ile emir arasında sıkışmış güvenlik komutanı; infaz gecesinin kilit tanığıdır."
+      "bio_2026": "Onur ile emir arasında sıkışmış güvenlik komutanı; infaz gecesinin kilit tanığıdır.",
+      "img_1026": "assets/img/boran_1026.webp",
+      "img_2026": "assets/img/boran_2026.webp"
     },
     {
       "id": "roderik",
@@ -391,7 +407,9 @@
       "title_2026": "Konsey Başstratejisti",
       "appearance": "Yaşlı, gümüş saçlı, soğuk ve acımasız vampir lordu.",
       "bio_1026": "Kurucu Meclis içinde baskıcı ve kontrolcü kanadın sözcüsü.",
-      "bio_2026": "1340'tan bu yana Suskunluk Tasfiyesi'ni yöneten soğuk akıl; Zaman Yankısı'nın tamamen silinmesini ister."
+      "bio_2026": "1340'tan bu yana Suskunluk Tasfiyesi'ni yöneten soğuk akıl; Zaman Yankısı'nın tamamen silinmesini ister.",
+      "img_1026": "assets/img/roderik_1026.webp",
+      "img_2026": "assets/img/roderik_2026.webp"
     },
     {
       "id": "chief_watcher",
@@ -403,7 +421,9 @@
       "title_2026": "Tarikat Efsanesi",
       "appearance": "Gümüş zırhlı, acımasız vampir avcıları tarikatının komutanı.",
       "bio_1026": "Gümüş silahlı birliğiyle Gümüş Gece Baskını'nı yöneten tavizsiz komutan.",
-      "bio_2026": "Adı hâlâ Şafak Gözcüleri arşivlerinde yankılanan tarihi figür."
+      "bio_2026": "Adı hâlâ Şafak Gözcüleri arşivlerinde yankılanan tarihi figür.",
+      "img_1026": "assets/img/chief_watcher_1026.webp",
+      "img_2026": "assets/img/chief_watcher_1026.webp"
     }
   ],
   "skill_branches": [

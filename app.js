@@ -130,13 +130,17 @@ function renderCharacters() {
   return `
     <h2 class="section-title">Karakterler (${state.era})</h2>
     <div class="grid">
-      ${items.map(c => wrapCard(`char-${c.id}`, c.color, c.spoiler, `
+      ${items.map(c => {
+        const img = is1026 ? c.img_1026 : c.img_2026;
+        return wrapCard(`char-${c.id}`, c.color, c.spoiler, `
+        ${img ? `<div class="char-portrait"><img src="${esc(img)}" alt="${esc(c.name)}" loading="lazy" /></div>` : ""}
         <h3>${esc(c.name)}</h3>
         <div class="meta-line">${esc(is1026 ? c.title_1026 : c.title_2026)}</div>
         <span class="pill accent">${esc(factionName(c.faction))}</span>
         <p>${esc(is1026 ? c.bio_1026 : c.bio_2026)}</p>
         <p class="meta-line"><strong>Görünüm:</strong> ${esc(c.appearance)}</p>
-      `)).join("")}
+      `);
+      }).join("")}
     </div>
   `;
 }

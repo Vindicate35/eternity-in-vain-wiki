@@ -354,3 +354,22 @@ body {
 }
 
 .footer-note { margin: 4px 0 0; opacity: 0.85; }
+
+.char-portrait {
+  margin: -18px -18px 14px -18px;
+  height: 240px;
+  background: radial-gradient(circle at center 30%, rgba(255, 255, 255, 0.06), rgba(8, 6, 12, 0.92));
+  border-bottom: 1px solid var(--border);
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.char-portrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 12%;
+  display: block;
+}
