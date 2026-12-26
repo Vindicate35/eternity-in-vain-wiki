@@ -30,6 +30,11 @@ const UI = {
     access: "Erişim",
     hub: "Merkez",
     leader: "Lider",
+    faction: "Grup",
+    district: "Bölge",
+    hours: "Açık Saatler",
+    era1026Title: "1026 • Kadim Çağ",
+    era2026Title: "2026 • Modern Çağ",
     essence: "Öz",
     lockedSkill: "İleri perde yeteneği (Spoiler Kalkanı)",
     revealBtn: "Tekil Olarak Göster",
@@ -38,6 +43,10 @@ const UI = {
     soon: "Yakında Eklenecek",
     pages: "Sayfa",
     noResult: "Aramaya uygun sonuç bulunamadı.",
+    viewPage: "Sayfayı İncele →",
+    backBtn: "← Listeye Dön",
+    relatedChars: "İlgili Karakterler",
+    relatedLocs: "Bağlı Mekânlar",
     spTag: lvl => lvl === 1 ? "Perde I • Gece 1–3 Spoiler'ı" : "Perde I • Gece 4–7 Spoiler'ı"
   },
   en: {
@@ -71,6 +80,11 @@ const UI = {
     access: "Access",
     hub: "Hub",
     leader: "Leader",
+    faction: "Faction",
+    district: "District",
+    hours: "Open Hours",
+    era1026Title: "1026 • Ancient Era",
+    era2026Title: "2026 • Modern Era",
     essence: "Essence",
     lockedSkill: "Later act skill (Spoiler Shield)",
     revealBtn: "Reveal Individually",
@@ -79,6 +93,10 @@ const UI = {
     soon: "Coming Soon",
     pages: "Pages",
     noResult: "No matching entries found.",
+    viewPage: "View Page →",
+    backBtn: "← Back to List",
+    relatedChars: "Related Characters",
+    relatedLocs: "Connected Locations",
     spTag: lvl => lvl === 1 ? "Act I • Nights 1–3 Spoiler" : "Act I • Nights 4–7 Spoiler"
   }
 };
@@ -89,6 +107,7 @@ const state = {
   era: localStorage.getItem("eiv_era") || "1026",
   spoiler: Number(localStorage.getItem("eiv_spoiler") || "0"),
   tab: "overview",
+  detail: null, // { type: "character"|"location"|"faction"|"stat"|"skill", id: "..." }
   query: "",
   revealedIds: new Set()
 };
@@ -98,24 +117,57 @@ const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt
 const isLocked = (req, id) => req > state.spoiler && !state.revealedIds.has(id);
 const matchQuery = txt => !state.query || txt.toLowerCase().includes(state.query.toLowerCase());
 
-function wrapCard(id, color, reqSpoiler, body) {
+function wrapCard(id, color, reqSpoiler, body, navTarget = null) {
   const locked = isLocked(reqSpoiler, id);
+  const navAttr = (!locked && navTarget) ? `data-open-type="${esc(navTarget.type)}" data-open-id="${esc(navTarget.id)}"` : "";
   return `
-    <article class="card ${locked ? "spoiler-locked" : ""}">
+    <article class="card ${locked ? "spoiler-locked" : ""} ${(!locked && navTarget) ? "clickable" : ""}" ${navAttr}>
       <div class="card-accent" style="background:${esc(color || "var(--accent)")}"></div>
-      <div class="card-body">${body}</div>
+      <div class="card-body">
+        ${body}
+        ${(!locked && navTarget) ? `<span class="card-link-hint">${T().viewPage}</span>` : ""}
+      </div>
       ${locked ? `<div class="spoiler-overlay"><span class="pill danger">${T().spTag(reqSpoiler)}</span><button type="button" class="btn" data-reveal="${esc(id)}">${T().revealBtn}</button></div>` : ""}
     </article>`;
 }
 
-function factionName(fid) {
+function factionObj(fid) {
   const d = state.cache[state.lang];
+  return fid ? d.factions.find(x => x.id === fid) : null;
+}
+
+function factionName(fid) {
   if (!fid) return T().indep;
-  const f = d.factions.find(x => x.id === fid);
+  const f = factionObj(fid);
   if (!f) return fid;
   return state.era === "1026" ? f.name_1026 : f.name_2026;
 }
 
+function openDetail(type, id) {
+  state.detail = { type, id };
+  if (type === "character") state.tab = "characters";
+  else if (type === "location") state.tab = "locations";
+  else if (type === "faction") state.tab = "factions";
+  else state.tab = "overview";
+  window.location.hash = `#/${type}/${id}`;
+  window.scrollTo({ top: 0, behavior: "smooth" });
+  render();
+}
+
+function parseHash() {
+  const m = window.location.hash.match(/^#\/(character|location|faction|stat|skill)\/([^/]+)$/);
+  if (m) {
+    state.detail = { type: m[1], id: m[2] };
+    if (m[1] === "character") state.tab = "characters";
+    else if (m[1] === "location") state.tab = "locations";
+    else if (m[1] === "faction") state.tab = "factions";
+    else state.tab = "overview";
+  } else {
+    state.detail = null;
+  }
+}
+
+/* === LISTE GORUNUMLERI (SADE KARTLAR) === */
 function renderOverview(d) {
   const stats = d.stats.filter(s => matchQuery(s.name + " " + s.desc + " " + s.danger));
   const slots = d.time_slots.filter(t => matchQuery(t.name + " " + t.desc));
@@ -137,9 +189,8 @@ function renderOverview(d) {
           <img class="stat-icon" src="assets/img/icon_${esc(s.id)}.webp" alt="${esc(s.name)}" loading="lazy" />
           <h3>${esc(s.name)}</h3>
         </div>
-        <div class="meta-line">${T().startLabel}: ${s.start}/100 • ${T().threshLabel}: ${esc(s.danger)}</div>
         <p>${esc(s.desc)}</p>
-      `)).join("") || `<div class="empty-state">${T().noResult}</div>`}
+      `, { type: "stat", id: s.id })).join("") || `<div class="empty-state">${T().noResult}</div>`}
     </div>
 
     <h2 class="section-title">${T().secSkills}</h2>
@@ -148,7 +199,7 @@ function renderOverview(d) {
         const list = b.skills.filter(sk => matchQuery(b.name + " " + sk.name + " " + sk.short));
         if (!list.length) return "";
         return `
-          <article class="card">
+          <article class="card clickable" data-open-type="skill" data-open-id="${esc(b.id)}">
             <div class="card-accent" style="background:${esc(b.color)}"></div>
             <h3>${esc(b.name)}</h3>
             <div class="meta-line">${esc(b.desc)}</div>
@@ -164,12 +215,10 @@ function renderOverview(d) {
                       <span class="meta-line">${hidden ? T().lockedSkill : esc(sk.short)}</span>
                     </div>
                   </div>
-                  <div class="skill-cost">
-                    ${sk.cost} ${T().essence}
-                    ${hidden ? `<br><button type="button" class="btn" style="padding:2px 8px;margin-top:4px;font-size:12px" data-reveal="${skId}">${T().openBtn}</button>` : ""}
-                  </div>
+                  <div class="skill-cost">${sk.cost} ${T().essence}</div>
                 </div>`;
             }).join("")}
+            <span class="card-link-hint">${T().viewPage}</span>
           </article>`;
       }).join("")}
     </div>
@@ -185,7 +234,7 @@ function renderOverview(d) {
 
 function renderCharacters(d) {
   const is1026 = state.era === "1026";
-  const items = d.characters.filter(c => matchQuery(`${c.name} ${c.title_1026} ${c.title_2026} ${c.appearance} ${c.bio_1026} ${c.bio_2026} ${factionName(c.faction)}`));
+  const items = d.characters.filter(c => matchQuery(`${c.name} ${c.title_1026} ${c.title_2026} ${c.bio_1026} ${c.bio_2026} ${factionName(c.faction)}`));
   if (!items.length) return `<div class="empty-state">${T().noResult}</div>`;
   return `
     <h2 class="section-title">${T().secChars(state.era)}</h2>
@@ -198,8 +247,7 @@ function renderCharacters(d) {
           <div class="meta-line">${esc(is1026 ? c.title_1026 : c.title_2026)}</div>
           <span class="pill accent">${esc(factionName(c.faction))}</span>
           <p>${esc(is1026 ? c.bio_1026 : c.bio_2026)}</p>
-          <p class="meta-line"><strong>${T().appear}:</strong> ${esc(c.appearance)}</p>
-        `);
+        `, { type: "character", id: c.id });
       }).join("")}
     </div>`;
 }
@@ -208,7 +256,7 @@ function renderLocations(d) {
   const is1026 = state.era === "1026";
   const items = d.locations.filter(l => {
     const e = is1026 ? l.era_1026 : l.era_2026;
-    return matchQuery(`${e.name} ${e.district} ${e.desc} ${factionName(l.faction)} ${l.unlock}`);
+    return matchQuery(`${e.name} ${e.district} ${e.desc} ${factionName(l.faction)}`);
   });
   if (!items.length) return `<div class="empty-state">${T().noResult}</div>`;
   return `
@@ -221,9 +269,7 @@ function renderLocations(d) {
           <h3>${esc(e.name)}</h3>
           <div class="meta-line">${esc(e.district)} • ${esc(factionName(l.faction))}</div>
           <p>${esc(e.desc)}</p>
-          <p class="meta-line"><strong>${T().access}:</strong> ${esc(l.unlock)}</p>
-          <div>${l.slots.map(s => `<span class="pill">${esc(s)}</span>`).join("")}</div>
-        `);
+        `, { type: "location", id: l.id });
       }).join("")}
     </div>`;
 }
@@ -243,9 +289,8 @@ function renderFactions(d) {
             <div class="meta-line">${T().hub}: ${esc(is1026 ? f.hub_1026 : f.hub_2026)}</div>
           </div>
         </div>
-        <span class="pill accent">${T().leader}: ${esc(f.leader)}</span>
         <p>${esc(is1026 ? f.desc_1026 : f.desc_2026)}</p>
-      `)).join("")}
+      `, { type: "faction", id: f.id })).join("")}
     </div>`;
 }
 
@@ -261,6 +306,167 @@ function renderComics(d) {
         ${c.file ? `<a class="btn" href="${esc(c.file)}" target="_blank" rel="noopener">${T().openPdf}</a>` : `<span class="btn disabled">${T().soon}</span>`}
       `)).join("")}
     </div>`;
+}
+
+/* === FANDOM TARZI OZEL DETAY SAYFALARI === */
+function renderDetail(d) {
+  const { type, id } = state.detail;
+  const backBar = `<div class="wiki-breadcrumb"><button type="button" class="btn" id="backToList">${T().backBtn}</button></div>`;
+
+  if (type === "character") {
+    const c = d.characters.find(x => x.id === id);
+    if (!c) return backBar + `<div class="empty-state">${T().noResult}</div>`;
+    const is1026 = state.era === "1026";
+    const img = is1026 ? c.img_1026 : c.img_2026;
+    const fObj = factionObj(c.faction);
+    const facHtml = fObj
+      ? `<button class="inline-link" data-open-type="faction" data-open-id="${esc(fObj.id)}">${esc(factionName(c.faction))}</button>`
+      : esc(factionName(c.faction));
+    return `${backBar}
+      <div class="wiki-page">
+        <article class="wiki-article">
+          <h1>${esc(c.name)}</h1>
+          <div class="meta-line">${esc(is1026 ? c.title_1026 : c.title_2026)}</div>
+          <h2>${T().era1026Title}</h2>
+          <p>${esc(c.bio_1026)}</p>
+          <h2>${T().era2026Title}</h2>
+          <p>${esc(c.bio_2026)}</p>
+          <h2>${T().appear}</h2>
+          <p>${esc(c.appearance)}</p>
+        </article>
+        <aside class="wiki-infobox">
+          <div class="infobox-title">${esc(c.name)}</div>
+          ${img ? `<div class="infobox-media"><img class="cover" src="${esc(img)}" alt="${esc(c.name)}" /></div>` : ""}
+          <dl style="margin:0">
+            <div class="infobox-row"><dt>${T().faction}</dt><dd>${facHtml}</dd></div>
+            <div class="infobox-row"><dt>1026</dt><dd>${esc(c.title_1026)}</dd></div>
+            <div class="infobox-row"><dt>2026</dt><dd>${esc(c.title_2026)}</dd></div>
+          </dl>
+        </aside>
+      </div>`;
+  }
+
+  if (type === "location") {
+    const l = d.locations.find(x => x.id === id);
+    if (!l) return backBar + `<div class="empty-state">${T().noResult}</div>`;
+    const is1026 = state.era === "1026";
+    const e = is1026 ? l.era_1026 : l.era_2026;
+    const fObj = factionObj(l.faction);
+    const facHtml = fObj
+      ? `<button class="inline-link" data-open-type="faction" data-open-id="${esc(fObj.id)}">${esc(factionName(l.faction))}</button>`
+      : esc(T().indep);
+    return `${backBar}
+      <div class="wiki-page">
+        <article class="wiki-article">
+          <h1>${esc(e.name)}</h1>
+          <div class="meta-line">${esc(e.district)}</div>
+          <h2>${T().era1026Title} — ${esc(l.era_1026.name)}</h2>
+          <p>${esc(l.era_1026.desc)}</p>
+          <h2>${T().era2026Title} — ${esc(l.era_2026.name)}</h2>
+          <p>${esc(l.era_2026.desc)}</p>
+          <h2>${T().access}</h2>
+          <p>${esc(l.unlock)}</p>
+        </article>
+        <aside class="wiki-infobox">
+          <div class="infobox-title">${esc(e.name)}</div>
+          <div class="infobox-media"><img class="cover" src="assets/img/bg_${esc(l.id)}_${esc(state.era)}.webp" alt="${esc(e.name)}" /></div>
+          <dl style="margin:0">
+            <div class="infobox-row"><dt>${T().district}</dt><dd>${esc(e.district)}</dd></div>
+            <div class="infobox-row"><dt>${T().faction}</dt><dd>${facHtml}</dd></div>
+            <div class="infobox-row"><dt>${T().hours}</dt><dd>${l.slots.map(s => `<span class="pill">${esc(s)}</span>`).join("")}</dd></div>
+          </dl>
+        </aside>
+      </div>`;
+  }
+
+  if (type === "faction") {
+    const f = d.factions.find(x => x.id === id);
+    if (!f) return backBar + `<div class="empty-state">${T().noResult}</div>`;
+    const is1026 = state.era === "1026";
+    const relChars = d.characters.filter(c => c.faction === f.id);
+    const relLocs = d.locations.filter(l => l.faction === f.id);
+    return `${backBar}
+      <div class="wiki-page">
+        <article class="wiki-article">
+          <h1>${esc(is1026 ? f.name_1026 : f.name_2026)}</h1>
+          <h2>${T().era1026Title} — ${esc(f.name_1026)}</h2>
+          <p>${esc(f.desc_1026)}</p>
+          <h2>${T().era2026Title} — ${esc(f.name_2026)}</h2>
+          <p>${esc(f.desc_2026)}</p>
+          ${relChars.length ? `<h2>${T().relatedChars}</h2><p>${relChars.map(c => `<button class="inline-link" style="margin-right:14px" data-open-type="character" data-open-id="${esc(c.id)}">${esc(c.name)}</button>`).join("")}</p>` : ""}
+          ${relLocs.length ? `<h2>${T().relatedLocs}</h2><p>${relLocs.map(l => `<button class="inline-link" style="margin-right:14px" data-open-type="location" data-open-id="${esc(l.id)}">${esc(is1026 ? l.era_1026.name : l.era_2026.name)}</button>`).join("")}</p>` : ""}
+        </article>
+        <aside class="wiki-infobox">
+          <div class="infobox-title">${esc(is1026 ? f.name_1026 : f.name_2026)}</div>
+          <div class="infobox-media"><img class="icon-lg" src="assets/img/emblem_${esc(f.id)}.webp" alt="" /></div>
+          <dl style="margin:0">
+            <div class="infobox-row"><dt>${T().leader}</dt><dd>${esc(f.leader)}</dd></div>
+            <div class="infobox-row"><dt>1026 ${T().hub}</dt><dd>${esc(f.hub_1026)}</dd></div>
+            <div class="infobox-row"><dt>2026 ${T().hub}</dt><dd>${esc(f.hub_2026)}</dd></div>
+          </dl>
+        </aside>
+      </div>`;
+  }
+
+  if (type === "stat") {
+    const s = d.stats.find(x => x.id === id);
+    if (!s) return backBar + `<div class="empty-state">${T().noResult}</div>`;
+    return `${backBar}
+      <div class="wiki-page">
+        <article class="wiki-article">
+          <h1>${esc(s.name)}</h1>
+          <p>${esc(s.desc)}</p>
+          <h2>${T().threshLabel}</h2>
+          <p>${esc(s.danger)}</p>
+        </article>
+        <aside class="wiki-infobox">
+          <div class="infobox-title">${esc(s.name)}</div>
+          <div class="infobox-media"><img class="icon-lg" src="assets/img/icon_${esc(s.id)}.webp" alt="${esc(s.name)}" /></div>
+          <dl style="margin:0">
+            <div class="infobox-row"><dt>${T().startLabel}</dt><dd>${s.start} / 100</dd></div>
+            <div class="infobox-row"><dt>${T().threshLabel}</dt><dd>${esc(s.danger)}</dd></div>
+          </dl>
+        </aside>
+      </div>`;
+  }
+
+  if (type === "skill") {
+    const b = d.skill_branches.find(x => x.id === id);
+    if (!b) return backBar + `<div class="empty-state">${T().noResult}</div>`;
+    return `${backBar}
+      <div class="wiki-page">
+        <article class="wiki-article">
+          <h1>${esc(b.name)}</h1>
+          <p>${esc(b.desc)}</p>
+          ${b.skills.map(sk => {
+            const skId = `sk-${b.id}-${sk.tier}`;
+            const hidden = isLocked(sk.spoiler, skId);
+            return `
+              <div class="skill-row">
+                <div class="skill-left">
+                  <img class="skill-icon ${hidden ? "is-locked" : ""}" src="assets/img/skill_${esc(b.id)}_${sk.tier}.webp" alt="" />
+                  <div>
+                    <strong>K${sk.tier} — ${hidden ? "???" : esc(sk.name)}</strong><br>
+                    <span class="meta-line">${hidden ? T().lockedSkill : esc(sk.short)}</span>
+                  </div>
+                </div>
+                <div class="skill-cost">
+                  ${sk.cost} ${T().essence}
+                  ${hidden ? `<br><button type="button" class="btn" style="padding:2px 8px;margin-top:4px;font-size:12px" data-reveal="${skId}">${T().openBtn}</button>` : ""}
+                </div>
+              </div>`;
+          }).join("")}
+        </article>
+        <aside class="wiki-infobox">
+          <div class="infobox-title">${esc(b.name)}</div>
+          <div class="infobox-media"><img class="icon-lg" src="assets/img/skill_${esc(b.id)}_1.webp" alt="" /></div>
+          <dl style="margin:0">
+            <div class="infobox-row"><dt>Kademeler</dt><dd>K1 – K5 (5 Yetenek)</dd></div>
+          </dl>
+        </aside>
+      </div>`;
+  }
+  return backBar;
 }
 
 function render() {
@@ -289,6 +495,7 @@ function render() {
   document.querySelectorAll("[data-era-btn]").forEach(b => b.classList.toggle("active", b.dataset.eraBtn === state.era));
 
   const area = document.getElementById("contentArea");
+  if (state.detail) { area.innerHTML = renderDetail(d); return; }
   if (state.tab === "overview") area.innerHTML = renderOverview(d);
   else if (state.tab === "characters") area.innerHTML = renderCharacters(d);
   else if (state.tab === "locations") area.innerHTML = renderLocations(d);
@@ -305,14 +512,22 @@ function loadLang(lang) {
 }
 
 document.addEventListener("click", e => {
+  if (e.target.closest("#backToList")) {
+    state.detail = null;
+    window.location.hash = "";
+    render();
+    return;
+  }
+  const rev = e.target.closest("[data-reveal]");
+  if (rev) { e.stopPropagation(); state.revealedIds.add(rev.dataset.reveal); render(); return; }
   const lBtn = e.target.closest("[data-lang-btn]");
   if (lBtn) { loadLang(lBtn.dataset.langBtn); return; }
   const eBtn = e.target.closest("[data-era-btn]");
   if (eBtn) { state.era = eBtn.dataset.eraBtn; localStorage.setItem("eiv_era", state.era); render(); return; }
   const tBtn = e.target.closest("[data-tab]");
-  if (tBtn) { state.tab = tBtn.dataset.tab; render(); return; }
-  const rev = e.target.closest("[data-reveal]");
-  if (rev) { state.revealedIds.add(rev.dataset.reveal); render(); }
+  if (tBtn) { state.tab = tBtn.dataset.tab; state.detail = null; window.location.hash = ""; render(); return; }
+  const openEl = e.target.closest("[data-open-type]");
+  if (openEl) { openDetail(openEl.dataset.openType, openEl.dataset.openId); }
 });
 
 document.getElementById("spoilerSelect").addEventListener("change", e => {
@@ -324,7 +539,10 @@ document.getElementById("spoilerSelect").addEventListener("change", e => {
 
 document.getElementById("searchInput").addEventListener("input", e => {
   state.query = e.target.value.trim();
+  state.detail = null;
   render();
 });
 
+window.addEventListener("hashchange", () => { parseHash(); render(); });
+parseHash();
 loadLang(state.lang);

@@ -580,3 +580,163 @@ html[data-era="2026"] .card:hover {
 html[data-era="2026"] .section-title {
   border-bottom-color: rgba(92, 214, 255, 0.26);
 }
+
+/* === v7: Arka Plan Katman Duzeltmesi + Fandom Detay Sayfalari === */
+/* Arka planin kesin gorunmesi icin katman duzeltmesi */
+html {
+  background-color: var(--bg);
+}
+
+body {
+  background: transparent !important;
+}
+
+body::before {
+  z-index: 0 !important;
+  opacity: 0.30 !important;
+}
+
+body::after {
+  z-index: 0 !important;
+}
+
+.app-shell {
+  position: relative;
+  z-index: 1;
+}
+
+/* Tiklanabilir kartlar */
+.card.clickable {
+  cursor: pointer;
+}
+
+.card-link-hint {
+  display: inline-block;
+  margin-top: 10px;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--accent);
+  letter-spacing: 0.04em;
+}
+
+/* Fandom tarzi detay sayfasi (Sol makale + Sag Infobox) */
+.wiki-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.wiki-page {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 340px;
+  gap: 26px;
+  align-items: start;
+}
+
+.wiki-article {
+  background: linear-gradient(180deg, rgba(25, 20, 34, 0.90), rgba(15, 11, 21, 0.95));
+  border: 1px solid rgba(212, 160, 23, 0.24);
+  border-top: 3px solid var(--accent);
+  padding: 28px 32px;
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(5px);
+}
+
+html[data-era="2026"] .wiki-article {
+  background: linear-gradient(180deg, rgba(18, 24, 38, 0.90), rgba(11, 15, 24, 0.95));
+  border-color: rgba(92, 214, 255, 0.24);
+}
+
+.wiki-article h1 {
+  margin: 0 0 6px;
+  font-size: 36px;
+  color: var(--accent);
+}
+
+.wiki-article h2 {
+  font-size: 24px;
+  margin: 24px 0 10px;
+  padding-bottom: 5px;
+  border-bottom: 1px solid var(--border);
+}
+
+.wiki-infobox {
+  background: linear-gradient(180deg, rgba(22, 17, 30, 0.94), rgba(12, 9, 18, 0.97));
+  border: 1px solid var(--accent);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+html[data-era="2026"] .wiki-infobox {
+  background: linear-gradient(180deg, rgba(16, 22, 34, 0.94), rgba(10, 13, 22, 0.97));
+}
+
+.infobox-title {
+  background: var(--accent-soft);
+  border-bottom: 1px solid var(--accent);
+  padding: 12px 16px;
+  text-align: center;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.infobox-media {
+  width: 100%;
+  background: rgba(0, 0, 0, 0.45);
+  border-bottom: 1px solid var(--border);
+  text-align: center;
+}
+
+.infobox-media img.cover {
+  width: 100%;
+  max-height: 360px;
+  object-fit: cover;
+  object-position: center 15%;
+  display: block;
+}
+
+.infobox-media img.icon-lg {
+  width: 112px;
+  height: 112px;
+  object-fit: contain;
+  margin: 18px auto;
+  display: block;
+}
+
+.infobox-row {
+  display: grid;
+  grid-template-columns: 115px 1fr;
+  gap: 10px;
+  padding: 10px 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+  font-size: 15px;
+}
+
+.infobox-row dt {
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.infobox-row dd {
+  margin: 0;
+  color: var(--text);
+}
+
+.inline-link {
+  color: var(--accent);
+  text-decoration: underline;
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 0;
+  font-size: inherit;
+  font-weight: 700;
+}
+
+@media (max-width: 1050px) {
+  .wiki-page { grid-template-columns: 1fr; }
+  .wiki-infobox { order: -1; }
+}

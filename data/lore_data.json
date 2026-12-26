@@ -287,12 +287,12 @@
   "characters": [
     {
       "id": "aras",
-      "name": "Aras",
+      "name": "Ana Karakter (Varsayılan: Aras)",
       "color": "#ECE4D8",
       "faction": "Zaman Yankısı Soyu",
       "spoiler": 0,
-      "title_1026": "Zaman Yolcusu (Son Yankı)",
-      "title_2026": "Zaman Yankısı'nın Son Üyesi",
+      "title_1026": "Zaman Yolcusu • Oyuncu Seçimi (Varsayılan: Aras)",
+      "title_2026": "Zaman Yankısı Soyunun Son Üyesi • Oyuncu Seçimi",
       "appearance": "Siyah dağınık saçlı, keskin bakışlı, uzun koyu palto / gotik takım giyen genç erkek vampir. Sağ avucunda buz mavisi parlayan zaman çatlağı izi bulunur.",
       "bio_1026": "2026 infazından sonra Kızıl Relik kırılırken bilinci bin yıl geriye savrulur. Önündeki yedi gecede ittifakları yeniden kurmaya çalışır.",
       "bio_2026": "Suskunluk Tasfiyesi'nden sağ kalan son kişi. Yıllarca tarafsız kalmaya çalışsa da Kızıl Relik ve Selin'in araştırması onu fırtınanın merkezine çeker.",

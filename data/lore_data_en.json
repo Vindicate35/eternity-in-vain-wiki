@@ -269,14 +269,14 @@
   "characters": [
     {
       "id": "aras",
-      "name": "Aras",
+      "name": "Protagonist (Default: Aras)",
       "color": "#ECE4D8",
       "faction": "Time Echo Bloodline",
       "spoiler": 0,
       "img_1026": "assets/img/aras_1026.webp",
       "img_2026": "assets/img/aras_2026.webp",
-      "title_1026": "Time Traveler (Last Echo)",
-      "title_2026": "Last of the Time Echo",
+      "title_1026": "Time Traveler • Player-Named (Default: Aras)",
+      "title_2026": "Last of the Time Echo • Player-Named",
       "appearance": "Young male vampire with messy black hair, sharp eyes, and a long dark coat. Bears an ice-blue glowing temporal rift scar on his right palm.",
       "bio_1026": "Hurled a thousand years back as the Crimson Relic shatters in 2026, trying to rebuild alliances across seven nights.",
       "bio_2026": "Sole survivor of the Silence Purge. Tried to stay neutral for years until the Relic and Selin's investigation pulled him into the storm."
