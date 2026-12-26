@@ -785,3 +785,16 @@ html[data-era="2026"] .tl-item {
   color: var(--muted);
   font-style: italic;
 }
+
+/* === v10: Tiklanabilir Yetenek Satirlari === */
+.skill-row.clickable-skill {
+  cursor: pointer;
+  border-radius: 6px;
+  padding: 8px 10px;
+  margin: 4px -10px;
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+.skill-row.clickable-skill:hover {
+  background: rgba(255, 255, 255, 0.06);
+  transform: translateX(3px);
+}

@@ -736,35 +736,60 @@
           "cost": 1,
           "spoiler": 0,
           "name": "Whisper",
-          "short": "Senses lies; +1 Suggestion Die."
+          "short": "Senses lies; +1 Suggestion Die.",
+          "id": "telkin_1",
+          "min_arc": "Act I",
+          "requires": null,
+          "pir": false,
+          "effect": "Senses lies from mortals and young vampires; unlocks basic Suggestion options and +1 bonus to Suggestion dice."
         },
         {
           "tier": 2,
           "cost": 1,
           "spoiler": 0,
           "name": "Misty Memory",
-          "short": "Erases witness memories; protects The Veil."
+          "short": "Erases witness memories; protects The Veil.",
+          "id": "telkin_2",
+          "min_arc": "Act I",
+          "requires": "telkin_1",
+          "pir": false,
+          "effect": "Veils witnesses' recent memories in mist to reduce Veil loss during hunts and scenes; adds +1 to Suggestion dice."
         },
         {
           "tier": 3,
           "cost": 2,
           "spoiler": 2,
           "name": "Puppet String",
-          "short": "Bends strong wills; +2 Suggestion Dice."
+          "short": "Bends strong wills; +2 Suggestion Dice.",
+          "id": "telkin_3",
+          "min_arc": "Act II",
+          "requires": "telkin_2",
+          "pir": false,
+          "effect": "Breaks through resilient minds; unlocks special Blood-Bound and political bargaining moves plus +2 Suggestion dice."
         },
         {
           "tier": 4,
           "cost": 3,
           "spoiler": 2,
           "name": "Shadow Circle",
-          "short": "Shapes crowd perception; lowers alert."
+          "short": "Shapes crowd perception; lowers alert.",
+          "id": "telkin_4",
+          "min_arc": "Act III",
+          "requires": "telkin_3",
+          "pir": false,
+          "effect": "Shapes the perception of multiple targets at once; halves faction alert gains and grants +2 Suggestion dice."
         },
         {
           "tier": 5,
           "cost": 4,
           "spoiler": 2,
           "name": "Mind Architecture",
-          "short": "MASTER: Rewrites Council and hunter ranks."
+          "short": "MASTER: Rewrites Council and hunter ranks.",
+          "id": "telkin_5",
+          "min_arc": "Act IV",
+          "requires": "telkin_4",
+          "pir": true,
+          "effect": "SUGGESTION MASTER: Rewrites an entire hall's decision and memory in one stroke. Zero Veil loss when hunting and +4 to all Suggestion Relic Dice."
         }
       ]
     },
@@ -779,35 +804,60 @@
           "cost": 1,
           "spoiler": 0,
           "name": "Hunter's Instinct",
-          "short": "Senses ambushes; Flawless Hunt (+35 Blood)."
+          "short": "Senses ambushes; Flawless Hunt (+35 Blood).",
+          "id": "kan_1",
+          "min_arc": "Act I",
+          "requires": null,
+          "pir": false,
+          "effect": "Detects hidden guards, ambushes, and werewolf scent; unlocks Flawless Hunt with zero Veil loss and +1 Crimson Vein die."
         },
         {
           "tier": 2,
           "cost": 1,
           "spoiler": 0,
           "name": "Blood Armor",
-          "short": "Absorbs lethal blows; +1 Die."
+          "short": "Absorbs lethal blows; +1 Die.",
+          "id": "kan_2",
+          "min_arc": "Act I",
+          "requires": "kan_1",
+          "pir": false,
+          "effect": "Absorbs lethal blows with blood in physical clashes and failed rolls; adds +1 to Crimson Vein dice."
         },
         {
           "tier": 3,
           "cost": 2,
           "spoiler": 2,
           "name": "Ancient Decree",
-          "short": "Silences a room with blood authority; +2 Dice."
+          "short": "Silences a room with blood authority; +2 Dice.",
+          "id": "kan_3",
+          "min_arc": "Act II",
+          "requires": "kan_2",
+          "pir": false,
+          "effect": "Brings crowds to their knees with pure ancient vampire authority; adds +2 to intimidation dice. Carries high Veil risk."
         },
         {
           "tier": 4,
           "cost": 3,
           "spoiler": 2,
           "name": "Crimson Storm",
-          "short": "Absolute supremacy in True Nature clashes."
+          "short": "Absolute supremacy in True Nature clashes.",
+          "id": "kan_4",
+          "min_arc": "Act III",
+          "requires": "kan_3",
+          "pir": false,
+          "effect": "Establishes blood supremacy against feral vampires and Iron Wolf forms; suppresses Blood Frenzy crises and grants +2 dice."
         },
         {
           "tier": 5,
           "cost": 4,
           "spoiler": 2,
           "name": "Blood Sovereign",
-          "short": "MASTER: Daywalking + Critical Crack (1) immunity."
+          "short": "MASTER: Daywalking + Critical Crack (1) immunity.",
+          "id": "kan_5",
+          "min_arc": "Act IV",
+          "requires": "kan_4",
+          "pir": true,
+          "effect": "CRIMSON VEIN MASTER: Breaks the curse of the sun (unlocks Daywalking). Grants +4 to physical Relic Dice and negates Critical Crack (1) outcomes."
         }
       ]
     },
@@ -822,35 +872,60 @@
           "cost": 1,
           "spoiler": 0,
           "name": "Déjà Vu Rift",
-          "short": "Foresight dialogue; Strain -22 balance."
+          "short": "Foresight dialogue; Strain -22 balance.",
+          "id": "yanki_1",
+          "min_arc": "Act I",
+          "requires": null,
+          "pir": false,
+          "effect": "Unlocks hidden Foresight dialogue from the erased 2026 timeline; reduces Time Strain by 22 when balancing at Haven and grants +1 Echo die."
         },
         {
           "tier": 2,
           "cost": 1,
           "spoiler": 0,
           "name": "Broken Second",
-          "short": "Second chance in critical bargains; +1 Die."
+          "short": "Second chance in critical bargains; +1 Die.",
+          "id": "yanki_2",
+          "min_arc": "Act I",
+          "requires": "yanki_1",
+          "pir": false,
+          "effect": "Triggers a one-time temporal fracture to rewind your move in a critical bargain; adds +1 to Time Echo dice."
         },
         {
           "tier": 3,
           "cost": 2,
           "spoiler": 2,
           "name": "Seal Reading",
-          "short": "Decodes Crimson Relic ciphers; +2 Dice."
+          "short": "Decodes Crimson Relic ciphers; +2 Dice.",
+          "id": "yanki_3",
+          "min_arc": "Act II",
+          "requires": "yanki_2",
+          "pir": false,
+          "effect": "Directly decodes ancient runes on the Crimson Relic and Ancient Circle seals; grants +2 bonus to Relic dice."
         },
         {
           "tier": 4,
           "cost": 3,
           "spoiler": 2,
           "name": "Time Anchor",
-          "short": "Halves Strain cost; Paradox shield."
+          "short": "Halves Strain cost; Paradox shield.",
+          "id": "yanki_4",
+          "min_arc": "Act III",
+          "requires": "yanki_3",
+          "pir": false,
+          "effect": "Halves the Time Strain cost of Foresight and temporal interventions; prevents a Strain 100 Paradox collapse once."
         },
         {
           "tier": 5,
           "cost": 4,
           "spoiler": 2,
           "name": "Sealbearer of Time",
-          "short": "MASTER: Rewind Relic Die + True Timeline."
+          "short": "MASTER: Rewind Relic Die + True Timeline.",
+          "id": "yanki_5",
+          "min_arc": "Act IV",
+          "requires": "yanki_4",
+          "pir": true,
+          "effect": "TIME ECHO MASTER: Rewinds and rerolls a failed Crimson Relic Die once per scene; grants +4 Echo dice and unlocks the True Ending in Act V."
         }
       ]
     }

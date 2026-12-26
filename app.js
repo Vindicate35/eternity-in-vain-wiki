@@ -37,6 +37,14 @@ const UI = {
     era1026Title: "1026 • Kadim Çağ",
     era2026Title: "2026 • Modern Çağ",
     essence: "Öz",
+    skillEffect: "Mekanik Etki",
+    skillBranch: "Yetenek Dalı",
+    skillTier: "Kademe",
+    skillCost: "Maliyet",
+    skillArc: "Açılış Perdesi",
+    skillReq: "Ön Koşul",
+    skillNone: "Yok (Başlangıç)",
+    skillNext: "Sonraki Kademe",
     lockedSkill: "İleri perde yeteneği (Spoiler Kalkanı)",
     revealBtn: "Tekil Olarak Göster",
     openBtn: "Aç",
@@ -95,6 +103,14 @@ const UI = {
     era1026Title: "1026 • Ancient Era",
     era2026Title: "2026 • Modern Era",
     essence: "Essence",
+    skillEffect: "Mechanical Effect",
+    skillBranch: "Skill Branch",
+    skillTier: "Tier",
+    skillCost: "Cost",
+    skillArc: "Unlock Act",
+    skillReq: "Prerequisite",
+    skillNone: "None (Starting)",
+    skillNext: "Next Tier",
     lockedSkill: "Later act skill (Spoiler Shield)",
     revealBtn: "Reveal Individually",
     openBtn: "Show",
@@ -171,7 +187,7 @@ function openDetail(type, id) {
 }
 
 function parseHash() {
-  const m = window.location.hash.match(/^#\/(character|location|faction|stat|skill)\/([^/]+)$/);
+  const m = window.location.hash.match(/^#\/(character|location|faction|stat|skill|skill_item)\/([^/]+)$/);
   if (m) {
     state.detail = { type: m[1], id: m[2] };
     if (m[1] === "character") state.tab = "characters";
@@ -223,7 +239,7 @@ function renderOverview(d) {
               const skId = `sk-${b.id}-${sk.tier}`;
               const hidden = isLocked(sk.spoiler, skId);
               return `
-                <div class="skill-row">
+                <div class="skill-row ${hidden ? "" : "clickable-skill"}" ${hidden ? "" : `data-open-type="skill_item" data-open-id="${esc(b.id)}_${sk.tier}"`}>
                   <div class="skill-left">
                     <img class="skill-icon ${hidden ? "is-locked" : ""}" src="assets/img/skill_${esc(b.id)}_${sk.tier}.webp" alt="" loading="lazy" />
                     <div>
@@ -492,6 +508,49 @@ function renderDetail(d) {
       </div>`;
   }
 
+  
+  if (type === "skill_item") {
+    let branch = null, sk = null;
+    for (const b of d.skill_branches || []) {
+      const found = b.skills.find(x => (x.id || `${b.id}_${x.tier}`) === id);
+      if (found) { branch = b; sk = found; break; }
+    }
+    if (!branch || !sk) return backBar + `<div class="empty-state">${T().noResult}</div>`;
+    const reqSk = sk.requires ? branch.skills.find(x => (x.id || `${branch.id}_${x.tier}`) === sk.requires) : null;
+    const nextSk = branch.skills.find(x => x.tier === sk.tier + 1);
+    const reqHtml = reqSk
+      ? `<button class="inline-link" data-open-type="skill_item" data-open-id="${esc(branch.id)}_${reqSk.tier}">K${reqSk.tier} — ${esc(reqSk.name)}</button>`
+      : esc(T().skillNone);
+    const nextHtml = nextSk
+      ? `<button class="inline-link" data-open-type="skill_item" data-open-id="${esc(branch.id)}_${nextSk.tier}">K${nextSk.tier} — ${esc(nextSk.name)} →</button>`
+      : "";
+    return `${backBar}
+      <div class="wiki-page">
+        <article class="wiki-article">
+          <h1>${esc(sk.name)}</h1>
+          <div class="meta-line">
+            <button class="inline-link" data-open-type="skill" data-open-id="${esc(branch.id)}">${esc(branch.name)}</button>
+            • K${sk.tier}${sk.pir ? " (PİR)" : ""}
+          </div>
+          <p style="margin-top:14px"><strong>${esc(sk.short)}</strong></p>
+          <h2>${T().skillEffect}</h2>
+          <p>${esc(sk.effect || sk.short)}</p>
+          ${nextHtml ? `<h2>${T().skillNext}</h2><p>${nextHtml}</p>` : ""}
+        </article>
+        <aside class="wiki-infobox">
+          <div class="infobox-title">${esc(sk.name)}</div>
+          <div class="infobox-media"><img class="icon-lg" src="assets/img/skill_${esc(branch.id)}_${sk.tier}.webp" alt="${esc(sk.name)}" /></div>
+          <dl style="margin:0">
+            <div class="infobox-row"><dt>${T().skillBranch}</dt><dd><button class="inline-link" data-open-type="skill" data-open-id="${esc(branch.id)}">${esc(branch.name)}</button></dd></div>
+            <div class="infobox-row"><dt>${T().skillTier}</dt><dd>K${sk.tier}${sk.pir ? " • PİR" : ""}</dd></div>
+            <div class="infobox-row"><dt>${T().skillCost}</dt><dd>${sk.cost} ${T().essence}</dd></div>
+            <div class="infobox-row"><dt>${T().skillArc}</dt><dd>${esc(sk.min_arc || "Perde I")}</dd></div>
+            <div class="infobox-row"><dt>${T().skillReq}</dt><dd>${reqHtml}</dd></div>
+          </dl>
+        </aside>
+      </div>`;
+  }
+
   if (type === "skill") {
     const b = d.skill_branches.find(x => x.id === id);
     if (!b) return backBar + `<div class="empty-state">${T().noResult}</div>`;
@@ -504,7 +563,7 @@ function renderDetail(d) {
             const skId = `sk-${b.id}-${sk.tier}`;
             const hidden = isLocked(sk.spoiler, skId);
             return `
-              <div class="skill-row">
+              <div class="skill-row ${hidden ? "" : "clickable-skill"}" ${hidden ? "" : `data-open-type="skill_item" data-open-id="${esc(b.id)}_${sk.tier}"`}>
                 <div class="skill-left">
                   <img class="skill-icon ${hidden ? "is-locked" : ""}" src="assets/img/skill_${esc(b.id)}_${sk.tier}.webp" alt="" />
                   <div>

@@ -754,35 +754,60 @@
           "cost": 1,
           "spoiler": 0,
           "name": "Fısıltı",
-          "short": "Yalanları sezer; +1 Telkin Zarı."
+          "short": "Yalanları sezer; +1 Telkin Zarı.",
+          "id": "telkin_1",
+          "min_arc": "Perde I",
+          "requires": null,
+          "pir": false,
+          "effect": "İnsanların ve genç vampirlerin yalanlarını sezer; basit telkin seçenekleri ve Telkin zarlarında +1 bonus açar."
         },
         {
           "tier": 2,
           "cost": 1,
           "spoiler": 0,
           "name": "Sisli Hafıza",
-          "short": "Tanık belleğini siler; Örtü korur."
+          "short": "Tanık belleğini siler; Örtü korur.",
+          "id": "telkin_2",
+          "min_arc": "Perde I",
+          "requires": "telkin_1",
+          "pir": false,
+          "effect": "Tanıkların son dakikalarını sisle örterek avlanmada ve sahnelerde Örtü kaybını azaltır; Telkin zarlarına +1 ekler."
         },
         {
           "tier": 3,
           "cost": 2,
           "spoiler": 2,
           "name": "Kukla İpi",
-          "short": "Güçlü iradeleri büker; +2 Telkin Zarı."
+          "short": "Güçlü iradeleri büker; +2 Telkin Zarı.",
+          "id": "telkin_3",
+          "min_arc": "Perde II",
+          "requires": "telkin_2",
+          "pir": false,
+          "effect": "Dirençli zihinlerin kilidini kırar; Kan Bağlısı ve politik pazarlık yollarında özel hamleler ve +2 Telkin zarı verir."
         },
         {
           "tier": 4,
           "cost": 3,
           "spoiler": 2,
           "name": "Gölge Çemberi",
-          "short": "Topluluk algısını yönetir; alarmı kısar."
+          "short": "Topluluk algısını yönetir; alarmı kısar.",
+          "id": "telkin_4",
+          "min_arc": "Perde III",
+          "requires": "telkin_3",
+          "pir": false,
+          "effect": "Aynı anda birden fazla hedefin algısını yönlendirir; fraksiyon alarm artışlarını yarıya indirir ve +2 Telkin zarı sağlar."
         },
         {
           "tier": 5,
           "cost": 4,
           "spoiler": 2,
           "name": "Zihin Mimarisi",
-          "short": "PİR: Meclis ve avcı saflarını yeniden yazar."
+          "short": "PİR: Meclis ve avcı saflarını yeniden yazar.",
+          "id": "telkin_5",
+          "min_arc": "Perde IV",
+          "requires": "telkin_4",
+          "pir": true,
+          "effect": "TELKİN PİRİ: Bütün bir salonun kararını ve belleğini tek hamlede yeniden yazar. Avlanmada sıfır Örtü kaybı ve tüm Telkin Relik Zarlarında +4 bonus."
         }
       ]
     },
@@ -797,35 +822,60 @@
           "cost": 1,
           "spoiler": 0,
           "name": "Avcı Sezgisi",
-          "short": "Pusuları sezer; Kusursuz Av (+35 Kan)."
+          "short": "Pusuları sezer; Kusursuz Av (+35 Kan).",
+          "id": "kan_1",
+          "min_arc": "Perde I",
+          "requires": null,
+          "pir": false,
+          "effect": "Gizli muhafızları, pusuları ve kurtadam kokusunu fark eder; Örtü kaybı olmadan Kusursuz Av ve +1 Kızıl Damar zarı açar."
         },
         {
           "tier": 2,
           "cost": 1,
           "spoiler": 0,
           "name": "Kan Zırhı",
-          "short": "Ölümcül darbeleri soğurur; +1 Zar."
+          "short": "Ölümcül darbeleri soğurur; +1 Zar.",
+          "id": "kan_2",
+          "min_arc": "Perde I",
+          "requires": "kan_1",
+          "pir": false,
+          "effect": "Fiziksel çatışmalarda ve başarısız zarlarda ölümcül darbeleri kanla karşılar; Kızıl Damar zarlarına +1 ekler."
         },
         {
           "tier": 3,
           "cost": 2,
           "spoiler": 2,
           "name": "Kadim Hüküm",
-          "short": "Odayı kan otoritesiyle susturur; +2 Zar."
+          "short": "Odayı kan otoritesiyle susturur; +2 Zar.",
+          "id": "kan_3",
+          "min_arc": "Perde II",
+          "requires": "kan_2",
+          "pir": false,
+          "effect": "Saf kadim vampir otoritesiyle kalabalıkları diz çöktürür; gözdağı zarlarına +2 ekler. Örtü riski yüksektir."
         },
         {
           "tier": 4,
           "cost": 3,
           "spoiler": 2,
           "name": "Kızıl Fırtına",
-          "short": "Asıl Doğa çarpışmalarında mutlak üstünlük."
+          "short": "Asıl Doğa çarpışmalarında mutlak üstünlük.",
+          "id": "kan_4",
+          "min_arc": "Perde III",
+          "requires": "kan_3",
+          "pir": false,
+          "effect": "Yırtıcı vampir ve Demir Kurt dönüşümlerine karşı kan üstünlüğü kurar; Kan Humması krizlerini bastırır ve +2 Zar verir."
         },
         {
           "tier": 5,
           "cost": 4,
           "spoiler": 2,
           "name": "Kan Hükümdarı",
-          "short": "PİR: Gündüz Yürüyüşü + Kritik Çatlak (1) bağışıklığı."
+          "short": "PİR: Gündüz Yürüyüşü + Kritik Çatlak (1) bağışıklığı.",
+          "id": "kan_5",
+          "min_arc": "Perde IV",
+          "requires": "kan_4",
+          "pir": true,
+          "effect": "KIZIL DAMAR PİRİ: Güneş lanetini kırar (Gündüz Yürüyüşü açılır). Fiziksel Relik Zarlarında +4 bonus verir ve Kritik Çatlak (1) sonuçlarını engeller."
         }
       ]
     },
@@ -840,35 +890,60 @@
           "cost": 1,
           "spoiler": 0,
           "name": "Dejavu Çatlağı",
-          "short": "Öngörü diyalogları; Aşınma -22 denge."
+          "short": "Öngörü diyalogları; Aşınma -22 denge.",
+          "id": "yanki_1",
+          "min_arc": "Perde I",
+          "requires": null,
+          "pir": false,
+          "effect": "Silinen 2026 zaman çizgisinden gizli Öngörü diyalogları açar; Sığınak dengelemede Aşınmayı 22 düşürür ve +1 Yankı zarı verir."
         },
         {
           "tier": 2,
           "cost": 1,
           "spoiler": 0,
           "name": "Kırık Saniye",
-          "short": "Kritik pazarlıkta ikinci şans; +1 Zar."
+          "short": "Kritik pazarlıkta ikinci şans; +1 Zar.",
+          "id": "yanki_2",
+          "min_arc": "Perde I",
+          "requires": "yanki_1",
+          "pir": false,
+          "effect": "Kritik bir pazarlıkta tek seferlik zaman kırılmasıyla hamleni geri almanı sağlar; Zaman Yankısı zarlarına +1 ekler."
         },
         {
           "tier": 3,
           "cost": 2,
           "spoiler": 2,
           "name": "Mühür Okuma",
-          "short": "Kızıl Relik şifrelerini çözer; +2 Zar."
+          "short": "Kızıl Relik şifrelerini çözer; +2 Zar.",
+          "id": "yanki_3",
+          "min_arc": "Perde II",
+          "requires": "yanki_2",
+          "pir": false,
+          "effect": "Kızıl Relik ve Kadim Çember mühürlerindeki kadim rünleri doğrudan okur; Relik zarlarına +2 bonus sağlar."
         },
         {
           "tier": 4,
           "cost": 3,
           "spoiler": 2,
           "name": "Zaman Çıpası",
-          "short": "Aşınma bedelini yarılar; Paradoks kalkanı."
+          "short": "Aşınma bedelini yarılar; Paradoks kalkanı.",
+          "id": "yanki_4",
+          "min_arc": "Perde III",
+          "requires": "yanki_3",
+          "pir": false,
+          "effect": "Öngörü ve zaman müdahalelerinin Zaman Aşınması bedelini yarıya indirir; Aşınma 100 Paradoks çöküşünü bir kez engeller."
         },
         {
           "tier": 5,
           "cost": 4,
           "spoiler": 2,
           "name": "Zamanın Mühürdarı",
-          "short": "PİR: Relik Zarını geri sar + Gerçek Zaman Çizgisi."
+          "short": "PİR: Relik Zarını geri sar + Gerçek Zaman Çizgisi.",
+          "id": "yanki_5",
+          "min_arc": "Perde IV",
+          "requires": "yanki_4",
+          "pir": true,
+          "effect": "ZAMAN YANKISI PİRİ: Başarısız bir Kızıl Relik Zarı atışını sahnede 1 kez geri sarıp yeniden atar; +4 Yankı zarı verir ve Perde V'te Gerçek Sonu açar."
         }
       ]
     }
