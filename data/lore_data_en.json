@@ -413,6 +413,99 @@
           "title": "Five Legacies & Millennium Leap",
           "desc": "Unlocks the Old Shipyard and Emerald Sanctum, survives the Silver Night Raid, and decides the Relic's fate at the Full Moon Summit."
         }
+      ],
+      "moments": [
+        {
+          "id": "p0_relic_shatter",
+          "img": "assets/img/moments/p0_relic_shatter.webp",
+          "spoiler": 0,
+          "title": "The Shattered Crimson Seal (2026)",
+          "desc": "A blinding fracture erupts in the execution hall, rewinding a full millennium."
+        },
+        {
+          "id": "a1_valeria_vow",
+          "img": "assets/img/moments/a1_valeria_vow.webp",
+          "spoiler": 2,
+          "title": "Silent Vow by the Hearth (1026)",
+          "desc": "Before the Full Moon storm, all masks and calculations melt away by the Velvet Manor fireplace."
+        },
+        {
+          "id": "a1_nyx_dice_trick",
+          "img": "assets/img/moments/a1_nyx_dice_trick.webp",
+          "spoiler": 1,
+          "title": "Rigged Bargain in the Cistern (1026)",
+          "desc": "Caught cheating with a wet stone in the Cistern, Nyx scatters the table with a laugh."
+        },
+        {
+          "id": "a1_nyx_dance",
+          "img": "assets/img/moments/a1_nyx_dance.webp",
+          "spoiler": 2,
+          "title": "Musicless Dance in the Cistern (1026)",
+          "desc": "A forbidden rhythm shared with Nyx under the torchlit reflections of the Thousand-Pillar Cistern."
+        },
+        {
+          "id": "a1_defne_ink",
+          "img": "assets/img/moments/a1_defne_ink.webp",
+          "spoiler": 1,
+          "title": "Ink Spill in the Tower (1026)",
+          "desc": "Startled by boots upstairs, Defne knocks over the inkwell in a frantic scramble to save parchments."
+        },
+        {
+          "id": "a1_defne_oath_vampire",
+          "img": "assets/img/moments/a1_defne_oath_vampire.webp",
+          "spoiler": 2,
+          "title": "Call of Blood: Turning Oath (Night 7)",
+          "desc": "Under the full moon, Time Echo blood flows into Defne's veins in an irreversible turn."
+        },
+        {
+          "id": "a1_defne_oath_bound",
+          "img": "assets/img/moments/a1_defne_oath_bound.webp",
+          "spoiler": 2,
+          "title": "Blood-Bound Oath (Night 7)",
+          "desc": "Sealed by a single drop of ancient blood, awakening the amber-eyed Daywalker guardian."
+        },
+        {
+          "id": "a1_ozan_lantern",
+          "img": "assets/img/moments/a1_ozan_lantern.webp",
+          "spoiler": 1,
+          "title": "An Old Echo Under the Lantern",
+          "desc": "A warm 2026 echo flashing back upon seeing Ozan in 1026: walking shoulder-to-shoulder laughing in the rain."
+        },
+        {
+          "id": "a1_kaira_fire_kiss",
+          "img": "assets/img/moments/a1_kaira_fire_kiss.webp",
+          "spoiler": 2,
+          "title": "Full Moon Fire (1026)",
+          "desc": "A fierce, breathless challenge from the alpha wolf on the Old Shipyard docks after the raid."
+        },
+        {
+          "id": "a1_mirela_alchemy",
+          "img": "assets/img/moments/a1_mirela_alchemy.webp",
+          "spoiler": 2,
+          "title": "Bubbling Vapor in the Emerald Alembic (1026)",
+          "desc": "A stray drop fills the alchemy room with green mist, sparking Mirela's first genuine laugh."
+        },
+        {
+          "id": "a1_boran_watch",
+          "img": "assets/img/moments/a1_boran_watch.webp",
+          "spoiler": 2,
+          "title": "Echo from the Wall's Foot",
+          "desc": "A memory bleeding through Time Echo: a quiet watch shared with Boran beneath the city walls."
+        },
+        {
+          "id": "a1_roderik_chess",
+          "img": "assets/img/moments/a1_roderik_chess.webp",
+          "spoiler": 2,
+          "title": "Chess of Two Strategists",
+          "desc": "A cold-blooded duel across the board with Roderik as pieces reset across centuries."
+        },
+        {
+          "id": "a1_fullmoon_altar",
+          "img": "assets/img/moments/a1_fullmoon_altar.webp",
+          "spoiler": 2,
+          "title": "Full Moon Altar & Millennium Leap (Night 7)",
+          "desc": "As the Crimson Relic's fate is sealed under the full moon, fractured time pulls consciousness forward a millennium."
+        }
       ]
     },
     {
@@ -442,6 +535,29 @@
           "title": "Crimson Ball Partner",
           "desc": "If chosen, escorts the Protagonist into the Grand Ballroom as guest of honor."
         }
+      ],
+      "moments": [
+        {
+          "id": "p0_velvet_debt",
+          "img": "assets/img/moments/p0_velvet_debt.webp",
+          "spoiler": 0,
+          "title": "Last Line in the Velvet Ledger (2026)",
+          "desc": "The thousand-year marble sovereign, the architect of the Silence Purge, and a debt in wet ink."
+        },
+        {
+          "id": "a1_valeria_vow",
+          "img": "assets/img/moments/a1_valeria_vow.webp",
+          "spoiler": 2,
+          "title": "Silent Vow by the Hearth (1026)",
+          "desc": "Before the Full Moon storm, all masks and calculations melt away by the Velvet Manor fireplace."
+        },
+        {
+          "id": "a1_summit_ball",
+          "img": "assets/img/moments/a1_summit_ball.webp",
+          "spoiler": 1,
+          "title": "The Crimson Founding Ball (Night 3)",
+          "desc": "Council, Pack, Bazaar, and a hidden scribe converge under hundreds of candles."
+        }
       ]
     },
     {
@@ -470,6 +586,36 @@
           "spoiler": 1,
           "title": "Masked Ball Infiltration",
           "desc": "If chosen, slips into the Grand Ballroom with the Protagonist via shadow paths."
+        }
+      ],
+      "moments": [
+        {
+          "id": "p0_underpass_bet",
+          "img": "assets/img/moments/p0_underpass_bet.webp",
+          "spoiler": 0,
+          "title": "Bet Under the Rain (2026)",
+          "desc": "A late-night bet between Ozan and Nyx over whether the Protagonist will walk into the Velvet Crypt alone again."
+        },
+        {
+          "id": "a1_nyx_dice_trick",
+          "img": "assets/img/moments/a1_nyx_dice_trick.webp",
+          "spoiler": 1,
+          "title": "Rigged Bargain in the Cistern (1026)",
+          "desc": "Caught cheating with a wet stone in the Cistern, Nyx scatters the table with a laugh."
+        },
+        {
+          "id": "a1_nyx_dance",
+          "img": "assets/img/moments/a1_nyx_dance.webp",
+          "spoiler": 2,
+          "title": "Musicless Dance in the Cistern (1026)",
+          "desc": "A forbidden rhythm shared with Nyx under the torchlit reflections of the Thousand-Pillar Cistern."
+        },
+        {
+          "id": "a1_summit_ball",
+          "img": "assets/img/moments/a1_summit_ball.webp",
+          "spoiler": 1,
+          "title": "The Crimson Founding Ball (Night 3)",
+          "desc": "Council, Pack, Bazaar, and a hidden scribe converge under hundreds of candles."
         }
       ]
     },
@@ -535,6 +681,43 @@
           "title": "Three-Way Choice",
           "desc": "Locks Defne's fate as Mortal, Vampire, or Blood-Bound—deciding whether Selin will exist in 2026."
         }
+      ],
+      "moments": [
+        {
+          "id": "a1_defne_ink",
+          "img": "assets/img/moments/a1_defne_ink.webp",
+          "spoiler": 1,
+          "title": "Ink Spill in the Tower (1026)",
+          "desc": "Startled by boots upstairs, Defne knocks over the inkwell in a frantic scramble to save parchments."
+        },
+        {
+          "id": "a1_silver_siege",
+          "img": "assets/img/moments/a1_silver_siege.webp",
+          "spoiler": 2,
+          "title": "Siege of the Silver Night (Night 6)",
+          "desc": "A desperate struggle amidst silver arrows and chains inside the Chronicler's Tower."
+        },
+        {
+          "id": "a1_defne_oath_vampire",
+          "img": "assets/img/moments/a1_defne_oath_vampire.webp",
+          "spoiler": 2,
+          "title": "Call of Blood: Turning Oath (Night 7)",
+          "desc": "Under the full moon, Time Echo blood flows into Defne's veins in an irreversible turn."
+        },
+        {
+          "id": "a1_defne_oath_bound",
+          "img": "assets/img/moments/a1_defne_oath_bound.webp",
+          "spoiler": 2,
+          "title": "Blood-Bound Oath (Night 7)",
+          "desc": "Sealed by a single drop of ancient blood, awakening the amber-eyed Daywalker guardian."
+        },
+        {
+          "id": "a1_summit_ball",
+          "img": "assets/img/moments/a1_summit_ball.webp",
+          "spoiler": 1,
+          "title": "The Crimson Founding Ball (Night 3)",
+          "desc": "Council, Pack, Bazaar, and a hidden scribe converge under hundreds of candles."
+        }
       ]
     },
     {
@@ -565,6 +748,15 @@
           "title": "Existence Paradox",
           "desc": "Born in 2026 only if Defne stayed mortal; erased from the timeline if Defne became Turned or Blood-Bound."
         }
+      ],
+      "moments": [
+        {
+          "id": "p0_selin_coffee",
+          "img": "assets/img/moments/p0_selin_coffee.webp",
+          "spoiler": 0,
+          "title": "Warm Coffee & Half a Sentence (2026)",
+          "desc": "Selin's stubborn smile at her office desk, three hours before she vanished."
+        }
       ]
     },
     {
@@ -588,6 +780,22 @@
           "title": "Old Shipyard Confrontation",
           "desc": "Tests the Stone Truce as leader of the Iron Pack once Mist Harbor opens."
         }
+      ],
+      "moments": [
+        {
+          "id": "p0_docks_standoff",
+          "img": "assets/img/moments/p0_docks_standoff.webp",
+          "spoiler": 0,
+          "title": "Cold War at Iron Docks (2026)",
+          "desc": "After a millennium without a truce, the veteran wolf holds the border beneath rusted cranes."
+        },
+        {
+          "id": "a1_kaira_fire_kiss",
+          "img": "assets/img/moments/a1_kaira_fire_kiss.webp",
+          "spoiler": 2,
+          "title": "Full Moon Fire (1026)",
+          "desc": "A fierce, breathless challenge from the alpha wolf on the Old Shipyard docks after the raid."
+        }
       ]
     },
     {
@@ -610,6 +818,29 @@
           "spoiler": 2,
           "title": "Gates of the Emerald Sanctum",
           "desc": "Reveals the Ancient Circle's secrets and the true nature of the Crimson Relic."
+        }
+      ],
+      "moments": [
+        {
+          "id": "a1_ozan_elixir",
+          "img": "assets/img/moments/a1_ozan_elixir.webp",
+          "spoiler": 2,
+          "title": "Miracle of the Emerald Elixir (Night 6)",
+          "desc": "Ancient alchemy seals the silver wound in Ozan's chest, halting his mortal clock."
+        },
+        {
+          "id": "a1_mirela_alchemy",
+          "img": "assets/img/moments/a1_mirela_alchemy.webp",
+          "spoiler": 2,
+          "title": "Bubbling Vapor in the Emerald Alembic (1026)",
+          "desc": "A stray drop fills the alchemy room with green mist, sparking Mirela's first genuine laugh."
+        },
+        {
+          "id": "a1_fullmoon_altar",
+          "img": "assets/img/moments/a1_fullmoon_altar.webp",
+          "spoiler": 2,
+          "title": "Full Moon Altar & Millennium Leap (Night 7)",
+          "desc": "As the Crimson Relic's fate is sealed under the full moon, fractured time pulls consciousness forward a millennium."
         }
       ]
     },
@@ -640,6 +871,29 @@
           "title": "Herald of the Silver Night",
           "desc": "Races to the Stone Cellar to warn of the raid and aids with the Emerald Elixir."
         }
+      ],
+      "moments": [
+        {
+          "id": "p0_underpass_bet",
+          "img": "assets/img/moments/p0_underpass_bet.webp",
+          "spoiler": 0,
+          "title": "Bet Under the Rain (2026)",
+          "desc": "A late-night bet between Ozan and Nyx over whether the Protagonist will walk into the Velvet Crypt alone again."
+        },
+        {
+          "id": "a1_ozan_lantern",
+          "img": "assets/img/moments/a1_ozan_lantern.webp",
+          "spoiler": 1,
+          "title": "An Old Echo Under the Lantern",
+          "desc": "A warm 2026 echo flashing back upon seeing Ozan in 1026: walking shoulder-to-shoulder laughing in the rain."
+        },
+        {
+          "id": "a1_ozan_elixir",
+          "img": "assets/img/moments/a1_ozan_elixir.webp",
+          "spoiler": 2,
+          "title": "Miracle of the Emerald Elixir (Night 6)",
+          "desc": "Ancient alchemy seals the silver wound in Ozan's chest, halting his mortal clock."
+        }
       ]
     },
     {
@@ -668,6 +922,29 @@
           "spoiler": 2,
           "title": "Boran's Rebellion",
           "desc": "Makes his decisive move during the five-faction clash at the Full Moon Summit."
+        }
+      ],
+      "moments": [
+        {
+          "id": "p0_relic_shatter",
+          "img": "assets/img/moments/p0_relic_shatter.webp",
+          "spoiler": 0,
+          "title": "The Shattered Crimson Seal (2026)",
+          "desc": "A blinding fracture erupts in the execution hall, rewinding a full millennium."
+        },
+        {
+          "id": "a1_boran_watch",
+          "img": "assets/img/moments/a1_boran_watch.webp",
+          "spoiler": 2,
+          "title": "Echo from the Wall's Foot",
+          "desc": "A memory bleeding through Time Echo: a quiet watch shared with Boran beneath the city walls."
+        },
+        {
+          "id": "a1_fullmoon_altar",
+          "img": "assets/img/moments/a1_fullmoon_altar.webp",
+          "spoiler": 2,
+          "title": "Full Moon Altar & Millennium Leap (Night 7)",
+          "desc": "As the Crimson Relic's fate is sealed under the full moon, fractured time pulls consciousness forward a millennium."
         }
       ]
     },
@@ -698,6 +975,29 @@
           "title": "Full Moon Summit",
           "desc": "Exerts political pressure over the judgment of the Crimson Relic."
         }
+      ],
+      "moments": [
+        {
+          "id": "p0_velvet_debt",
+          "img": "assets/img/moments/p0_velvet_debt.webp",
+          "spoiler": 0,
+          "title": "Last Line in the Velvet Ledger (2026)",
+          "desc": "The thousand-year marble sovereign, the architect of the Silence Purge, and a debt in wet ink."
+        },
+        {
+          "id": "a1_roderik_chess",
+          "img": "assets/img/moments/a1_roderik_chess.webp",
+          "spoiler": 2,
+          "title": "Chess of Two Strategists",
+          "desc": "A cold-blooded duel across the board with Roderik as pieces reset across centuries."
+        },
+        {
+          "id": "a1_fullmoon_altar",
+          "img": "assets/img/moments/a1_fullmoon_altar.webp",
+          "spoiler": 2,
+          "title": "Full Moon Altar & Millennium Leap (Night 7)",
+          "desc": "As the Crimson Relic's fate is sealed under the full moon, fractured time pulls consciousness forward a millennium."
+        }
       ]
     },
     {
@@ -720,6 +1020,15 @@
           "spoiler": 2,
           "title": "The Silver Night Raid",
           "desc": "Leads the silver-armed Hunter wing in an assault on the Chronicler's Tower."
+        }
+      ],
+      "moments": [
+        {
+          "id": "a1_silver_siege",
+          "img": "assets/img/moments/a1_silver_siege.webp",
+          "spoiler": 2,
+          "title": "Siege of the Silver Night (Night 6)",
+          "desc": "A desperate struggle amidst silver arrows and chains inside the Chronicler's Tower."
         }
       ]
     }
@@ -976,7 +1285,8 @@
       "kind": "story",
       "title": "The Crimson Seal Shatters",
       "desc": "During Roderik and Boran's execution, the seal cracks and time splinters.",
-      "location": "velvet_crypt"
+      "location": "velvet_crypt",
+      "img": "assets/img/moments/p0_relic_shatter.webp"
     },
     {
       "id": "arc1_awaken_1026",
@@ -1003,7 +1313,8 @@
       "kind": "story",
       "title": "The Crimson Founding Ball",
       "desc": "Council charter vote as all factions converge in the Grand Ballroom.",
-      "location": "velvet_crypt"
+      "location": "velvet_crypt",
+      "img": "assets/img/moments/a1_summit_ball.webp"
     },
     {
       "id": "arc1_docks_opened",
@@ -1030,7 +1341,8 @@
       "kind": "story",
       "title": "The Silver Night Raid",
       "desc": "The Chief Watcher's silver-armed wing strikes the Chronicler's Tower.",
-      "location": "city_gazette"
+      "location": "city_gazette",
+      "img": "assets/img/moments/a1_silver_siege.webp"
     },
     {
       "id": "arc1_relic_choice",
@@ -1039,7 +1351,8 @@
       "kind": "story",
       "title": "Fate of the Crimson Relic",
       "desc": "Five legacy flags lock in; the 1026 seal is completed.",
-      "location": "emerald_sanctum"
+      "location": "emerald_sanctum",
+      "img": "assets/img/moments/a1_fullmoon_altar.webp"
     },
     {
       "id": "millennium_leap",

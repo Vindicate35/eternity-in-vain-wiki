@@ -61,6 +61,7 @@ const UI = {
     homeLoc: "Ana Mekân",
     secTimeline: "Corvina Olay Çizelgesi (1026 ↔ 2026)",
     branchesTitle: "Kader Dalları & Alternatif Haller",
+    momentsTitle: "Önemli Anlar & Sahneler (CG)",
     conditionLabel: "Varlık Koşulu",
     secLegacy: "Perde I Miras & Seçim Dalları (2026'yı Şekillendiren Kararlar)",
     spTag: lvl => lvl === 1 ? "Perde I • Gece 1–3 Spoiler'ı" : "Perde I • Gece 4–7 Spoiler'ı"
@@ -127,6 +128,7 @@ const UI = {
     homeLoc: "Primary Location",
     secTimeline: "Corvina Timeline (1026 ↔ 2026)",
     branchesTitle: "Fate Branches & Alternate Forms",
+    momentsTitle: "Key Moments & Scenes (CG)",
     conditionLabel: "Existence Condition",
     secLegacy: "Act I Legacy & Choice Branches (Decisions Shaping 2026)",
     spTag: lvl => lvl === 1 ? "Act I • Nights 1–3 Spoiler" : "Act I • Nights 4–7 Spoiler"
@@ -343,10 +345,26 @@ function renderEventRows(events, prefix) {
       <div class="tl-head"><span class="tl-night">${esc(ev.night || ev.era)}</span>${locBtn}</div>
       <strong>${esc(ev.title)}</strong>
       <p style="margin:6px 0 0">${esc(ev.desc)}</p>
+      ${ev.img ? `<img class="tl-thumb" src="${esc(ev.img)}" alt="${esc(ev.title)}" data-lightbox="${esc(ev.img)}" data-lb-cap="${esc(ev.title + " — " + ev.desc)}" loading="lazy" />` : ""}
     </div>`;
   }).join("")}</div>`;
 }
 
+
+
+function renderMoments(moments, cid) {
+  if (!moments || !moments.length) return "";
+  return `<div class="grid" style="margin-top:12px">${moments.map((m, i) => {
+    const mid = `mom-${cid}-${m.id}`;
+    return wrapCard(mid, "var(--accent)", m.spoiler || 0, `
+      <div class="moment-img-wrap" data-lightbox="${esc(m.img)}" data-lb-cap="${esc(m.title + " — " + m.desc)}">
+        <img src="${esc(m.img)}" alt="${esc(m.title)}" loading="lazy" />
+      </div>
+      <h3>${esc(m.title)}</h3>
+      <p>${esc(m.desc)}</p>
+    `);
+  }).join("")}</div>`;
+}
 
 function renderBranches(branches, cid) {
   if (!branches || !branches.length) return "";
@@ -408,6 +426,7 @@ function renderDetail(d) {
           <h2>${T().appear}</h2>
           <p>${esc(c.appearance)}</p>
           ${c.branches ? `<h2>${T().branchesTitle}</h2>${renderBranches(c.branches, c.id)}` : ""}
+          ${c.moments && c.moments.length ? `<h2>${T().momentsTitle}</h2>${renderMoments(c.moments, c.id)}` : ""}
           ${c.timeline ? `<h2>${T().eventsTitle}</h2>${renderEventRows(c.timeline, "char-" + c.id)}` : ""}
         </article>
         <aside class="wiki-infobox">
@@ -668,3 +687,16 @@ document.getElementById("searchInput").addEventListener("input", e => {
 window.addEventListener("hashchange", () => { parseHash(); render(); });
 parseHash();
 loadLang(state.lang);
+
+
+document.addEventListener("click", e => {
+  const lb = e.target.closest("[data-lightbox]");
+  if (lb) {
+    e.stopPropagation();
+    const ov = document.createElement("div");
+    ov.className = "eiv-lightbox";
+    ov.innerHTML = `<img src="${esc(lb.dataset.lightbox)}" alt="" /><div class="eiv-lightbox-cap">${esc(lb.dataset.lbCap || "")}</div>`;
+    ov.addEventListener("click", () => ov.remove());
+    document.body.appendChild(ov);
+  }
+});

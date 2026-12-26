@@ -431,6 +431,99 @@
           "title": "Beş Miras & Mühür Atımı",
           "desc": "Eski Tersane ve Zümrüt Hane'yi açar, Gümüş Gece Baskını'nı göğüsler ve Dolunay Zirvesi'nde Kızıl Relik'in kaderini belirleyerek 2026'ya sıçrar."
         }
+      ],
+      "moments": [
+        {
+          "id": "p0_relic_shatter",
+          "img": "assets/img/moments/p0_relic_shatter.webp",
+          "spoiler": 0,
+          "title": "Kırılan Kızıl Mühür (2026)",
+          "desc": "İnfaz salonunda Boran'ın elinden taşan kör edici çatlak ve bin yılın geriye sarılışı."
+        },
+        {
+          "id": "a1_valeria_vow",
+          "img": "assets/img/moments/a1_valeria_vow.webp",
+          "spoiler": 2,
+          "title": "Şömine Başında Sessiz Yemin (1026)",
+          "desc": "Dolunay fırtınası öncesi Kadife Konak'ta tüm maskelerin ve hesapların eridiği gece."
+        },
+        {
+          "id": "a1_nyx_dice_trick",
+          "img": "assets/img/moments/a1_nyx_dice_trick.webp",
+          "spoiler": 1,
+          "title": "Sarnıçta Hileli Pazarlık (1026)",
+          "desc": "Nyx'in ıslak taşla bahis oynarken yakalanıp kahkahayla masayı dağıttığı gece."
+        },
+        {
+          "id": "a1_nyx_dance",
+          "img": "assets/img/moments/a1_nyx_dance.webp",
+          "spoiler": 2,
+          "title": "Sarnıçta Müziksiz Dans (1026)",
+          "desc": "Bin Sütun Sarnıcı'nda meşale yansımaları eşliğinde Nyx ile tutulan o yasak ritim."
+        },
+        {
+          "id": "a1_defne_ink",
+          "img": "assets/img/moments/a1_defne_ink.webp",
+          "spoiler": 1,
+          "title": "Kulede Mürekkep Kazası (1026)",
+          "desc": "Üst kattaki çizme sesinden irkilip hokkayı deviren Defne ile panikle parşömen kurtarma anı."
+        },
+        {
+          "id": "a1_defne_oath_vampire",
+          "img": "assets/img/moments/a1_defne_oath_vampire.webp",
+          "spoiler": 2,
+          "title": "Kanın Çağrısı: Dönüşüm Yemini (Gece 7)",
+          "desc": "Dolunay ışığında Zaman Yankısı kanının Defne'nin damarlarına aktığı geri dönüşsüz an."
+        },
+        {
+          "id": "a1_defne_oath_bound",
+          "img": "assets/img/moments/a1_defne_oath_bound.webp",
+          "spoiler": 2,
+          "title": "Dudaklarda Mühürlenen Kan Bağı (Gece 7)",
+          "desc": "Tek damla kadim kanla mühürlenen kehribar gözlü Güneş Yürüyen koruyucu yemini."
+        },
+        {
+          "id": "a1_ozan_lantern",
+          "img": "assets/img/moments/a1_ozan_lantern.webp",
+          "spoiler": 1,
+          "title": "Fener Altında Eski Bir Yankı",
+          "desc": "Ozan'ı 1026'da ilk gördüğünde zihnine sızan sıcak 2026 yankısı: yağmur altında omuz omuza yürüyüp gülebildikleri o gece."
+        },
+        {
+          "id": "a1_kaira_fire_kiss",
+          "img": "assets/img/moments/a1_kaira_fire_kiss.webp",
+          "spoiler": 2,
+          "title": "Dolunay Ateşi ve Kurt Tutkusu (1026)",
+          "desc": "Baskın sonrası Eski Tersane rıhtımında alfa kurdun vahşi meydan okuması."
+        },
+        {
+          "id": "a1_mirela_alchemy",
+          "img": "assets/img/moments/a1_mirela_alchemy.webp",
+          "spoiler": 2,
+          "title": "Zümrüt İmbikte Köpüren Buhar (1026)",
+          "desc": "Simya masasında yanlış bir damlanın ardından odayı saran yeşil duman ve ilk samimi gülüş."
+        },
+        {
+          "id": "a1_boran_watch",
+          "img": "assets/img/moments/a1_boran_watch.webp",
+          "spoiler": 2,
+          "title": "Sur Dibinden Kalan Yankı",
+          "desc": "Zaman Yankısı'ndan sızan bir anı: başka bir döngüde Boran ile sur dibinde paylaşılan sessiz bir nöbet."
+        },
+        {
+          "id": "a1_roderik_chess",
+          "img": "assets/img/moments/a1_roderik_chess.webp",
+          "spoiler": 2,
+          "title": "İki Stratejistin Satrancı",
+          "desc": "Dolunay zirvesi ve 2026 kulesinde Roderik ile taşların yeniden kurulduğu soğukkanlı düello."
+        },
+        {
+          "id": "a1_fullmoon_altar",
+          "img": "assets/img/moments/a1_fullmoon_altar.webp",
+          "spoiler": 2,
+          "title": "Dolunay Sunağı ve Mühür Atımı (Gece 7)",
+          "desc": "Dolunay gecesinde Kızıl Relik'in kaderi çizilirken bilinci bin yıl ileri çeken kırık zaman."
+        }
       ]
     },
     {
@@ -460,6 +553,29 @@
           "title": "Kızıl Kuruluş Balosu Partneri",
           "desc": "Seçilirse Ana Karakter baloya Valeria'nın kolunda onur konuğu olarak girer."
         }
+      ],
+      "moments": [
+        {
+          "id": "p0_velvet_debt",
+          "img": "assets/img/moments/p0_velvet_debt.webp",
+          "spoiler": 0,
+          "title": "Kadife Defter'deki Son Satır (2026)",
+          "desc": "Bin yıllık mermer hükümdar, Suskunluk Tasfiyesi'nin mimarı ve ıslak mürekkepli borç."
+        },
+        {
+          "id": "a1_valeria_vow",
+          "img": "assets/img/moments/a1_valeria_vow.webp",
+          "spoiler": 2,
+          "title": "Şömine Başında Sessiz Yemin (1026)",
+          "desc": "Dolunay fırtınası öncesi Kadife Konak'ta tüm maskelerin ve hesapların eridiği gece."
+        },
+        {
+          "id": "a1_summit_ball",
+          "img": "assets/img/moments/a1_summit_ball.webp",
+          "spoiler": 1,
+          "title": "Kızıl Kuruluş Balosu (Gece 3)",
+          "desc": "Meclis, Sürü, Çarşı ve gizli bir kâtibin yüzlerce mum ışığında aynı salonda kesiştiği gece."
+        }
       ]
     },
     {
@@ -488,6 +604,36 @@
           "spoiler": 1,
           "title": "Maskeli Balo Sızması",
           "desc": "Seçilirse baloya Nyx ile birlikte gölge yollarından girilir."
+        }
+      ],
+      "moments": [
+        {
+          "id": "p0_underpass_bet",
+          "img": "assets/img/moments/p0_underpass_bet.webp",
+          "spoiler": 0,
+          "title": "Yağmur Altında İddia (2026)",
+          "desc": "Ozan ile Nyx'in, Ana Karakter'in yine tek başına Mahzen'e gidip gitmeyeceği üzerine tutuştuğu gece iddiası."
+        },
+        {
+          "id": "a1_nyx_dice_trick",
+          "img": "assets/img/moments/a1_nyx_dice_trick.webp",
+          "spoiler": 1,
+          "title": "Sarnıçta Hileli Pazarlık (1026)",
+          "desc": "Nyx'in ıslak taşla bahis oynarken yakalanıp kahkahayla masayı dağıttığı gece."
+        },
+        {
+          "id": "a1_nyx_dance",
+          "img": "assets/img/moments/a1_nyx_dance.webp",
+          "spoiler": 2,
+          "title": "Sarnıçta Müziksiz Dans (1026)",
+          "desc": "Bin Sütun Sarnıcı'nda meşale yansımaları eşliğinde Nyx ile tutulan o yasak ritim."
+        },
+        {
+          "id": "a1_summit_ball",
+          "img": "assets/img/moments/a1_summit_ball.webp",
+          "spoiler": 1,
+          "title": "Kızıl Kuruluş Balosu (Gece 3)",
+          "desc": "Meclis, Sürü, Çarşı ve gizli bir kâtibin yüzlerce mum ışığında aynı salonda kesiştiği gece."
         }
       ]
     },
@@ -553,6 +699,43 @@
           "title": "Üç Seçenekli İradi Karar",
           "desc": "Defne'nin İnsan, Vampir veya Kan Bağlısı olacağı kesinleşir; 2026'da Selin'in var olup olmayacağı burada kilitlenir."
         }
+      ],
+      "moments": [
+        {
+          "id": "a1_defne_ink",
+          "img": "assets/img/moments/a1_defne_ink.webp",
+          "spoiler": 1,
+          "title": "Kulede Mürekkep Kazası (1026)",
+          "desc": "Üst kattaki çizme sesinden irkilip hokkayı deviren Defne ile panikle parşömen kurtarma anı."
+        },
+        {
+          "id": "a1_silver_siege",
+          "img": "assets/img/moments/a1_silver_siege.webp",
+          "spoiler": 2,
+          "title": "Gümüş Gece Kuşatması (Gece 6)",
+          "desc": "Kronikçi Kulesi'nde gümüş oklar ve zincirler arasında verilen ölüm kalım savaşı."
+        },
+        {
+          "id": "a1_defne_oath_vampire",
+          "img": "assets/img/moments/a1_defne_oath_vampire.webp",
+          "spoiler": 2,
+          "title": "Kanın Çağrısı: Dönüşüm Yemini (Gece 7)",
+          "desc": "Dolunay ışığında Zaman Yankısı kanının Defne'nin damarlarına aktığı geri dönüşsüz an."
+        },
+        {
+          "id": "a1_defne_oath_bound",
+          "img": "assets/img/moments/a1_defne_oath_bound.webp",
+          "spoiler": 2,
+          "title": "Dudaklarda Mühürlenen Kan Bağı (Gece 7)",
+          "desc": "Tek damla kadim kanla mühürlenen kehribar gözlü Güneş Yürüyen koruyucu yemini."
+        },
+        {
+          "id": "a1_summit_ball",
+          "img": "assets/img/moments/a1_summit_ball.webp",
+          "spoiler": 1,
+          "title": "Kızıl Kuruluş Balosu (Gece 3)",
+          "desc": "Meclis, Sürü, Çarşı ve gizli bir kâtibin yüzlerce mum ışığında aynı salonda kesiştiği gece."
+        }
       ]
     },
     {
@@ -583,6 +766,15 @@
           "title": "Varlık Paradoksu",
           "desc": "Defne ölümlü kalırsa Selin 2026'da doğar ve atalarından kalan izle buluşur; Defne Vampir (turned) veya Kan Bağlısı (bound) olursa Selin zaman çizgisinden tamamen silinir."
         }
+      ],
+      "moments": [
+        {
+          "id": "p0_selin_coffee",
+          "img": "assets/img/moments/p0_selin_coffee.webp",
+          "spoiler": 0,
+          "title": "Ilık Kahve ve Yarım Cümle (2026)",
+          "desc": "Kaçırılmadan üç saat önce Selin'in inatçı gülümsemesiyle ofiste bıraktığı son anı."
+        }
       ]
     },
     {
@@ -606,6 +798,22 @@
           "title": "Eski Tersane Yüzleşmesi",
           "desc": "Sis Limanı açıldığında Demir Sürü'nün lideri olarak Taş Ateşkes'in şartlarını sınar."
         }
+      ],
+      "moments": [
+        {
+          "id": "p0_docks_standoff",
+          "img": "assets/img/moments/p0_docks_standoff.webp",
+          "spoiler": 0,
+          "title": "Demir Rıhtım'da Soğuk Savaş (2026)",
+          "desc": "Ateşkessiz geçen bin yılın ardından paslı vinçler altında sınırı tutan yaşlı kurt."
+        },
+        {
+          "id": "a1_kaira_fire_kiss",
+          "img": "assets/img/moments/a1_kaira_fire_kiss.webp",
+          "spoiler": 2,
+          "title": "Dolunay Ateşi ve Kurt Tutkusu (1026)",
+          "desc": "Baskın sonrası Eski Tersane rıhtımında alfa kurdun vahşi meydan okuması."
+        }
       ]
     },
     {
@@ -628,6 +836,29 @@
           "spoiler": 2,
           "title": "Zümrüt Hane'nin Kapıları",
           "desc": "Ozan aracılığıyla Kadim Çember'in sırlarını ve Kızıl Relik'in doğasını açar."
+        }
+      ],
+      "moments": [
+        {
+          "id": "a1_ozan_elixir",
+          "img": "assets/img/moments/a1_ozan_elixir.webp",
+          "spoiler": 2,
+          "title": "Zümrüt İksiri Mucizesi (Gece 6)",
+          "desc": "Ozan'ın göğsündeki gümüş yarasının kadim simyayla mühürlenip ölümlü saatinin durduğu an."
+        },
+        {
+          "id": "a1_mirela_alchemy",
+          "img": "assets/img/moments/a1_mirela_alchemy.webp",
+          "spoiler": 2,
+          "title": "Zümrüt İmbikte Köpüren Buhar (1026)",
+          "desc": "Simya masasında yanlış bir damlanın ardından odayı saran yeşil duman ve ilk samimi gülüş."
+        },
+        {
+          "id": "a1_fullmoon_altar",
+          "img": "assets/img/moments/a1_fullmoon_altar.webp",
+          "spoiler": 2,
+          "title": "Dolunay Sunağı ve Mühür Atımı (Gece 7)",
+          "desc": "Dolunay gecesinde Kızıl Relik'in kaderi çizilirken bilinci bin yıl ileri çeken kırık zaman."
         }
       ]
     },
@@ -658,6 +889,29 @@
           "title": "Gümüş Gece Habercisi",
           "desc": "Taş Mahzen'e koşarak Başgözcü'nün baskınını haber verir ve Zümrüt iksiriyle kritik destek sağlar."
         }
+      ],
+      "moments": [
+        {
+          "id": "p0_underpass_bet",
+          "img": "assets/img/moments/p0_underpass_bet.webp",
+          "spoiler": 0,
+          "title": "Yağmur Altında İddia (2026)",
+          "desc": "Ozan ile Nyx'in, Ana Karakter'in yine tek başına Mahzen'e gidip gitmeyeceği üzerine tutuştuğu gece iddiası."
+        },
+        {
+          "id": "a1_ozan_lantern",
+          "img": "assets/img/moments/a1_ozan_lantern.webp",
+          "spoiler": 1,
+          "title": "Fener Altında Eski Bir Yankı",
+          "desc": "Ozan'ı 1026'da ilk gördüğünde zihnine sızan sıcak 2026 yankısı: yağmur altında omuz omuza yürüyüp gülebildikleri o gece."
+        },
+        {
+          "id": "a1_ozan_elixir",
+          "img": "assets/img/moments/a1_ozan_elixir.webp",
+          "spoiler": 2,
+          "title": "Zümrüt İksiri Mucizesi (Gece 6)",
+          "desc": "Ozan'ın göğsündeki gümüş yarasının kadim simyayla mühürlenip ölümlü saatinin durduğu an."
+        }
       ]
     },
     {
@@ -686,6 +940,29 @@
           "spoiler": 2,
           "title": "Boran'ın İsyanı",
           "desc": "Dolunay Zirvesi'nde beş fraksiyonun çarpıştığı an kendi hamlesini yapar."
+        }
+      ],
+      "moments": [
+        {
+          "id": "p0_relic_shatter",
+          "img": "assets/img/moments/p0_relic_shatter.webp",
+          "spoiler": 0,
+          "title": "Kırılan Kızıl Mühür (2026)",
+          "desc": "İnfaz salonunda Boran'ın elinden taşan kör edici çatlak ve bin yılın geriye sarılışı."
+        },
+        {
+          "id": "a1_boran_watch",
+          "img": "assets/img/moments/a1_boran_watch.webp",
+          "spoiler": 2,
+          "title": "Sur Dibinden Kalan Yankı",
+          "desc": "Zaman Yankısı'ndan sızan bir anı: başka bir döngüde Boran ile sur dibinde paylaşılan sessiz bir nöbet."
+        },
+        {
+          "id": "a1_fullmoon_altar",
+          "img": "assets/img/moments/a1_fullmoon_altar.webp",
+          "spoiler": 2,
+          "title": "Dolunay Sunağı ve Mühür Atımı (Gece 7)",
+          "desc": "Dolunay gecesinde Kızıl Relik'in kaderi çizilirken bilinci bin yıl ileri çeken kırık zaman."
         }
       ]
     },
@@ -716,6 +993,29 @@
           "title": "Dolunay Zirvesi",
           "desc": "Kızıl Relik'in hükmü sırasında siyasi ağırlığını ortaya koyar."
         }
+      ],
+      "moments": [
+        {
+          "id": "p0_velvet_debt",
+          "img": "assets/img/moments/p0_velvet_debt.webp",
+          "spoiler": 0,
+          "title": "Kadife Defter'deki Son Satır (2026)",
+          "desc": "Bin yıllık mermer hükümdar, Suskunluk Tasfiyesi'nin mimarı ve ıslak mürekkepli borç."
+        },
+        {
+          "id": "a1_roderik_chess",
+          "img": "assets/img/moments/a1_roderik_chess.webp",
+          "spoiler": 2,
+          "title": "İki Stratejistin Satrancı",
+          "desc": "Dolunay zirvesi ve 2026 kulesinde Roderik ile taşların yeniden kurulduğu soğukkanlı düello."
+        },
+        {
+          "id": "a1_fullmoon_altar",
+          "img": "assets/img/moments/a1_fullmoon_altar.webp",
+          "spoiler": 2,
+          "title": "Dolunay Sunağı ve Mühür Atımı (Gece 7)",
+          "desc": "Dolunay gecesinde Kızıl Relik'in kaderi çizilirken bilinci bin yıl ileri çeken kırık zaman."
+        }
       ]
     },
     {
@@ -738,6 +1038,15 @@
           "spoiler": 2,
           "title": "Gümüş Gece Baskını",
           "desc": "Gümüş silahlı Avcı kanadını Kronikçi Kulesi'ne sürerek şehri kana bulamaya çalışır."
+        }
+      ],
+      "moments": [
+        {
+          "id": "a1_silver_siege",
+          "img": "assets/img/moments/a1_silver_siege.webp",
+          "spoiler": 2,
+          "title": "Gümüş Gece Kuşatması (Gece 6)",
+          "desc": "Kronikçi Kulesi'nde gümüş oklar ve zincirler arasında verilen ölüm kalım savaşı."
         }
       ]
     }
@@ -994,7 +1303,8 @@
       "kind": "story",
       "title": "Kızıl Mühür Kırıldı",
       "desc": "Roderik ve Boran'ın infazında mühür çatlar; zaman parçalanır.",
-      "location": "velvet_crypt"
+      "location": "velvet_crypt",
+      "img": "assets/img/moments/p0_relic_shatter.webp"
     },
     {
       "id": "arc1_awaken_1026",
@@ -1021,7 +1331,8 @@
       "kind": "story",
       "title": "Kızıl Kuruluş Balosu",
       "desc": "Meclis tüzük oylaması ve tüm güçlerin aynı salonda kesişimi.",
-      "location": "velvet_crypt"
+      "location": "velvet_crypt",
+      "img": "assets/img/moments/a1_summit_ball.webp"
     },
     {
       "id": "arc1_docks_opened",
@@ -1048,7 +1359,8 @@
       "kind": "story",
       "title": "Gümüş Gece Baskını",
       "desc": "Başgözcü'nün gümüş silahlı kanadı kulede harekete geçer.",
-      "location": "city_gazette"
+      "location": "city_gazette",
+      "img": "assets/img/moments/a1_silver_siege.webp"
     },
     {
       "id": "arc1_relic_choice",
@@ -1057,7 +1369,8 @@
       "kind": "story",
       "title": "Kızıl Relik'in Kaderi",
       "desc": "Beş miras bayrağı kilitlenir; 1026 mührü tamamlanır.",
-      "location": "emerald_sanctum"
+      "location": "emerald_sanctum",
+      "img": "assets/img/moments/a1_fullmoon_altar.webp"
     },
     {
       "id": "millennium_leap",
