@@ -987,9 +987,45 @@
   ],
   "legacy_branches": [
     {
+      "id": "council_charter",
+      "spoiler": 1,
+      "title": "Night 3 • Council Charter (Crimson Founding Ball)",
+      "options": [
+        "Open Ledger (Freer but Fractured Veil)",
+        "Iron Decree (No Purge, Strict Controlled Order)"
+      ]
+    },
+    {
+      "id": "truce_state",
+      "spoiler": 2,
+      "title": "Nights 4–5 • Iron Pack Truce (Old Shipyard)",
+      "options": [
+        "Stone Truce Signed (Iron Pack in Balance)",
+        "Truce Failed (Cold War at the Harbor)"
+      ]
+    },
+    {
+      "id": "ozan_fate",
+      "spoiler": 2,
+      "title": "Night 6 • Ozan's Fate (Silver Night Raid)",
+      "options": [
+        "Ageless Mortal Ally via Emerald Elixir (Shadow Weave)",
+        "Lost in the Cistern"
+      ]
+    },
+    {
+      "id": "boran_loyalty",
+      "spoiler": 2,
+      "title": "Night 7 • Boran's Loyalty (Full Moon Summit)",
+      "options": [
+        "Wall-Foot Oath Kept (Loyal Brother-in-Arms)",
+        "Remained Under Roderik (Hardened Commander)"
+      ]
+    },
+    {
       "id": "relic_fate",
       "spoiler": 2,
-      "title": "Fate of the Crimson Relic (5 Outcomes)",
+      "title": "Night 7 • Fate of the Crimson Relic (5 Outcomes)",
       "options": [
         "Returned to Ancient Circle (Shared Balance)",
         "Founding Council Seal (Valeria & Council)",
@@ -999,49 +1035,13 @@
       ]
     },
     {
-      "id": "council_charter",
-      "spoiler": 1,
-      "title": "Council Charter (Night 3 Ball)",
-      "options": [
-        "Open Ledger (Freer but Fractured Veil)",
-        "Iron Decree (No Purge, Strict Controlled Order)"
-      ]
-    },
-    {
       "id": "defne_line",
       "spoiler": 2,
-      "title": "Defne & Selin Bloodline (Night 7)",
+      "title": "Night 7 • Defne & Selin Bloodline (Final Choice)",
       "options": [
         "Free Mortal Defne → Descendant Selin Born in 2026",
         "Equal Immortal Vampire Defne (Selin never born)",
         "Daywalker Blood-Bound Defne (Selin never born)"
-      ]
-    },
-    {
-      "id": "truce_state",
-      "spoiler": 2,
-      "title": "Iron Pack Truce (Old Shipyard)",
-      "options": [
-        "Stone Truce Signed (Iron Pack in Balance)",
-        "Truce Failed (Cold War at the Harbor)"
-      ]
-    },
-    {
-      "id": "boran_loyalty",
-      "spoiler": 2,
-      "title": "Boran's Loyalty (Night 7)",
-      "options": [
-        "Wall-Foot Oath Kept (Loyal Brother-in-Arms)",
-        "Remained Under Roderik (Hardened Commander)"
-      ]
-    },
-    {
-      "id": "ozan_fate",
-      "spoiler": 2,
-      "title": "Ozan's Fate (Night 6)",
-      "options": [
-        "Ageless Mortal Ally via Emerald Elixir (Shadow Weave)",
-        "Lost in the Cistern"
       ]
     }
   ]

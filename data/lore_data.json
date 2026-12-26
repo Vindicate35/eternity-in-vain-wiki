@@ -1005,9 +1005,45 @@
   ],
   "legacy_branches": [
     {
+      "id": "council_charter",
+      "spoiler": 1,
+      "title": "Gece 3 • Meclis Tüzüğü (Kızıl Kuruluş Balosu)",
+      "options": [
+        "Açık Defter (Özgürlükçü ama Çatlak Örtü)",
+        "Demir Ferman (Tasfiyesiz, Kontrollü Sert Düzen)"
+      ]
+    },
+    {
+      "id": "truce_state",
+      "spoiler": 2,
+      "title": "Gece 4–5 • Demir Sürü Ateşkesi (Eski Tersane)",
+      "options": [
+        "Taş Ateşkes İmzalandı (Demir Sürü Dengede)",
+        "Ateşkes Kurulamadı (Limanda Soğuk Savaş)"
+      ]
+    },
+    {
+      "id": "ozan_fate",
+      "spoiler": 2,
+      "title": "Gece 6 • Ozan'ın Kaderi (Gümüş Gece Baskını)",
+      "options": [
+        "Zümrüt İksiriyle Yaşlanmayan İnsan Dost (Gölge Örüsü)",
+        "Sarnıç'ta Kayıp"
+      ]
+    },
+    {
+      "id": "boran_loyalty",
+      "spoiler": 2,
+      "title": "Gece 7 • Boran'ın Sadakati (Dolunay Zirvesi)",
+      "options": [
+        "Sur Dibi Yemini Tutuldu (Sadık Silah Arkadaşı)",
+        "Roderik'in Emrinde Kaldı (Taşlaşmış Komutan)"
+      ]
+    },
+    {
       "id": "relic_fate",
       "spoiler": 2,
-      "title": "Kızıl Relik'in Kaderi (5 Sonuç)",
+      "title": "Gece 7 • Kızıl Relik'in Kaderi (5 Sonuç)",
       "options": [
         "Kadim Çember'e İade (Ortak Denge Vesayeti)",
         "Kurucu Meclis Mührü (Valeria & Konsey)",
@@ -1017,49 +1053,13 @@
       ]
     },
     {
-      "id": "council_charter",
-      "spoiler": 1,
-      "title": "Meclis Tüzüğü (Gece 3 Balosu)",
-      "options": [
-        "Açık Defter (Özgürlükçü ama Çatlak Örtü)",
-        "Demir Ferman (Tasfiyesiz, Kontrollü Sert Düzen)"
-      ]
-    },
-    {
       "id": "defne_line",
       "spoiler": 2,
-      "title": "Defne & Selin Hattı (Gece 7)",
+      "title": "Gece 7 • Defne & Selin Hattı (Final Kararı)",
       "options": [
         "Özgür İnsan Defne → 2026'da Torunu Selin Doğar",
         "Eşit Ölümsüz Vampir Defne (Selin hiç doğmaz)",
         "Güneş Yürüyen Kan Bağlısı Defne (Selin hiç doğmaz)"
-      ]
-    },
-    {
-      "id": "truce_state",
-      "spoiler": 2,
-      "title": "Demir Sürü Ateşkesi (Eski Tersane)",
-      "options": [
-        "Taş Ateşkes İmzalandı (Demir Sürü Dengede)",
-        "Ateşkes Kurulamadı (Limanda Soğuk Savaş)"
-      ]
-    },
-    {
-      "id": "boran_loyalty",
-      "spoiler": 2,
-      "title": "Boran'ın Sadakati (Gece 7)",
-      "options": [
-        "Sur Dibi Yemini Tutuldu (Sadık Silah Arkadaşı)",
-        "Roderik'in Emrinde Kaldı (Taşlaşmış Komutan)"
-      ]
-    },
-    {
-      "id": "ozan_fate",
-      "spoiler": 2,
-      "title": "Ozan'ın Kaderi (Gece 6)",
-      "options": [
-        "Zümrüt İksiriyle Yaşlanmayan İnsan Dost (Gölge Örüsü)",
-        "Sarnıç'ta Kayıp"
       ]
     }
   ]
