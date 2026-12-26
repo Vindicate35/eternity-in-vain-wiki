@@ -279,7 +279,8 @@
         "desc": "News and research bureau where Selin works late hours."
       },
       "residents": [
-        "defne_selin",
+        "defne",
+        "selin",
         "chief_watcher"
       ],
       "events": [
@@ -473,19 +474,42 @@
       ]
     },
     {
-      "id": "defne_selin",
-      "name": "Defne / Selin",
+      "id": "defne",
+      "name": "Defne",
       "color": "#D4A017",
       "faction": "hunters",
       "spoiler": 0,
-      "img_1026": "assets/img/defne_1026.webp",
-      "img_2026": "assets/img/selin_2026.webp",
-      "title_1026": "Defne — Chronicler's Tower Scribe & Hunter",
-      "title_2026": "Selin — City Gazette Reporter",
-      "appearance": "Sharp-eyed young woman with light brown/golden hair; carries a leather-bound notebook and silver dagger in 1026.",
+      "title_1026": "Chronicler's Tower Scribe & Hunter",
+      "title_2026": "Branch-Dependent (Mortal Ancestor / Vampire / Blood-Bound)",
+      "appearance": "Sharp-eyed young woman with light brown/golden hair; carries a leather notebook and silver dagger in 1026, shifting into vampire or amber-eyed Daywalker forms if transformed.",
       "bio_1026": "Clever scribe and hunter keeping late records at the Dawn Watchers' archive—the start of a thousand-year trail.",
-      "bio_2026": "Defne's descendant and Aras's sole human anchor outside the night world. Uncovers the Crimson Relic's trail in old archives.",
+      "bio_2026": "Splits into three fates on Night 7: if she remains mortal, her descendant Selin is born in 2026; if Turned or Blood-Bound, Defne survives to 2026 herself and Selin is never born.",
+      "img_1026": "assets/img/defne_1026.webp",
+      "img_2026": "assets/img/defne_turned_2026.webp",
       "home_location": "city_gazette",
+      "branches": [
+        {
+          "key": "descendant",
+          "spoiler": 2,
+          "title": "Free Mortal (descendant)",
+          "img": "assets/img/defne_1026.webp",
+          "desc": "Defne remains human in 1026, leaving keepsakes and archive traces for her bloodline; her descendant Selin is born in 2026."
+        },
+        {
+          "key": "turned",
+          "spoiler": 2,
+          "title": "Equal Immortal Vampire (turned)",
+          "img": "assets/img/defne_turned_2026.webp",
+          "desc": "Turned into a vampire on Night 7 (1026 & modern 2026 forms). Remembers the Protagonist clearly in 2026—but Selin is never born."
+        },
+        {
+          "key": "bound",
+          "spoiler": 2,
+          "title": "Daywalker Blood-Bound (bound)",
+          "img": "assets/img/defne_bound.webp",
+          "desc": "Sealed by an ancient amber-eyed guardian oath. Survives to 2026—but Selin is never born."
+        }
+      ],
       "timeline": [
         {
           "night": "Nights 1–2",
@@ -496,14 +520,50 @@
         {
           "night": "Night 3",
           "spoiler": 1,
-          "title": "Attending the Ball",
-          "desc": "If chosen, accompanies the Protagonist to the Crimson Founding Ball."
+          "title": "Crimson Founding Ball",
+          "desc": "If chosen, accompanies the Protagonist to the Grand Ballroom."
         },
         {
           "night": "Night 6",
           "spoiler": 2,
-          "title": "Silver Night Peril",
-          "desc": "Protecting Defne during the tower raid becomes the night's defining test."
+          "title": "Silver Night Raid",
+          "desc": "Protecting Defne during the Chief Watcher's tower raid is the night's defining test."
+        },
+        {
+          "night": "Night 7",
+          "spoiler": 2,
+          "title": "Three-Way Choice",
+          "desc": "Locks Defne's fate as Mortal, Vampire, or Blood-Bound—deciding whether Selin will exist in 2026."
+        }
+      ]
+    },
+    {
+      "id": "selin",
+      "name": "Selin",
+      "color": "#E0B84C",
+      "faction": "hunters",
+      "spoiler": 0,
+      "condition": "Present in Original 2026 • In Altered 2026, exists ONLY if Defne stays mortal (descendant); if Defne is Turned or Blood-Bound, Selin is never born.",
+      "title_1026": "Not Yet Born (Ancestor: Defne)",
+      "title_2026": "City Gazette Reporter (Conditional Character)",
+      "appearance": "Young reporter with a tired yet stubborn smile, working late at the City Gazette.",
+      "bio_1026": "Not yet born in 1026; Defne's records plant the trail Selin will uncover a millennium later.",
+      "bio_2026": "Defne's descendant and the Protagonist's sole human anchor outside the night world. Kidnapped in Original 2026 after digging into Dawn Watchers archives; her existence in Altered 2026 depends entirely on Defne's Night 7 fate.",
+      "img_1026": "assets/img/selin_2026.webp",
+      "img_2026": "assets/img/selin_2026.webp",
+      "home_location": "city_gazette",
+      "timeline": [
+        {
+          "night": "Prologue (2026)",
+          "spoiler": 0,
+          "title": "Three Hours Ago & Disappearance",
+          "desc": "After probing Dawn Watchers archives, Selin vanishes from her office, leaving cold coffee and an unfinished note."
+        },
+        {
+          "night": "Altered 2026",
+          "spoiler": 2,
+          "title": "Existence Paradox",
+          "desc": "Born in 2026 only if Defne stayed mortal; erased from the timeline if Defne became Turned or Blood-Bound."
         }
       ]
     },
@@ -923,6 +983,66 @@
       "title": "Altered Corvina",
       "desc": "On the brink of war in 2026, old bonds are forged anew.",
       "location": "haven"
+    }
+  ],
+  "legacy_branches": [
+    {
+      "id": "relic_fate",
+      "spoiler": 2,
+      "title": "Fate of the Crimson Relic (5 Outcomes)",
+      "options": [
+        "Returned to Ancient Circle (Shared Balance)",
+        "Founding Council Seal (Valeria & Council)",
+        "Entrusted to Iron Pack (Mist Harbor Guard)",
+        "Buried in Thousand-Pillar Cistern (Shadow Weave)",
+        "Destroyed! (The Veil Collapses — Open War Era)"
+      ]
+    },
+    {
+      "id": "council_charter",
+      "spoiler": 1,
+      "title": "Council Charter (Night 3 Ball)",
+      "options": [
+        "Open Ledger (Freer but Fractured Veil)",
+        "Iron Decree (No Purge, Strict Controlled Order)"
+      ]
+    },
+    {
+      "id": "defne_line",
+      "spoiler": 2,
+      "title": "Defne & Selin Bloodline (Night 7)",
+      "options": [
+        "Free Mortal Defne → Descendant Selin Born in 2026",
+        "Equal Immortal Vampire Defne (Selin never born)",
+        "Daywalker Blood-Bound Defne (Selin never born)"
+      ]
+    },
+    {
+      "id": "truce_state",
+      "spoiler": 2,
+      "title": "Iron Pack Truce (Old Shipyard)",
+      "options": [
+        "Stone Truce Signed (Iron Pack in Balance)",
+        "Truce Failed (Cold War at the Harbor)"
+      ]
+    },
+    {
+      "id": "boran_loyalty",
+      "spoiler": 2,
+      "title": "Boran's Loyalty (Night 7)",
+      "options": [
+        "Wall-Foot Oath Kept (Loyal Brother-in-Arms)",
+        "Remained Under Roderik (Hardened Commander)"
+      ]
+    },
+    {
+      "id": "ozan_fate",
+      "spoiler": 2,
+      "title": "Ozan's Fate (Night 6)",
+      "options": [
+        "Ageless Mortal Ally via Emerald Elixir (Shadow Weave)",
+        "Lost in the Cistern"
+      ]
     }
   ]
 }

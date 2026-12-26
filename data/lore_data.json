@@ -297,7 +297,8 @@
         "desc": "Selin'in geç saatlere kadar çalıştığı haber ve araştırma bürosu."
       },
       "residents": [
-        "defne_selin",
+        "defne",
+        "selin",
         "chief_watcher"
       ],
       "events": [
@@ -491,19 +492,42 @@
       ]
     },
     {
-      "id": "defne_selin",
-      "name": "Defne / Selin",
+      "id": "defne",
+      "name": "Defne",
       "color": "#D4A017",
       "faction": "hunters",
       "spoiler": 0,
-      "title_1026": "Defne — Kronikçi Kulesi Kâtibi & Avcı",
-      "title_2026": "Selin — Şehir Gazetesi Muhabiri",
-      "appearance": "Açık kahverengi / altın tonlu saçlı, keskin bakışlı genç kadın. 1026'da deri ciltli not defteri ve gümüş hançer taşır.",
-      "bio_1026": "Şafak Gözcüleri arşivinde geç saatlere kadar kayıt tutan zeki kâtip ve avcı. Ataları üzerinden bin yıllık izin başlangıcıdır.",
-      "bio_2026": "Defne'nin torunu ve Aras'ın gece dünyası dışındaki tek insan bağı. Şafak Gözcüleri arşivlerini kurcalayarak Kızıl Relik'in izine ulaşır.",
+      "title_1026": "Kronikçi Kulesi Kâtibi & Avcı",
+      "title_2026": "Kader Seçimine Bağlı (Ölümlü Atası / Vampir / Kan Bağlısı)",
+      "appearance": "Açık kahverengi / altın tonlu saçlı, keskin bakışlı genç kadın. 1026'da deri ciltli not defteri ve gümüş hançer taşır; dönüşürse vampir veya kehribar gözlü Güneş Yürüyen formuna geçer.",
+      "bio_1026": "Şafak Gözcüleri arşivinde geç saatlere kadar kayıt tutan zeki kâtip ve avcı. Bin yıllık izin başlangıcıdır.",
+      "bio_2026": "Oyuncunun Gece 7'deki iradi kararına göre üç farklı kadere ayrılır: ölümlü kalırsa 2026'da torunu Selin doğar; Vampir veya Kan Bağlısı olursa 2026'ya bizzat ulaşır ve Selin hiç doğmaz.",
       "img_1026": "assets/img/defne_1026.webp",
-      "img_2026": "assets/img/selin_2026.webp",
+      "img_2026": "assets/img/defne_turned_2026.webp",
       "home_location": "city_gazette",
+      "branches": [
+        {
+          "key": "descendant",
+          "spoiler": 2,
+          "title": "Özgür İnsan (descendant)",
+          "img": "assets/img/defne_1026.webp",
+          "desc": "Defne 1026'da ölümlü kalır. Yakınlığa göre soyuna özel emanet ve arşiv kayıtları bırakır; 2026'da torunu Selin doğar."
+        },
+        {
+          "key": "turned",
+          "spoiler": 2,
+          "title": "Eşit Ölümsüz Vampir (turned)",
+          "img": "assets/img/defne_turned_2026.webp",
+          "desc": "Gece 7'de vampir olur (1026 ve 2026 modern formları). 2026'da Ana Karakter'i çok daha net hatırlar — ancak bu çizgide Selin hiç doğmaz."
+        },
+        {
+          "key": "bound",
+          "spoiler": 2,
+          "title": "Güneş Yürüyen Kan Bağlısı (bound)",
+          "img": "assets/img/defne_bound.webp",
+          "desc": "Kehribar gözlü ölümsüz koruyucu yeminiyle mühürlenir. 2026'ya kadar hayatta kalır — ancak bu çizgide Selin hiç doğmaz."
+        }
+      ],
       "timeline": [
         {
           "night": "Gece 1–2",
@@ -514,14 +538,50 @@
         {
           "night": "Gece 3",
           "spoiler": 1,
-          "title": "Baloya Giriş",
-          "desc": "Seçilirse Kızıl Kuruluş Balosu'na Defne ile birlikte katılınır."
+          "title": "Kızıl Kuruluş Balosu",
+          "desc": "Seçilirse baloya Defne ile birlikte girilir."
         },
         {
           "night": "Gece 6",
           "spoiler": 2,
-          "title": "Gümüş Gece Tehlikesi",
-          "desc": "Kuleye yapılan baskında Defne'yi korumak gecenin en kritik sınavına dönüşür."
+          "title": "Gümüş Gece Baskını",
+          "desc": "Başgözcü'nün kule baskınında Defne'yi korumak gecenin en kritik sınavıdır."
+        },
+        {
+          "night": "Gece 7",
+          "spoiler": 2,
+          "title": "Üç Seçenekli İradi Karar",
+          "desc": "Defne'nin İnsan, Vampir veya Kan Bağlısı olacağı kesinleşir; 2026'da Selin'in var olup olmayacağı burada kilitlenir."
+        }
+      ]
+    },
+    {
+      "id": "selin",
+      "name": "Selin",
+      "color": "#E0B84C",
+      "faction": "hunters",
+      "spoiler": 0,
+      "condition": "Orijinal 2026'da mevcut • Değişmiş 2026'da yalnızca Defne ölümlü kalırsa (descendant) doğar; Defne Vampir veya Kan Bağlısı olursa Selin hiç doğmaz.",
+      "title_1026": "Henüz Doğmadı (Atası: Defne)",
+      "title_2026": "Şehir Gazetesi Muhabiri (Koşullu Karakter)",
+      "appearance": "Yorgun ama inatçı gülümsemeli genç gazeteci; Şehir Gazetesi'nde geç saatlere kadar çalışır.",
+      "bio_1026": "1026 yılında henüz yaşamamaktadır; ancak Defne'nin tuttuğu kayıtlar bin yıl sonra Selin'in önüne düşecek izin başlangıcıdır.",
+      "bio_2026": "Defne'nin torunu ve Ana Karakter'in gece dünyası dışındaki tek insan bağı. Orijinal 2026'da Şafak Gözcüleri arşivini kurcaladığı için kaçırılır. Değişmiş 2026'da varlığı tamamen Defne'nin Gece 7 kaderine bağlıdır.",
+      "img_1026": "assets/img/selin_2026.webp",
+      "img_2026": "assets/img/selin_2026.webp",
+      "home_location": "city_gazette",
+      "timeline": [
+        {
+          "night": "Önsöz (2026)",
+          "spoiler": 0,
+          "title": "Üç Saat Önce & Kaçırılış",
+          "desc": "Şafak Gözcüleri arşivini kurcalayan Selin, ofisinde soğumuş kahvesini ve yarım kalan notunu bırakarak ortadan kaybolur."
+        },
+        {
+          "night": "Değişmiş 2026",
+          "spoiler": 2,
+          "title": "Varlık Paradoksu",
+          "desc": "Defne ölümlü kalırsa Selin 2026'da doğar ve atalarından kalan izle buluşur; Defne Vampir (turned) veya Kan Bağlısı (bound) olursa Selin zaman çizgisinden tamamen silinir."
         }
       ]
     },
@@ -941,6 +1001,66 @@
       "title": "Değişmiş Corvina",
       "desc": "Büyük savaşın eşiğindeki 2026'da bağlar yeniden kurulur.",
       "location": "haven"
+    }
+  ],
+  "legacy_branches": [
+    {
+      "id": "relic_fate",
+      "spoiler": 2,
+      "title": "Kızıl Relik'in Kaderi (5 Sonuç)",
+      "options": [
+        "Kadim Çember'e İade (Ortak Denge Vesayeti)",
+        "Kurucu Meclis Mührü (Valeria & Konsey)",
+        "Demir Sürü Emaneti (Sis Limanı Koruması)",
+        "Bin Sütun Sarnıcı'na Gömüldü (Gölge Örüsü)",
+        "Parçalandı! (Örtü Çöktü — Açık Savaş Çağı)"
+      ]
+    },
+    {
+      "id": "council_charter",
+      "spoiler": 1,
+      "title": "Meclis Tüzüğü (Gece 3 Balosu)",
+      "options": [
+        "Açık Defter (Özgürlükçü ama Çatlak Örtü)",
+        "Demir Ferman (Tasfiyesiz, Kontrollü Sert Düzen)"
+      ]
+    },
+    {
+      "id": "defne_line",
+      "spoiler": 2,
+      "title": "Defne & Selin Hattı (Gece 7)",
+      "options": [
+        "Özgür İnsan Defne → 2026'da Torunu Selin Doğar",
+        "Eşit Ölümsüz Vampir Defne (Selin hiç doğmaz)",
+        "Güneş Yürüyen Kan Bağlısı Defne (Selin hiç doğmaz)"
+      ]
+    },
+    {
+      "id": "truce_state",
+      "spoiler": 2,
+      "title": "Demir Sürü Ateşkesi (Eski Tersane)",
+      "options": [
+        "Taş Ateşkes İmzalandı (Demir Sürü Dengede)",
+        "Ateşkes Kurulamadı (Limanda Soğuk Savaş)"
+      ]
+    },
+    {
+      "id": "boran_loyalty",
+      "spoiler": 2,
+      "title": "Boran'ın Sadakati (Gece 7)",
+      "options": [
+        "Sur Dibi Yemini Tutuldu (Sadık Silah Arkadaşı)",
+        "Roderik'in Emrinde Kaldı (Taşlaşmış Komutan)"
+      ]
+    },
+    {
+      "id": "ozan_fate",
+      "spoiler": 2,
+      "title": "Ozan'ın Kaderi (Gece 6)",
+      "options": [
+        "Zümrüt İksiriyle Yaşlanmayan İnsan Dost (Gölge Örüsü)",
+        "Sarnıç'ta Kayıp"
+      ]
     }
   ]
 }

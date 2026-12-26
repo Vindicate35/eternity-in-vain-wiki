@@ -52,6 +52,9 @@ const UI = {
     eventsTitle: "Olay Çizelgesi",
     homeLoc: "Ana Mekân",
     secTimeline: "Corvina Olay Çizelgesi (1026 ↔ 2026)",
+    branchesTitle: "Kader Dalları & Alternatif Haller",
+    conditionLabel: "Varlık Koşulu",
+    secLegacy: "Perde I Miras & Seçim Dalları (2026'yı Şekillendiren Kararlar)",
     spTag: lvl => lvl === 1 ? "Perde I • Gece 1–3 Spoiler'ı" : "Perde I • Gece 4–7 Spoiler'ı"
   },
   en: {
@@ -107,6 +110,9 @@ const UI = {
     eventsTitle: "Timeline of Events",
     homeLoc: "Primary Location",
     secTimeline: "Corvina Timeline (1026 ↔ 2026)",
+    branchesTitle: "Fate Branches & Alternate Forms",
+    conditionLabel: "Existence Condition",
+    secLegacy: "Act I Legacy & Choice Branches (Decisions Shaping 2026)",
     spTag: lvl => lvl === 1 ? "Act I • Nights 1–3 Spoiler" : "Act I • Nights 4–7 Spoiler"
   }
 };
@@ -325,10 +331,24 @@ function renderEventRows(events, prefix) {
   }).join("")}</div>`;
 }
 
+
+function renderBranches(branches, cid) {
+  if (!branches || !branches.length) return "";
+  return `<div class="grid" style="margin-top:12px">${branches.map((b, i) => {
+    const bid = `br-${cid}-${i}`;
+    return wrapCard(bid, "var(--accent)", b.spoiler || 2, `
+      ${b.img ? `<div class="char-portrait"><img src="${esc(b.img)}" alt="${esc(b.title)}" loading="lazy" /></div>` : ""}
+      <h3>${esc(b.title)}</h3>
+      <p>${esc(b.desc)}</p>
+    `);
+  }).join("")}</div>`;
+}
+
 function renderTimeline(d) {
   const items = (d.timeline || []).filter(ev => matchQuery(`${ev.era} ${ev.title} ${ev.desc}`));
   if (!items.length) return `<div class="empty-state">${T().noResult}</div>`;
-  return `<h2 class="section-title">${T().secTimeline}</h2>${renderEventRows(items, "global-tl")}`;
+  const leg = (d.legacy_branches || []).map((lb, i) => wrapCard(`leg-${lb.id}`, "var(--accent)", lb.spoiler || 2, `<h3>${esc(lb.title)}</h3><ul style="margin:8px 0 0;padding-left:18px">${lb.options.map(o => `<li style="margin-bottom:5px">${esc(o)}</li>`).join("")}</ul>`)).join("");
+  return `<h2 class="section-title">${T().secTimeline}</h2>${renderEventRows(items, "global-tl")}<h2 class="section-title" style="margin-top:32px">${T().secLegacy}</h2><div class="grid">${leg}</div>`;
 }
 
 function renderComics(d) {
@@ -368,8 +388,10 @@ function renderDetail(d) {
           <p>${esc(c.bio_1026)}</p>
           <h2>${T().era2026Title}</h2>
           <p>${esc(c.bio_2026)}</p>
+          ${c.condition ? `<div class="tl-item" style="margin:14px 0"><strong class="tl-night">${T().conditionLabel}</strong><p style="margin:6px 0 0">${esc(c.condition)}</p></div>` : ""}
           <h2>${T().appear}</h2>
           <p>${esc(c.appearance)}</p>
+          ${c.branches ? `<h2>${T().branchesTitle}</h2>${renderBranches(c.branches, c.id)}` : ""}
           ${c.timeline ? `<h2>${T().eventsTitle}</h2>${renderEventRows(c.timeline, "char-" + c.id)}` : ""}
         </article>
         <aside class="wiki-infobox">
