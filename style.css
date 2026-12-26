@@ -740,3 +740,48 @@ html[data-era="2026"] .wiki-infobox {
   .wiki-page { grid-template-columns: 1fr; }
   .wiki-infobox { order: -1; }
 }
+
+/* === v8: Olay Cizelgesi + Satir Bazli Spoiler === */
+.tl-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.tl-item {
+  background: rgba(12, 9, 18, 0.72);
+  border: 1px solid rgba(212, 160, 23, 0.22);
+  border-left: 3px solid var(--accent);
+  padding: 14px 16px;
+}
+
+html[data-era="2026"] .tl-item {
+  border-color: rgba(92, 214, 255, 0.22);
+  border-left-color: var(--accent);
+}
+
+.tl-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.tl-night {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.tl-locked {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  color: var(--muted);
+  font-style: italic;
+}

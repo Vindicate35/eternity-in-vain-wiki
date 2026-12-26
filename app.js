@@ -11,6 +11,7 @@ const UI = {
       ["characters", "Karakterler"],
       ["locations", "Mekânlar"],
       ["factions", "Gruplar"],
+      ["timeline", "Olay Çizelgesi"],
       ["comics", "Çizgi Romanlar"]
     ],
     searchPh: "Vikide ara (ör. Nyx, Örtü, Sarnıç)...",
@@ -47,6 +48,10 @@ const UI = {
     backBtn: "← Listeye Dön",
     relatedChars: "İlgili Karakterler",
     relatedLocs: "Bağlı Mekânlar",
+    residents: "Burada Bulunanlar",
+    eventsTitle: "Olay Çizelgesi",
+    homeLoc: "Ana Mekân",
+    secTimeline: "Corvina Olay Çizelgesi (1026 ↔ 2026)",
     spTag: lvl => lvl === 1 ? "Perde I • Gece 1–3 Spoiler'ı" : "Perde I • Gece 4–7 Spoiler'ı"
   },
   en: {
@@ -61,6 +66,7 @@ const UI = {
       ["characters", "Characters"],
       ["locations", "Locations"],
       ["factions", "Factions"],
+      ["timeline", "Timeline"],
       ["comics", "Comics"]
     ],
     searchPh: "Search wiki (e.g. Nyx, Veil, Cistern)...",
@@ -97,6 +103,10 @@ const UI = {
     backBtn: "← Back to List",
     relatedChars: "Related Characters",
     relatedLocs: "Connected Locations",
+    residents: "Key Residents",
+    eventsTitle: "Timeline of Events",
+    homeLoc: "Primary Location",
+    secTimeline: "Corvina Timeline (1026 ↔ 2026)",
     spTag: lvl => lvl === 1 ? "Act I • Nights 1–3 Spoiler" : "Act I • Nights 4–7 Spoiler"
   }
 };
@@ -294,6 +304,33 @@ function renderFactions(d) {
     </div>`;
 }
 
+
+function renderEventRows(events, prefix) {
+  if (!events || !events.length) return "";
+  return `<div class="tl-list">${events.map((ev, i) => {
+    const eid = `${prefix}-ev-${i}`;
+    const hidden = isLocked(ev.spoiler || 0, eid);
+    if (hidden) {
+      return `<div class="tl-item tl-locked">
+        <span><strong class="tl-night">${esc(ev.night || ev.era)}</strong> — ${T().spTag(ev.spoiler)}</span>
+        <button type="button" class="btn" style="padding:3px 10px;font-size:12px" data-reveal="${eid}">${T().openBtn}</button>
+      </div>`;
+    }
+    const locBtn = ev.location ? `<button class="inline-link" style="font-size:13px" data-open-type="location" data-open-id="${esc(ev.location)}">${T().viewPage}</button>` : "";
+    return `<div class="tl-item">
+      <div class="tl-head"><span class="tl-night">${esc(ev.night || ev.era)}</span>${locBtn}</div>
+      <strong>${esc(ev.title)}</strong>
+      <p style="margin:6px 0 0">${esc(ev.desc)}</p>
+    </div>`;
+  }).join("")}</div>`;
+}
+
+function renderTimeline(d) {
+  const items = (d.timeline || []).filter(ev => matchQuery(`${ev.era} ${ev.title} ${ev.desc}`));
+  if (!items.length) return `<div class="empty-state">${T().noResult}</div>`;
+  return `<h2 class="section-title">${T().secTimeline}</h2>${renderEventRows(items, "global-tl")}`;
+}
+
 function renderComics(d) {
   const items = d.comics.filter(c => matchQuery(`${c.issue} ${c.title} ${c.desc}`));
   return `
@@ -333,6 +370,7 @@ function renderDetail(d) {
           <p>${esc(c.bio_2026)}</p>
           <h2>${T().appear}</h2>
           <p>${esc(c.appearance)}</p>
+          ${c.timeline ? `<h2>${T().eventsTitle}</h2>${renderEventRows(c.timeline, "char-" + c.id)}` : ""}
         </article>
         <aside class="wiki-infobox">
           <div class="infobox-title">${esc(c.name)}</div>
@@ -366,6 +404,8 @@ function renderDetail(d) {
           <p>${esc(l.era_2026.desc)}</p>
           <h2>${T().access}</h2>
           <p>${esc(l.unlock)}</p>
+          ${l.residents && l.residents.length ? `<h2>${T().residents}</h2><p>${l.residents.map(rid => { const ch = d.characters.find(x => x.id === rid); return ch ? `<button class="inline-link" style="margin-right:14px" data-open-type="character" data-open-id="${esc(ch.id)}">${esc(ch.name)}</button>` : ""; }).join("")}</p>` : ""}
+          ${l.events ? `<h2>${T().eventsTitle}</h2>${renderEventRows(l.events, "loc-" + l.id)}` : ""}
         </article>
         <aside class="wiki-infobox">
           <div class="infobox-title">${esc(e.name)}</div>
@@ -500,6 +540,7 @@ function render() {
   else if (state.tab === "characters") area.innerHTML = renderCharacters(d);
   else if (state.tab === "locations") area.innerHTML = renderLocations(d);
   else if (state.tab === "factions") area.innerHTML = renderFactions(d);
+  else if (state.tab === "timeline") area.innerHTML = renderTimeline(d);
   else if (state.tab === "comics") area.innerHTML = renderComics(d);
 }
 

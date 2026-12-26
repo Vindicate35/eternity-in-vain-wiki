@@ -153,7 +153,30 @@
         "name": "Haven",
         "district": "Old Apartment",
         "desc": "Your safe apartment where you must return before dawn."
-      }
+      },
+      "residents": [
+        "aras"
+      ],
+      "events": [
+        {
+          "night": "Night 1",
+          "spoiler": 0,
+          "title": "Awakening in the Stone Cellar",
+          "desc": "When the Crimson Relic shatters during the 2026 execution, the Protagonist's consciousness awakens in 1026 Corvina."
+        },
+        {
+          "night": "Every Night",
+          "spoiler": 0,
+          "title": "Sanctuary Before Dawn",
+          "desc": "The only safe refuge before sunrise; failing to return triggers the 'Sunrise' bad ending."
+        },
+        {
+          "night": "Night 6",
+          "spoiler": 2,
+          "title": "Silver Night Alarm",
+          "desc": "At dusk, Ozan bangs on the cellar door to warn of the Chief Watcher's silver-armed raid."
+        }
+      ]
     },
     {
       "id": "velvet_crypt",
@@ -176,7 +199,25 @@
         "name": "Velvet Crypt",
         "district": "Financial District",
         "desc": "Valeria's luxury nightclub—the beating heart of vampire politics."
-      }
+      },
+      "residents": [
+        "valeria",
+        "roderik"
+      ],
+      "events": [
+        {
+          "night": "Nights 1–2",
+          "spoiler": 1,
+          "title": "Meeting Young Valeria",
+          "desc": "First contact with young Valeria at the heart of the Founding Council, a millennium before her 2026 reign."
+        },
+        {
+          "night": "Night 3",
+          "spoiler": 1,
+          "title": "The Crimson Founding Ball",
+          "desc": "Council charter vote in the Grand Ballroom under hundreds of candles. You may attend with Valeria, Defne, or Nyx as all five powers converge."
+        }
+      ]
     },
     {
       "id": "neon_underpass",
@@ -198,7 +239,24 @@
         "name": "Neon Underpass",
         "district": "Back Alleys",
         "desc": "Nyx's intel network. Nobody talks before midnight."
-      }
+      },
+      "residents": [
+        "nyx"
+      ],
+      "events": [
+        {
+          "night": "Nights 1–2",
+          "spoiler": 1,
+          "title": "Cistern Intelligence Network",
+          "desc": "Opening only after midnight, the torchlit cistern bazaar hosts Nyx's Shadow Weave brokerage."
+        },
+        {
+          "night": "Night 6",
+          "spoiler": 2,
+          "title": "Cistern Watchers' Support",
+          "desc": "Alliances forged in the Cistern prove vital when defending against the Silver Night Raid."
+        }
+      ]
     },
     {
       "id": "city_gazette",
@@ -219,7 +277,25 @@
         "name": "City Gazette",
         "district": "Central Square",
         "desc": "News and research bureau where Selin works late hours."
-      }
+      },
+      "residents": [
+        "defne_selin",
+        "chief_watcher"
+      ],
+      "events": [
+        {
+          "night": "Nights 1–2",
+          "spoiler": 1,
+          "title": "Chronicler's Archive & Defne",
+          "desc": "Meeting Chronicler Defne in 1026 reveals uncanny echoes of 2026 journalist Selin."
+        },
+        {
+          "night": "Night 6",
+          "spoiler": 2,
+          "title": "The Silver Night Raid",
+          "desc": "The Chief Watcher's silver-armed wing storms the tower; Defne's fate hangs in the balance."
+        }
+      ]
     },
     {
       "id": "iron_docks",
@@ -241,7 +317,24 @@
         "name": "Iron Docks",
         "district": "Harbor Line",
         "desc": "Border territory of the Iron Pack. Uninvited vampires are unwelcome."
-      }
+      },
+      "residents": [
+        "kaira"
+      ],
+      "events": [
+        {
+          "night": "Night 4",
+          "spoiler": 2,
+          "title": "Mist Harbor & the Stone Truce",
+          "desc": "Following the Night 3 Ball, the harbor opens. You confront Kaira of the Iron Pack as the Stone Truce is tested."
+        },
+        {
+          "night": "Night 5",
+          "spoiler": 2,
+          "title": "Harbor Preparations",
+          "desc": "The Iron Pack's allegiance crystallizes ahead of the coming clash."
+        }
+      ]
     },
     {
       "id": "emerald_sanctum",
@@ -263,7 +356,26 @@
         "name": "Emerald Gallery",
         "district": "Old Town Antiques",
         "desc": "An elite antique gallery hiding the Ancient Circle's occult archive below."
-      }
+      },
+      "residents": [
+        "mirela",
+        "ozan",
+        "boran"
+      ],
+      "events": [
+        {
+          "night": "Nights 4–5",
+          "spoiler": 2,
+          "title": "Entering the Ancient Circle",
+          "desc": "Guided by Ozan, you enter the Emerald Sanctum where Mirela and Boran step onto the board."
+        },
+        {
+          "night": "Night 7",
+          "spoiler": 2,
+          "title": "Full Moon Summit & Fate of the Relic",
+          "desc": "All five factions collide; Boran's rebellion and the Crimson Relic's fate lock in five legacy flags before the Millennium Leap to 2026."
+        }
+      ]
     }
   ],
   "characters": [
@@ -279,7 +391,28 @@
       "title_2026": "Last of the Time Echo • Player-Named",
       "appearance": "Young male vampire with messy black hair, sharp eyes, and a long dark coat. Bears an ice-blue glowing temporal rift scar on his right palm.",
       "bio_1026": "Hurled a thousand years back as the Crimson Relic shatters in 2026, trying to rebuild alliances across seven nights.",
-      "bio_2026": "Sole survivor of the Silence Purge. Tried to stay neutral for years until the Relic and Selin's investigation pulled him into the storm."
+      "bio_2026": "Sole survivor of the Silence Purge. Tried to stay neutral for years until the Relic and Selin's investigation pulled him into the storm.",
+      "home_location": "haven",
+      "timeline": [
+        {
+          "night": "Prologue (2026)",
+          "spoiler": 0,
+          "title": "Silence Purge & Execution",
+          "desc": "During Roderik and Boran's execution, the Crimson Seal fractures, hurling consciousness back a millennium."
+        },
+        {
+          "night": "Nights 1–3",
+          "spoiler": 1,
+          "title": "Setting the New Board",
+          "desc": "Awakens in the Stone Cellar, meets Valeria, Nyx, and Defne, and attends the Crimson Founding Ball."
+        },
+        {
+          "night": "Nights 4–7",
+          "spoiler": 2,
+          "title": "Five Legacies & Millennium Leap",
+          "desc": "Unlocks the Old Shipyard and Emerald Sanctum, survives the Silver Night Raid, and decides the Relic's fate at the Full Moon Summit."
+        }
+      ]
     },
     {
       "id": "valeria",
@@ -293,7 +426,22 @@
       "title_2026": "Sovereign of the Crimson Crown",
       "appearance": "Noble vampire lady with long dark wavy hair, vivid red eyes, and burgundy-gold gothic gowns; wears a crimson-gold mask at the ball.",
       "bio_1026": "Young yet razor-sharp strategist playing every Founding Council move like a chessboard.",
-      "bio_2026": "Powerbroker at the heart of Velvet Crypt and vampire politics, ruling through blood compacts and the Velvet Ledger."
+      "bio_2026": "Powerbroker at the heart of Velvet Crypt and vampire politics, ruling through blood compacts and the Velvet Ledger.",
+      "home_location": "velvet_crypt",
+      "timeline": [
+        {
+          "night": "Nights 1–2",
+          "spoiler": 1,
+          "title": "First Contact at Velvet Manor",
+          "desc": "Young Valeria navigates Founding Council politics."
+        },
+        {
+          "night": "Night 3",
+          "spoiler": 1,
+          "title": "Crimson Ball Partner",
+          "desc": "If chosen, escorts the Protagonist into the Grand Ballroom as guest of honor."
+        }
+      ]
     },
     {
       "id": "nyx",
@@ -307,7 +455,22 @@
       "title_2026": "Leader of the Shadow Weave",
       "appearance": "Sharp-witted vampire with short dark purple-black hair, vivid violet eyes, and black-violet lace attire; wears a black-silver mask at the ball.",
       "bio_1026": "Runs the whispers and secrets of the Thousand-Pillar Cistern, valuing information above gold or loyalty.",
-      "bio_2026": "Heads the Neon Underpass intel network—the shadow ally who delivers the first warnings to Aras."
+      "bio_2026": "Heads the Neon Underpass intel network—the shadow ally who delivers the first warnings to Aras.",
+      "home_location": "neon_underpass",
+      "timeline": [
+        {
+          "night": "Nights 1–2",
+          "spoiler": 1,
+          "title": "Cistern of a Thousand Pillars",
+          "desc": "Trades secrets and leverage after midnight in the Cistern Bazaar."
+        },
+        {
+          "night": "Night 3",
+          "spoiler": 1,
+          "title": "Masked Ball Infiltration",
+          "desc": "If chosen, slips into the Grand Ballroom with the Protagonist via shadow paths."
+        }
+      ]
     },
     {
       "id": "defne_selin",
@@ -321,7 +484,28 @@
       "title_2026": "Selin — City Gazette Reporter",
       "appearance": "Sharp-eyed young woman with light brown/golden hair; carries a leather-bound notebook and silver dagger in 1026.",
       "bio_1026": "Clever scribe and hunter keeping late records at the Dawn Watchers' archive—the start of a thousand-year trail.",
-      "bio_2026": "Defne's descendant and Aras's sole human anchor outside the night world. Uncovers the Crimson Relic's trail in old archives."
+      "bio_2026": "Defne's descendant and Aras's sole human anchor outside the night world. Uncovers the Crimson Relic's trail in old archives.",
+      "home_location": "city_gazette",
+      "timeline": [
+        {
+          "night": "Nights 1–2",
+          "spoiler": 1,
+          "title": "Echoes in the Chronicler's Tower",
+          "desc": "1026 chronicler Defne bears uncanny parallels to 2026 journalist Selin."
+        },
+        {
+          "night": "Night 3",
+          "spoiler": 1,
+          "title": "Attending the Ball",
+          "desc": "If chosen, accompanies the Protagonist to the Crimson Founding Ball."
+        },
+        {
+          "night": "Night 6",
+          "spoiler": 2,
+          "title": "Silver Night Peril",
+          "desc": "Protecting Defne during the tower raid becomes the night's defining test."
+        }
+      ]
     },
     {
       "id": "kaira",
@@ -335,7 +519,16 @@
       "title_2026": "Iron Pack Leader",
       "appearance": "Strong-built, fierce and proud female werewolf leader with bronze-reddish hair.",
       "bio_1026": "Holds her pack together at Fog Harbor's Old Shipyard; judges vampires by deeds, never words.",
-      "bio_2026": "Leads her pack along Iron Docks and never forgets how the Crimson Relic poisoned their full-moon bond."
+      "bio_2026": "Leads her pack along Iron Docks and never forgets how the Crimson Relic poisoned their full-moon bond.",
+      "home_location": "iron_docks",
+      "timeline": [
+        {
+          "night": "Night 4",
+          "spoiler": 2,
+          "title": "Old Shipyard Confrontation",
+          "desc": "Tests the Stone Truce as leader of the Iron Pack once Mist Harbor opens."
+        }
+      ]
     },
     {
       "id": "mirela",
@@ -349,7 +542,16 @@
       "title_2026": "Keeper of Emerald Gallery",
       "appearance": "Mysterious and wise female alchemist/witch draped in emerald-green robes.",
       "bio_1026": "Oversees alchemy and ancient seal balances from the Emerald Sanctum.",
-      "bio_2026": "Guards the occult archive hidden beneath Emerald Gallery."
+      "bio_2026": "Guards the occult archive hidden beneath Emerald Gallery.",
+      "home_location": "emerald_sanctum",
+      "timeline": [
+        {
+          "night": "Nights 4–5",
+          "spoiler": 2,
+          "title": "Gates of the Emerald Sanctum",
+          "desc": "Reveals the Ancient Circle's secrets and the true nature of the Crimson Relic."
+        }
+      ]
     },
     {
       "id": "ozan",
@@ -363,7 +565,22 @@
       "title_2026": "Mortal Info Broker",
       "appearance": "Warm-smiling, witty mortal ally in a dark coat.",
       "bio_1026": "Trusted ally who knows the city's hidden paths and caravan routes to the outskirts.",
-      "bio_2026": "Aras's mortal contact in the shadow world; knows every whisper behind closed doors."
+      "bio_2026": "Aras's mortal contact in the shadow world; knows every whisper behind closed doors.",
+      "home_location": "emerald_sanctum",
+      "timeline": [
+        {
+          "night": "Nights 4–5",
+          "spoiler": 2,
+          "title": "Guide to the Sanctum",
+          "desc": "Bridges contact with the Ancient Circle."
+        },
+        {
+          "night": "Night 6",
+          "spoiler": 2,
+          "title": "Herald of the Silver Night",
+          "desc": "Races to the Stone Cellar to warn of the raid and aids with the Emerald Elixir."
+        }
+      ]
     },
     {
       "id": "boran",
@@ -377,7 +594,22 @@
       "title_2026": "Council Security Commander",
       "appearance": "Broad-shouldered, armored/heavy-coated, stern-eyed, honest and loyal warrior.",
       "bio_1026": "Heavy warrior defined by honor and loyalty during the Emerald Sanctum and raid events.",
-      "bio_2026": "Security commander torn between honor and orders—a key witness to the execution night."
+      "bio_2026": "Security commander torn between honor and orders—a key witness to the execution night.",
+      "home_location": "emerald_sanctum",
+      "timeline": [
+        {
+          "night": "Prologue (2026)",
+          "spoiler": 0,
+          "title": "Night of Execution",
+          "desc": "Stands alongside Roderik during the 2026 execution."
+        },
+        {
+          "night": "Night 7",
+          "spoiler": 2,
+          "title": "Boran's Rebellion",
+          "desc": "Makes his decisive move during the five-faction clash at the Full Moon Summit."
+        }
+      ]
     },
     {
       "id": "roderik",
@@ -391,7 +623,22 @@
       "title_2026": "Chief Council Strategist",
       "appearance": "Aged, silver-haired, cold and ruthless vampire lord.",
       "bio_1026": "Voice of the controlling, oppressive wing inside the Founding Council.",
-      "bio_2026": "Cold mastermind behind the Silence Purge since 1340, determined to erase the Time Echo completely."
+      "bio_2026": "Cold mastermind behind the Silence Purge since 1340, determined to erase the Time Echo completely.",
+      "home_location": "velvet_crypt",
+      "timeline": [
+        {
+          "night": "Prologue (2026)",
+          "spoiler": 0,
+          "title": "Crimson Seal Execution",
+          "desc": "Presides over the Protagonist's 2026 execution."
+        },
+        {
+          "night": "Night 7",
+          "spoiler": 2,
+          "title": "Full Moon Summit",
+          "desc": "Exerts political pressure over the judgment of the Crimson Relic."
+        }
+      ]
     },
     {
       "id": "chief_watcher",
@@ -405,7 +652,16 @@
       "title_2026": "Legend of the Order",
       "appearance": "Silver-armored, ruthless commander of the vampire hunter order.",
       "bio_1026": "Uncompromising commander leading the Silver Night Raid with his silver-armed unit.",
-      "bio_2026": "Historical figure whose name still echoes through Dawn Watchers archives."
+      "bio_2026": "Historical figure whose name still echoes through Dawn Watchers archives.",
+      "home_location": "city_gazette",
+      "timeline": [
+        {
+          "night": "Night 6",
+          "spoiler": 2,
+          "title": "The Silver Night Raid",
+          "desc": "Leads the silver-armed Hunter wing in an assault on the Chronicler's Tower."
+        }
+      ]
     }
   ],
   "skill_branches": [
@@ -566,6 +822,107 @@
       "spoiler": 2,
       "file": "assets/comics/sayi3.pdf",
       "desc": "Old Shipyard and Emerald Sanctum alliances, the Silver Night Raid, and the Full Moon Altar showdown."
+    }
+  ],
+  "timeline": [
+    {
+      "id": "orig_purge_night",
+      "era": "2026 Original • Prologue",
+      "spoiler": 0,
+      "kind": "story",
+      "title": "The Silence Purge",
+      "desc": "A millennium spent alone: Ozan, Nyx, Kaira, and the Velvet Crypt.",
+      "location": "velvet_crypt"
+    },
+    {
+      "id": "orig_execution",
+      "era": "2026 Original • Prologue",
+      "spoiler": 0,
+      "kind": "story",
+      "title": "The Crimson Seal Shatters",
+      "desc": "During Roderik and Boran's execution, the seal cracks and time splinters.",
+      "location": "velvet_crypt"
+    },
+    {
+      "id": "arc1_awaken_1026",
+      "era": "1026 • Night 1",
+      "spoiler": 0,
+      "kind": "story",
+      "title": "Awakening in the Stone Cellar",
+      "desc": "Hurled back to 1026, the Protagonist begins setting a new chessboard.",
+      "location": "haven"
+    },
+    {
+      "id": "arc1_valeria_met",
+      "era": "1026 • Nights 1–2",
+      "spoiler": 1,
+      "kind": "story",
+      "title": "Velvet Manor",
+      "desc": "First contacts with young Valeria, the Cistern Bazaar, and the Chronicler's Tower.",
+      "location": "velvet_crypt"
+    },
+    {
+      "id": "arc1_crimson_ball",
+      "era": "1026 • Night 3",
+      "spoiler": 1,
+      "kind": "story",
+      "title": "The Crimson Founding Ball",
+      "desc": "Council charter vote as all factions converge in the Grand Ballroom.",
+      "location": "velvet_crypt"
+    },
+    {
+      "id": "arc1_docks_opened",
+      "era": "1026 • Night 4",
+      "spoiler": 2,
+      "kind": "story",
+      "title": "Old Shipyard — Kaira",
+      "desc": "Mist Harbor opens; the Stone Truce is tested with the Iron Pack.",
+      "location": "iron_docks"
+    },
+    {
+      "id": "arc1_sanctum_opened",
+      "era": "1026 • Nights 4–5",
+      "spoiler": 2,
+      "kind": "story",
+      "title": "Emerald Sanctum — Mirela",
+      "desc": "Guided by Ozan, the Ancient Circle and Boran step onto the stage.",
+      "location": "emerald_sanctum"
+    },
+    {
+      "id": "arc1_silver_raid",
+      "era": "1026 • Night 6",
+      "spoiler": 2,
+      "kind": "story",
+      "title": "The Silver Night Raid",
+      "desc": "The Chief Watcher's silver-armed wing strikes the Chronicler's Tower.",
+      "location": "city_gazette"
+    },
+    {
+      "id": "arc1_relic_choice",
+      "era": "1026 • Night 7",
+      "spoiler": 2,
+      "kind": "story",
+      "title": "Fate of the Crimson Relic",
+      "desc": "Five legacy flags lock in; the 1026 seal is completed.",
+      "location": "emerald_sanctum"
+    },
+    {
+      "id": "millennium_leap",
+      "era": "Seal Pulse (1026 → 2026)",
+      "spoiler": 2,
+      "kind": "story",
+      "title": "Millennium Leap",
+      "desc": "Consciousness leaps back into the 2026 vessel as a thousand years rush by.",
+      "location": "haven"
+    },
+    {
+      "id": "alt_awaken_2026",
+      "era": "2026 Altered • Acts II–V",
+      "spoiler": 2,
+      "kind": "story",
+      "title": "Altered Corvina",
+      "desc": "On the brink of war in 2026, old bonds are forged anew.",
+      "location": "haven"
     }
   ]
 }

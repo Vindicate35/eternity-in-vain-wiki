@@ -171,7 +171,30 @@
         "name": "Sığınak",
         "district": "Eski Apartman",
         "desc": "Güneş doğmadan dönmen gereken güvenli dairen."
-      }
+      },
+      "residents": [
+        "aras"
+      ],
+      "events": [
+        {
+          "night": "Gece 1",
+          "spoiler": 0,
+          "title": "Taş Mahzen'de Uyanış",
+          "desc": "2026 infazında Kızıl Relik kırılınca Ana Karakter'in bilinci 1026 Corvina'sındaki Taş Mahzen'de uyanır."
+        },
+        {
+          "night": "Her Gece",
+          "spoiler": 0,
+          "title": "Şafak Sığınağı",
+          "desc": "Güneş doğmadan önce dönülmesi gereken tek güvenli sığınak; dönülmezse 'Gün Doğumu' kötü sonu tetiklenir."
+        },
+        {
+          "night": "Gece 6",
+          "spoiler": 2,
+          "title": "Gümüş Gece Alarmı",
+          "desc": "Alacakaranlıkta Ozan soluk soluğa mahzen kapısına dayanır ve Başgözcü'nün gümüş silahlı baskınını haber verir."
+        }
+      ]
     },
     {
       "id": "velvet_crypt",
@@ -194,7 +217,25 @@
         "name": "Kadife Mahzen",
         "district": "Finans Merkezi",
         "desc": "Valeria'nın lüks gece kulübü. Vampir siyasetinin kalbi."
-      }
+      },
+      "residents": [
+        "valeria",
+        "roderik"
+      ],
+      "events": [
+        {
+          "night": "Gece 1–2",
+          "spoiler": 1,
+          "title": "Genç Valeria ile İlk Temas",
+          "desc": "Kurucu Meclis'in kalbinde genç Valeria ile tanışılır; 2026'daki soğuk liderin bin yıl önceki hâli görülür."
+        },
+        {
+          "night": "Gece 3",
+          "spoiler": 1,
+          "title": "Kızıl Kuruluş Balosu",
+          "desc": "Büyük Balo Salonu'nda yüzlerce mum ışığında Meclis tüzük oylaması yapılır. Valeria, Defne veya Nyx ile baloya girilebilir; Corvina'nın beş gücü ilk kez aynı salonda kesişir."
+        }
+      ]
     },
     {
       "id": "neon_underpass",
@@ -216,7 +257,24 @@
         "name": "Neon Altgeçit",
         "district": "Arka Sokaklar",
         "desc": "Nyx'in bilgi ağı. Gece yarısından önce kimse konuşmaz."
-      }
+      },
+      "residents": [
+        "nyx"
+      ],
+      "events": [
+        {
+          "night": "Gece 1–2",
+          "spoiler": 1,
+          "title": "Sarnıç Bilgi Ağı",
+          "desc": "Gece yarısından sonra açılan yeraltı bilgi pazarında Nyx ile istihbarat ticareti ve Gölge Örgüsü teması kurulur."
+        },
+        {
+          "night": "Gece 6",
+          "spoiler": 2,
+          "title": "Sarnıç Gözcüleri Desteği",
+          "desc": "Gümüş Gece baskınında Sarnıç ağıyla kurulan bağlar, baskını püskürtmede kritik rol oynar."
+        }
+      ]
     },
     {
       "id": "city_gazette",
@@ -237,7 +295,25 @@
         "name": "Şehir Gazetesi",
         "district": "Merkez Meydan",
         "desc": "Selin'in geç saatlere kadar çalıştığı haber ve araştırma bürosu."
-      }
+      },
+      "residents": [
+        "defne_selin",
+        "chief_watcher"
+      ],
+      "events": [
+        {
+          "night": "Gece 1–2",
+          "spoiler": 1,
+          "title": "Kronikçi Arşivi & Defne",
+          "desc": "1026'da Kronikçi Defne ile tanışılır; 2026'daki gazeteci Selin ile arasındaki gizemli bağın ilk izleri ortaya çıkar."
+        },
+        {
+          "night": "Gece 6",
+          "spoiler": 2,
+          "title": "Gümüş Gece Baskını",
+          "desc": "Başgözcü'nün gümüş silahlı kanadı kuleye baskın düzenler; Defne'nin kaderi ve kule arşivi bu gece belirlenir."
+        }
+      ]
     },
     {
       "id": "iron_docks",
@@ -259,7 +335,24 @@
         "name": "Demir Rıhtım",
         "district": "Liman Hattı",
         "desc": "Demir Sürü'nün sınır bölgesi. Davetsiz vampirler hoş karşılanmaz."
-      }
+      },
+      "residents": [
+        "kaira"
+      ],
+      "events": [
+        {
+          "night": "Gece 4",
+          "spoiler": 2,
+          "title": "Sis Limanı & Taş Ateşkes",
+          "desc": "Gece 3 Balosu sonrası liman kapıları açılır. Demir Sürü'nün lideri Kaira ile yüzleşilir ve Taş Ateşkes sınanır."
+        },
+        {
+          "night": "Gece 5",
+          "spoiler": 2,
+          "title": "Liman Hazırlığı",
+          "desc": "Yaklaşan büyük çatışma öncesi Demir Sürü'nün safı netleşir."
+        }
+      ]
     },
     {
       "id": "emerald_sanctum",
@@ -281,7 +374,26 @@
         "name": "Zümrüt Galeri",
         "district": "Eski Şehir Antikacılar",
         "desc": "Dışarıdan seçkin bir antika ve mücevher galerisi; alt katında Kadim Çember'in okült arşivi bulunur."
-      }
+      },
+      "residents": [
+        "mirela",
+        "ozan",
+        "boran"
+      ],
+      "events": [
+        {
+          "night": "Gece 4–5",
+          "spoiler": 2,
+          "title": "Kadim Çember'in Açılışı",
+          "desc": "Ozan'ın rehberliğiyle Zümrüt Hane'ye girilir; Mirela ve Boran sahneye çıkar."
+        },
+        {
+          "night": "Gece 7",
+          "spoiler": 2,
+          "title": "Dolunay Zirvesi & Kızıl Relik Hükmü",
+          "desc": "Beş fraksiyonun çarpıştığı Dolunay gecesinde Boran'ın isyanı ve Kızıl Relik'in kaderi belirlenir; ardından 2026'ya Bilinç Sıçraması gerçekleşir."
+        }
+      ]
     }
   ],
   "characters": [
@@ -297,7 +409,28 @@
       "bio_1026": "2026 infazından sonra Kızıl Relik kırılırken bilinci bin yıl geriye savrulur. Önündeki yedi gecede ittifakları yeniden kurmaya çalışır.",
       "bio_2026": "Suskunluk Tasfiyesi'nden sağ kalan son kişi. Yıllarca tarafsız kalmaya çalışsa da Kızıl Relik ve Selin'in araştırması onu fırtınanın merkezine çeker.",
       "img_1026": "assets/img/aras_1026.webp",
-      "img_2026": "assets/img/aras_2026.webp"
+      "img_2026": "assets/img/aras_2026.webp",
+      "home_location": "haven",
+      "timeline": [
+        {
+          "night": "Önsöz (2026)",
+          "spoiler": 0,
+          "title": "Suskunluk Tasfiyesi & İnfaz",
+          "desc": "Roderik ve Boran'ın infazı sırasında Kızıl Mühür çatlar; bilinç bin yıl geriye savrulur."
+        },
+        {
+          "night": "Gece 1–3",
+          "spoiler": 1,
+          "title": "Yeni Satranç Tahtası",
+          "desc": "Taş Mahzen'de uyanır; Valeria, Nyx ve Defne ile temas kurup Kızıl Kuruluş Balosu'na katılır."
+        },
+        {
+          "night": "Gece 4–7",
+          "spoiler": 2,
+          "title": "Beş Miras & Mühür Atımı",
+          "desc": "Eski Tersane ve Zümrüt Hane'yi açar, Gümüş Gece Baskını'nı göğüsler ve Dolunay Zirvesi'nde Kızıl Relik'in kaderini belirleyerek 2026'ya sıçrar."
+        }
+      ]
     },
     {
       "id": "valeria",
@@ -311,7 +444,22 @@
       "bio_1026": "Genç ama keskin zekâlı siyasetçi. Kurucu Meclis içindeki güç savaşında her hamlesini satranç tahtası gibi planlar.",
       "bio_2026": "Kadife Mahzen'in ve vampir siyasetinin kalbindeki güç figürü. Kadife Defter ve kan sözleşmeleri üzerinden hükmeder.",
       "img_1026": "assets/img/valeria_1026.webp",
-      "img_2026": "assets/img/valeria_2026.webp"
+      "img_2026": "assets/img/valeria_2026.webp",
+      "home_location": "velvet_crypt",
+      "timeline": [
+        {
+          "night": "Gece 1–2",
+          "spoiler": 1,
+          "title": "Kadife Konak'ta İlk Karşılaşma",
+          "desc": "Genç Valeria, Kurucu Meclis siyaseti içinde kendi yerini sağlamlaştırmaya çalışır."
+        },
+        {
+          "night": "Gece 3",
+          "spoiler": 1,
+          "title": "Kızıl Kuruluş Balosu Partneri",
+          "desc": "Seçilirse Ana Karakter baloya Valeria'nın kolunda onur konuğu olarak girer."
+        }
+      ]
     },
     {
       "id": "nyx",
@@ -325,7 +473,22 @@
       "bio_1026": "Bin Sütun Sarnıcı'nın gölgelerinde fısıltıları ve sırları yönetir; bilgiyi altına ve sadakate tercih eder.",
       "bio_2026": "Neon Altgeçit'teki istihbarat ağının başında. Aras'a ilk uyarıları ulaştıran gölge dost.",
       "img_1026": "assets/img/nyx_1026.webp",
-      "img_2026": "assets/img/nyx_2026.webp"
+      "img_2026": "assets/img/nyx_2026.webp",
+      "home_location": "neon_underpass",
+      "timeline": [
+        {
+          "night": "Gece 1–2",
+          "spoiler": 1,
+          "title": "Bin Sütun Sarnıcı",
+          "desc": "Gece yarısından sonra Sarnıç Çarşısı'nda sırlar ve ittifaklar üzerine pazarlık yürütür."
+        },
+        {
+          "night": "Gece 3",
+          "spoiler": 1,
+          "title": "Maskeli Balo Sızması",
+          "desc": "Seçilirse baloya Nyx ile birlikte gölge yollarından girilir."
+        }
+      ]
     },
     {
       "id": "defne_selin",
@@ -339,7 +502,28 @@
       "bio_1026": "Şafak Gözcüleri arşivinde geç saatlere kadar kayıt tutan zeki kâtip ve avcı. Ataları üzerinden bin yıllık izin başlangıcıdır.",
       "bio_2026": "Defne'nin torunu ve Aras'ın gece dünyası dışındaki tek insan bağı. Şafak Gözcüleri arşivlerini kurcalayarak Kızıl Relik'in izine ulaşır.",
       "img_1026": "assets/img/defne_1026.webp",
-      "img_2026": "assets/img/selin_2026.webp"
+      "img_2026": "assets/img/selin_2026.webp",
+      "home_location": "city_gazette",
+      "timeline": [
+        {
+          "night": "Gece 1–2",
+          "spoiler": 1,
+          "title": "Kronikçi Kulesi'ndeki İzler",
+          "desc": "1026'nın kronikçisi Defne, 2026'daki Selin ile şaşırtıcı benzerlikler taşır."
+        },
+        {
+          "night": "Gece 3",
+          "spoiler": 1,
+          "title": "Baloya Giriş",
+          "desc": "Seçilirse Kızıl Kuruluş Balosu'na Defne ile birlikte katılınır."
+        },
+        {
+          "night": "Gece 6",
+          "spoiler": 2,
+          "title": "Gümüş Gece Tehlikesi",
+          "desc": "Kuleye yapılan baskında Defne'yi korumak gecenin en kritik sınavına dönüşür."
+        }
+      ]
     },
     {
       "id": "kaira",
@@ -353,7 +537,16 @@
       "bio_1026": "Sis Limanı'ndaki Eski Tersane'de sürüsünü ayakta tutar; vampirlerin sözlerine değil, eylemlerine bakar.",
       "bio_2026": "Demir Rıhtım hattında sürüsünün başındadır. Kızıl Relik'in kurtadamların dolunay bağını zehirlediğini unutmaz.",
       "img_1026": "assets/img/kaira_1026.webp",
-      "img_2026": "assets/img/kaira_2026.webp"
+      "img_2026": "assets/img/kaira_2026.webp",
+      "home_location": "iron_docks",
+      "timeline": [
+        {
+          "night": "Gece 4",
+          "spoiler": 2,
+          "title": "Eski Tersane Yüzleşmesi",
+          "desc": "Sis Limanı açıldığında Demir Sürü'nün lideri olarak Taş Ateşkes'in şartlarını sınar."
+        }
+      ]
     },
     {
       "id": "mirela",
@@ -367,7 +560,16 @@
       "bio_1026": "Doğu Kervansarayı'ndaki Zümrüt Hane'de simya ve kadim mühür dengelerini gözetir.",
       "bio_2026": "Zümrüt Galeri'nin altındaki okült arşivi yönetir.",
       "img_1026": "assets/img/mirela_1026.webp",
-      "img_2026": "assets/img/mirela_1026.webp"
+      "img_2026": "assets/img/mirela_1026.webp",
+      "home_location": "emerald_sanctum",
+      "timeline": [
+        {
+          "night": "Gece 4–5",
+          "spoiler": 2,
+          "title": "Zümrüt Hane'nin Kapıları",
+          "desc": "Ozan aracılığıyla Kadim Çember'in sırlarını ve Kızıl Relik'in doğasını açar."
+        }
+      ]
     },
     {
       "id": "ozan",
@@ -381,7 +583,22 @@
       "bio_1026": "Şehrin gizli yollarını ve dış bölgelere giden kervan bağlantılarını bilen güvenilir müttefik.",
       "bio_2026": "Aras'ın gölge dünyasındaki insan bağlantısı; her kapının ardındaki fısıltıyı bilir.",
       "img_1026": "assets/img/ozan_1026.webp",
-      "img_2026": "assets/img/ozan_2026.webp"
+      "img_2026": "assets/img/ozan_2026.webp",
+      "home_location": "emerald_sanctum",
+      "timeline": [
+        {
+          "night": "Gece 4–5",
+          "spoiler": 2,
+          "title": "Zümrüt Hane Rehberi",
+          "desc": "Kadim Çember ile köprü kurar."
+        },
+        {
+          "night": "Gece 6",
+          "spoiler": 2,
+          "title": "Gümüş Gece Habercisi",
+          "desc": "Taş Mahzen'e koşarak Başgözcü'nün baskınını haber verir ve Zümrüt iksiriyle kritik destek sağlar."
+        }
+      ]
     },
     {
       "id": "boran",
@@ -395,7 +612,22 @@
       "bio_1026": "Zümrüt Hane ve baskın süreçlerinde onuru ve sadakatiyle öne çıkan ağır silahlı savaşçı.",
       "bio_2026": "Onur ile emir arasında sıkışmış güvenlik komutanı; infaz gecesinin kilit tanığıdır.",
       "img_1026": "assets/img/boran_1026.webp",
-      "img_2026": "assets/img/boran_2026.webp"
+      "img_2026": "assets/img/boran_2026.webp",
+      "home_location": "emerald_sanctum",
+      "timeline": [
+        {
+          "night": "Önsöz (2026)",
+          "spoiler": 0,
+          "title": "İnfaz Gecesi",
+          "desc": "Roderik ile birlikte 2026 infazında yer alır."
+        },
+        {
+          "night": "Gece 7",
+          "spoiler": 2,
+          "title": "Boran'ın İsyanı",
+          "desc": "Dolunay Zirvesi'nde beş fraksiyonun çarpıştığı an kendi hamlesini yapar."
+        }
+      ]
     },
     {
       "id": "roderik",
@@ -409,7 +641,22 @@
       "bio_1026": "Kurucu Meclis içinde baskıcı ve kontrolcü kanadın sözcüsü.",
       "bio_2026": "1340'tan bu yana Suskunluk Tasfiyesi'ni yöneten soğuk akıl; Zaman Yankısı'nın tamamen silinmesini ister.",
       "img_1026": "assets/img/roderik_1026.webp",
-      "img_2026": "assets/img/roderik_2026.webp"
+      "img_2026": "assets/img/roderik_2026.webp",
+      "home_location": "velvet_crypt",
+      "timeline": [
+        {
+          "night": "Önsöz (2026)",
+          "spoiler": 0,
+          "title": "Kızıl Mühür İnfazı",
+          "desc": "2026'da Ana Karakter'in infazını yöneten isimlerden biridir."
+        },
+        {
+          "night": "Gece 7",
+          "spoiler": 2,
+          "title": "Dolunay Zirvesi",
+          "desc": "Kızıl Relik'in hükmü sırasında siyasi ağırlığını ortaya koyar."
+        }
+      ]
     },
     {
       "id": "chief_watcher",
@@ -423,7 +670,16 @@
       "bio_1026": "Gümüş silahlı birliğiyle Gümüş Gece Baskını'nı yöneten tavizsiz komutan.",
       "bio_2026": "Adı hâlâ Şafak Gözcüleri arşivlerinde yankılanan tarihi figür.",
       "img_1026": "assets/img/chief_watcher_1026.webp",
-      "img_2026": "assets/img/chief_watcher_1026.webp"
+      "img_2026": "assets/img/chief_watcher_1026.webp",
+      "home_location": "city_gazette",
+      "timeline": [
+        {
+          "night": "Gece 6",
+          "spoiler": 2,
+          "title": "Gümüş Gece Baskını",
+          "desc": "Gümüş silahlı Avcı kanadını Kronikçi Kulesi'ne sürerek şehri kana bulamaya çalışır."
+        }
+      ]
     }
   ],
   "skill_branches": [
@@ -584,6 +840,107 @@
       "spoiler": 2,
       "file": "assets/comics/sayi3.pdf",
       "desc": "Eski Tersane ve Zümrüt Hane ittifakları, Gümüş Gece Baskını ve Dolunay Sunağı'ndaki büyük hesaplaşma."
+    }
+  ],
+  "timeline": [
+    {
+      "id": "orig_purge_night",
+      "era": "2026 Orijinal • Önsöz",
+      "spoiler": 0,
+      "kind": "story",
+      "title": "Suskunluk Tasfiyesi",
+      "desc": "Yalnız kalınan bin yıl: Ozan, Nyx, Kaira ve Kadife Mahzen.",
+      "location": "velvet_crypt"
+    },
+    {
+      "id": "orig_execution",
+      "era": "2026 Orijinal • Önsöz",
+      "spoiler": 0,
+      "kind": "story",
+      "title": "Kızıl Mühür Kırıldı",
+      "desc": "Roderik ve Boran'ın infazında mühür çatlar; zaman parçalanır.",
+      "location": "velvet_crypt"
+    },
+    {
+      "id": "arc1_awaken_1026",
+      "era": "1026 • Gece 1",
+      "spoiler": 0,
+      "kind": "story",
+      "title": "Taş Mahzen'de Uyanış",
+      "desc": "1026'ya savrulan Ana Karakter yeni satranç tahtasını kurmaya başlar.",
+      "location": "haven"
+    },
+    {
+      "id": "arc1_valeria_met",
+      "era": "1026 • Gece 1–2",
+      "spoiler": 1,
+      "kind": "story",
+      "title": "Kadife Konak",
+      "desc": "Genç Valeria, Sarnıç Çarşısı ve Kronikçi Kulesi temasları.",
+      "location": "velvet_crypt"
+    },
+    {
+      "id": "arc1_crimson_ball",
+      "era": "1026 • Gece 3",
+      "spoiler": 1,
+      "kind": "story",
+      "title": "Kızıl Kuruluş Balosu",
+      "desc": "Meclis tüzük oylaması ve tüm güçlerin aynı salonda kesişimi.",
+      "location": "velvet_crypt"
+    },
+    {
+      "id": "arc1_docks_opened",
+      "era": "1026 • Gece 4",
+      "spoiler": 2,
+      "kind": "story",
+      "title": "Eski Tersane — Kaira",
+      "desc": "Sis Limanı açıldı; Demir Sürü ile Taş Ateşkes sınandı.",
+      "location": "iron_docks"
+    },
+    {
+      "id": "arc1_sanctum_opened",
+      "era": "1026 • Gece 4–5",
+      "spoiler": 2,
+      "kind": "story",
+      "title": "Zümrüt Hane — Mirela",
+      "desc": "Ozan'ın rehberliğiyle Kadim Çember ve Boran sahneye çıkar.",
+      "location": "emerald_sanctum"
+    },
+    {
+      "id": "arc1_silver_raid",
+      "era": "1026 • Gece 6",
+      "spoiler": 2,
+      "kind": "story",
+      "title": "Gümüş Gece Baskını",
+      "desc": "Başgözcü'nün gümüş silahlı kanadı kulede harekete geçer.",
+      "location": "city_gazette"
+    },
+    {
+      "id": "arc1_relic_choice",
+      "era": "1026 • Gece 7",
+      "spoiler": 2,
+      "kind": "story",
+      "title": "Kızıl Relik'in Kaderi",
+      "desc": "Beş miras bayrağı kilitlenir; 1026 mührü tamamlanır.",
+      "location": "emerald_sanctum"
+    },
+    {
+      "id": "millennium_leap",
+      "era": "Mühür Atımı (1026 → 2026)",
+      "spoiler": 2,
+      "kind": "story",
+      "title": "Bilinç Sıçraması",
+      "desc": "Ana Karakter'in bilinci 2026 bedenine sıçrar; aradaki bin yıl akar.",
+      "location": "haven"
+    },
+    {
+      "id": "alt_awaken_2026",
+      "era": "2026 Değişmiş • Perde II–V",
+      "spoiler": 2,
+      "kind": "story",
+      "title": "Değişmiş Corvina",
+      "desc": "Büyük savaşın eşiğindeki 2026'da bağlar yeniden kurulur.",
+      "location": "haven"
     }
   ]
 }
