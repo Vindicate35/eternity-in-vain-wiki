@@ -388,3 +388,78 @@ h1, h2, h3, .section-title {
   .topbar, .content-area { padding-left: 18px; padding-right: 18px; }
   .search-box { width: 100%; min-width: 0; }
 }
+
+/* === v5: Tam Genislik Genel Sayfa + Buyuk Logolar + Gotik Scrollbar === */
+/* Buyuk Eternity in Vain logosu ve alt Pale Lantern Studios ikonu */
+.brand-logo {
+  height: 144px !important;
+  width: auto;
+}
+
+.sidebar-footer .studio-icon {
+  width: 40px !important;
+  height: 40px !important;
+}
+
+.footer-brand {
+  font-size: 15px;
+  font-weight: 600;
+  gap: 10px;
+}
+
+/* Genel & Mekanikler: Tam genislik dengeli sutunlar */
+.grid-stats {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.grid-skills {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.grid-cycle {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
+@media (max-width: 1360px) {
+  .grid-cycle { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+@media (max-width: 1180px) {
+  .grid-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .grid-skills { grid-template-columns: 1fr; }
+  .grid-cycle { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 680px) {
+  .grid-stats, .grid-cycle { grid-template-columns: 1fr; }
+}
+
+/* Oyunun 1026/2026 temasina uyumlu ozel kaydirma cubugu (Scrollbar) */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--accent) var(--bg-side);
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-side);
+  border-left: 1px solid var(--border);
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--accent), rgba(140, 100, 30, 0.55));
+  border-radius: 999px;
+  border: 2px solid var(--bg-side);
+}
+
+html[data-era="2026"] ::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--accent), rgba(45, 110, 160, 0.65));
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent);
+}

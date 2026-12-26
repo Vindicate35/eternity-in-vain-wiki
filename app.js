@@ -131,7 +131,7 @@ function renderOverview(d) {
     </section>
 
     <h2 class="section-title">${T().secStats}</h2>
-    <div class="grid grid-4">
+    <div class="grid grid-stats">
       ${stats.map(s => wrapCard(`stat-${s.id}`, s.color, 0, `
         <div class="stat-head">
           <img class="stat-icon" src="assets/img/icon_${esc(s.id)}.webp" alt="${esc(s.name)}" loading="lazy" />
@@ -143,7 +143,7 @@ function renderOverview(d) {
     </div>
 
     <h2 class="section-title">${T().secSkills}</h2>
-    <div class="grid">
+    <div class="grid grid-skills">
       ${d.skill_branches.map(b => {
         const list = b.skills.filter(sk => matchQuery(b.name + " " + sk.name + " " + sk.short));
         if (!list.length) return "";
@@ -175,7 +175,7 @@ function renderOverview(d) {
     </div>
 
     <h2 class="section-title">${T().secCycle}</h2>
-    <div class="grid grid-4">
+    <div class="grid grid-cycle">
       ${slots.map((t, i) => wrapCard(`slot-${t.id}`, i === 4 ? "#D93848" : "var(--accent)", 0, `
         <h3>${i + 1}. ${esc(t.name)}</h3>
         <p>${esc(t.desc)}</p>
