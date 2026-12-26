@@ -1,0 +1,571 @@
+{
+  "meta": {
+    "title": "Eternity in Vain",
+    "subtitle": "Corvina Lore Wiki",
+    "studio": "Pale Lantern Studios",
+    "version": "v0.5.0 Playtest",
+    "tagline_1026": "The Crimson Week • Corvina of torches, blood, and unbroken seals.",
+    "tagline_2026": "Beneath the Veil • Corvina of rain, neon, and thousand-year secrets.",
+    "summary": "When the Crimson Relic—forged with the blood of four kinds (human, vampire, werewolf, witch)—shatters, the consciousness of Aras, the last survivor of the Time Echo Bloodline, is hurled a thousand years back to 1026 Corvina. He has only seven nights."
+  },
+  "time_slots": [
+    {
+      "id": "dusk",
+      "name": "Dusk",
+      "desc": "The night opens; the city is still awake."
+    },
+    {
+      "id": "midnight",
+      "name": "Midnight",
+      "desc": "The Cistern Bazaar / Neon Underpass and Iron Pack border open."
+    },
+    {
+      "id": "late_night",
+      "name": "Late Night",
+      "desc": "Streets empty out; clandestine meetings deepen."
+    },
+    {
+      "id": "deep_night",
+      "name": "Deep Night",
+      "desc": "Hours ruled solely by supernatural powers (excluding Chronicler's Tower / City Gazette)."
+    },
+    {
+      "id": "pre_dawn",
+      "name": "Pre-Dawn",
+      "desc": "Warning slot! Failing to return to Stone Vault / Haven before sunrise is fatal."
+    }
+  ],
+  "stats": [
+    {
+      "id": "blood",
+      "name": "Blood",
+      "color": "#D93848",
+      "start": 70,
+      "danger": "25 or below (Blood Frenzy / Hunger risk)",
+      "desc": "Core resource for vampiric powers and survival. Dropping too low triggers hunger crisis; hitting zero lets the beast take over."
+    },
+    {
+      "id": "humanity",
+      "name": "Humanity",
+      "color": "#E8C682",
+      "start": 80,
+      "danger": "Below 25 (Darker choices & corruption)",
+      "desc": "Your mortal conscience and self-control. Low Humanity unlocks colder dialogue and paths of corruption."
+    },
+    {
+      "id": "veil",
+      "name": "The Veil",
+      "color": "#9E8CE8",
+      "start": 100,
+      "danger": "Below 25 critical • 0 = Council Execution",
+      "desc": "The Night Council's law keeping the nocturnal world hidden from mortals. If it collapses, Hunters and the Council move to execute."
+    },
+    {
+      "id": "strain",
+      "name": "Time Strain",
+      "color": "#5CD6FF",
+      "start": 10,
+      "danger": "Works in reverse! 50+ warning • 100 = Paradox",
+      "desc": "The toll of temporal echoes on mind and body. Unlike other stats, higher is deadlier; at 100, ten centuries collapse in a second."
+    }
+  ],
+  "factions": [
+    {
+      "id": "vampires",
+      "color": "#D93848",
+      "spoiler": 0,
+      "name_1026": "Founding Council",
+      "name_2026": "Night Council",
+      "leader": "Valeria (and Roderik's hardline wing in 2026)",
+      "hub_1026": "Velvet Manor",
+      "hub_2026": "Velvet Crypt",
+      "desc_1026": "Vampire aristocracy convening at Velvet Manor inside the Three-Gate Walls, shaping the city's charter and throne balance.",
+      "desc_2026": "Ruling vampire council enforcing The Veil with an iron fist. Erased the Time Echo Bloodline during the 1340–1890 Silence Purge."
+    },
+    {
+      "id": "shadow_weave",
+      "color": "#A569BD",
+      "spoiler": 0,
+      "name_1026": "Cistern Bazaar",
+      "name_2026": "Shadow Weave Network",
+      "leader": "Nyx (with Ozan's backing)",
+      "hub_1026": "Cistern Bazaar",
+      "hub_2026": "Neon Underpass",
+      "desc_1026": "Underground information market lit by torches inside the Thousand-Pillar Cistern. Nobody speaks before midnight.",
+      "desc_2026": "Whisper and intel network operating in camera blind spots—always the first to hear of raids and secrets."
+    },
+    {
+      "id": "werewolves",
+      "color": "#B0724A",
+      "spoiler": 0,
+      "name_1026": "Iron Pack",
+      "name_2026": "Iron Pack",
+      "leader": "Kaira",
+      "hub_1026": "Old Shipyard",
+      "hub_2026": "Iron Docks",
+      "desc_1026": "Proud werewolf pack guarding the Fog Harbor border. Uninvited vampires are never welcome.",
+      "desc_2026": "Pack stationed along the Harbor Line, still carrying the tension of 1026 and the scar of the Crimson Relic."
+    },
+    {
+      "id": "hunters",
+      "color": "#D4A017",
+      "spoiler": 0,
+      "name_1026": "Dawn Watchers",
+      "name_2026": "Dawn Watchers",
+      "leader": "Chief Watcher (scribe-hunter: Defne)",
+      "hub_1026": "Chronicler's Tower",
+      "hub_2026": "City Gazette (archive traces)",
+      "desc_1026": "Archivists and silver-armed hunter order watching the night from Chronicler's Tower.",
+      "desc_2026": "Watchers still tracking old archives centuries later—the very records Selin's investigation uncovers."
+    },
+    {
+      "id": "occult",
+      "color": "#2ECC71",
+      "spoiler": 2,
+      "name_1026": "Ancient Circle",
+      "name_2026": "Ancient Circle",
+      "leader": "Mirela (Envoy)",
+      "hub_1026": "Emerald Sanctum",
+      "hub_2026": "Emerald Gallery",
+      "desc_1026": "Alchemists and witches operating from the stone alchemy manor on the eastern caravan road.",
+      "desc_2026": "An exclusive antique and jewelry gallery above ground; the Ancient Circle's occult archive lies beneath."
+    }
+  ],
+  "locations": [
+    {
+      "id": "haven",
+      "faction": null,
+      "spoiler": 0,
+      "slots": [
+        "Dusk",
+        "Midnight",
+        "Late Night",
+        "Deep Night",
+        "Pre-Dawn"
+      ],
+      "unlock": "Open from the start",
+      "era_1026": {
+        "name": "Stone Vault",
+        "district": "Beneath Stone Vault Inn",
+        "desc": "Rocky cellar beneath the inn. The only safe refuge you must reach before sunrise."
+      },
+      "era_2026": {
+        "name": "Haven",
+        "district": "Old Apartment",
+        "desc": "Your safe apartment where you must return before dawn."
+      }
+    },
+    {
+      "id": "velvet_crypt",
+      "faction": "vampires",
+      "spoiler": 0,
+      "slots": [
+        "Dusk",
+        "Midnight",
+        "Late Night",
+        "Deep Night",
+        "Pre-Dawn"
+      ],
+      "unlock": "Open from the start",
+      "era_1026": {
+        "name": "Velvet Manor",
+        "district": "Inside Three-Gate Walls",
+        "desc": "Valeria's Venetian-inspired manor where the Founding Council convenes."
+      },
+      "era_2026": {
+        "name": "Velvet Crypt",
+        "district": "Financial District",
+        "desc": "Valeria's luxury nightclub—the beating heart of vampire politics."
+      }
+    },
+    {
+      "id": "neon_underpass",
+      "faction": "shadow_weave",
+      "spoiler": 0,
+      "slots": [
+        "Midnight",
+        "Late Night",
+        "Deep Night",
+        "Pre-Dawn"
+      ],
+      "unlock": "Open from Midnight onward",
+      "era_1026": {
+        "name": "Cistern Bazaar",
+        "district": "Thousand-Pillar Cistern",
+        "desc": "Nyx's torchlit information market. Nobody talks before midnight."
+      },
+      "era_2026": {
+        "name": "Neon Underpass",
+        "district": "Back Alleys",
+        "desc": "Nyx's intel network. Nobody talks before midnight."
+      }
+    },
+    {
+      "id": "city_gazette",
+      "faction": "hunters",
+      "spoiler": 0,
+      "slots": [
+        "Dusk",
+        "Midnight",
+        "Late Night"
+      ],
+      "unlock": "Closed during Deep Night & Pre-Dawn (human schedule)",
+      "era_1026": {
+        "name": "Chronicler's Tower",
+        "district": "Walls Square",
+        "desc": "Archive and watchtower of the Dawn Watchers. Defne keeps records late into the night."
+      },
+      "era_2026": {
+        "name": "City Gazette",
+        "district": "Central Square",
+        "desc": "News and research bureau where Selin works late hours."
+      }
+    },
+    {
+      "id": "iron_docks",
+      "faction": "werewolves",
+      "spoiler": 2,
+      "slots": [
+        "Midnight",
+        "Late Night",
+        "Deep Night",
+        "Pre-Dawn"
+      ],
+      "unlock": "Unlocked during Act I (Fog Harbor opens)",
+      "era_1026": {
+        "name": "Old Shipyard",
+        "district": "Fog Harbor",
+        "desc": "Abandoned shipyard of Fog Harbor. Iron Pack border; uninvited vampires are unwelcome."
+      },
+      "era_2026": {
+        "name": "Iron Docks",
+        "district": "Harbor Line",
+        "desc": "Border territory of the Iron Pack. Uninvited vampires are unwelcome."
+      }
+    },
+    {
+      "id": "emerald_sanctum",
+      "faction": "occult",
+      "spoiler": 2,
+      "slots": [
+        "Dusk",
+        "Midnight",
+        "Late Night",
+        "Deep Night"
+      ],
+      "unlock": "Unlocked during Act I with Ozan's guidance",
+      "era_1026": {
+        "name": "Emerald Sanctum",
+        "district": "Eastern Caravanserai",
+        "desc": "Stone alchemy manor on the eastern caravan road where Mirela resides."
+      },
+      "era_2026": {
+        "name": "Emerald Gallery",
+        "district": "Old Town Antiques",
+        "desc": "An elite antique gallery hiding the Ancient Circle's occult archive below."
+      }
+    }
+  ],
+  "characters": [
+    {
+      "id": "aras",
+      "name": "Aras",
+      "color": "#ECE4D8",
+      "faction": "Time Echo Bloodline",
+      "spoiler": 0,
+      "img_1026": "assets/img/aras_1026.webp",
+      "img_2026": "assets/img/aras_2026.webp",
+      "title_1026": "Time Traveler (Last Echo)",
+      "title_2026": "Last of the Time Echo",
+      "appearance": "Young male vampire with messy black hair, sharp eyes, and a long dark coat. Bears an ice-blue glowing temporal rift scar on his right palm.",
+      "bio_1026": "Hurled a thousand years back as the Crimson Relic shatters in 2026, trying to rebuild alliances across seven nights.",
+      "bio_2026": "Sole survivor of the Silence Purge. Tried to stay neutral for years until the Relic and Selin's investigation pulled him into the storm."
+    },
+    {
+      "id": "valeria",
+      "name": "Valeria",
+      "color": "#D93848",
+      "faction": "vampires",
+      "spoiler": 0,
+      "img_1026": "assets/img/valeria_1026.webp",
+      "img_2026": "assets/img/valeria_2026.webp",
+      "title_1026": "Lady of Velvet Manor",
+      "title_2026": "Sovereign of the Crimson Crown",
+      "appearance": "Noble vampire lady with long dark wavy hair, vivid red eyes, and burgundy-gold gothic gowns; wears a crimson-gold mask at the ball.",
+      "bio_1026": "Young yet razor-sharp strategist playing every Founding Council move like a chessboard.",
+      "bio_2026": "Powerbroker at the heart of Velvet Crypt and vampire politics, ruling through blood compacts and the Velvet Ledger."
+    },
+    {
+      "id": "nyx",
+      "name": "Nyx",
+      "color": "#A569BD",
+      "faction": "shadow_weave",
+      "spoiler": 0,
+      "img_1026": "assets/img/nyx_1026.webp",
+      "img_2026": "assets/img/nyx_2026.webp",
+      "title_1026": "Master of Cistern Bazaar",
+      "title_2026": "Leader of the Shadow Weave",
+      "appearance": "Sharp-witted vampire with short dark purple-black hair, vivid violet eyes, and black-violet lace attire; wears a black-silver mask at the ball.",
+      "bio_1026": "Runs the whispers and secrets of the Thousand-Pillar Cistern, valuing information above gold or loyalty.",
+      "bio_2026": "Heads the Neon Underpass intel network—the shadow ally who delivers the first warnings to Aras."
+    },
+    {
+      "id": "defne_selin",
+      "name": "Defne / Selin",
+      "color": "#D4A017",
+      "faction": "hunters",
+      "spoiler": 0,
+      "img_1026": "assets/img/defne_1026.webp",
+      "img_2026": "assets/img/selin_2026.webp",
+      "title_1026": "Defne — Chronicler's Tower Scribe & Hunter",
+      "title_2026": "Selin — City Gazette Reporter",
+      "appearance": "Sharp-eyed young woman with light brown/golden hair; carries a leather-bound notebook and silver dagger in 1026.",
+      "bio_1026": "Clever scribe and hunter keeping late records at the Dawn Watchers' archive—the start of a thousand-year trail.",
+      "bio_2026": "Defne's descendant and Aras's sole human anchor outside the night world. Uncovers the Crimson Relic's trail in old archives."
+    },
+    {
+      "id": "kaira",
+      "name": "Kaira",
+      "color": "#B0724A",
+      "faction": "werewolves",
+      "spoiler": 0,
+      "img_1026": "assets/img/kaira_1026.webp",
+      "img_2026": "assets/img/kaira_2026.webp",
+      "title_1026": "Iron Pack Leader",
+      "title_2026": "Iron Pack Leader",
+      "appearance": "Strong-built, fierce and proud female werewolf leader with bronze-reddish hair.",
+      "bio_1026": "Holds her pack together at Fog Harbor's Old Shipyard; judges vampires by deeds, never words.",
+      "bio_2026": "Leads her pack along Iron Docks and never forgets how the Crimson Relic poisoned their full-moon bond."
+    },
+    {
+      "id": "mirela",
+      "name": "Mirela",
+      "color": "#2ECC71",
+      "faction": "occult",
+      "spoiler": 2,
+      "img_1026": "assets/img/mirela_1026.webp",
+      "img_2026": "assets/img/mirela_1026.webp",
+      "title_1026": "Ancient Circle Envoy",
+      "title_2026": "Keeper of Emerald Gallery",
+      "appearance": "Mysterious and wise female alchemist/witch draped in emerald-green robes.",
+      "bio_1026": "Oversees alchemy and ancient seal balances from the Emerald Sanctum.",
+      "bio_2026": "Guards the occult archive hidden beneath Emerald Gallery."
+    },
+    {
+      "id": "ozan",
+      "name": "Ozan",
+      "color": "#D9A86C",
+      "faction": "shadow_weave",
+      "spoiler": 0,
+      "img_1026": "assets/img/ozan_1026.webp",
+      "img_2026": "assets/img/ozan_2026.webp",
+      "title_1026": "Guide & Info Broker",
+      "title_2026": "Mortal Info Broker",
+      "appearance": "Warm-smiling, witty mortal ally in a dark coat.",
+      "bio_1026": "Trusted ally who knows the city's hidden paths and caravan routes to the outskirts.",
+      "bio_2026": "Aras's mortal contact in the shadow world; knows every whisper behind closed doors."
+    },
+    {
+      "id": "boran",
+      "name": "Boran",
+      "color": "#8FA4B8",
+      "faction": "vampires",
+      "spoiler": 0,
+      "img_1026": "assets/img/boran_1026.webp",
+      "img_2026": "assets/img/boran_2026.webp",
+      "title_1026": "Honorable Warrior",
+      "title_2026": "Council Security Commander",
+      "appearance": "Broad-shouldered, armored/heavy-coated, stern-eyed, honest and loyal warrior.",
+      "bio_1026": "Heavy warrior defined by honor and loyalty during the Emerald Sanctum and raid events.",
+      "bio_2026": "Security commander torn between honor and orders—a key witness to the execution night."
+    },
+    {
+      "id": "roderik",
+      "name": "Roderik",
+      "color": "#C27D56",
+      "faction": "vampires",
+      "spoiler": 0,
+      "img_1026": "assets/img/roderik_1026.webp",
+      "img_2026": "assets/img/roderik_2026.webp",
+      "title_1026": "Council Strategist",
+      "title_2026": "Chief Council Strategist",
+      "appearance": "Aged, silver-haired, cold and ruthless vampire lord.",
+      "bio_1026": "Voice of the controlling, oppressive wing inside the Founding Council.",
+      "bio_2026": "Cold mastermind behind the Silence Purge since 1340, determined to erase the Time Echo completely."
+    },
+    {
+      "id": "chief_watcher",
+      "name": "Chief Watcher",
+      "color": "#95A5A6",
+      "faction": "hunters",
+      "spoiler": 2,
+      "img_1026": "assets/img/chief_watcher_1026.webp",
+      "img_2026": "assets/img/chief_watcher_1026.webp",
+      "title_1026": "Dawn Watchers Commander",
+      "title_2026": "Legend of the Order",
+      "appearance": "Silver-armored, ruthless commander of the vampire hunter order.",
+      "bio_1026": "Uncompromising commander leading the Silver Night Raid with his silver-armed unit.",
+      "bio_2026": "Historical figure whose name still echoes through Dawn Watchers archives."
+    }
+  ],
+  "skill_branches": [
+    {
+      "id": "telkin",
+      "name": "Suggestion",
+      "color": "#c44dff",
+      "desc": "Shadow art that bends minds, lies, and memory.",
+      "skills": [
+        {
+          "tier": 1,
+          "cost": 1,
+          "spoiler": 0,
+          "name": "Whisper",
+          "short": "Senses lies; +1 Suggestion Die."
+        },
+        {
+          "tier": 2,
+          "cost": 1,
+          "spoiler": 0,
+          "name": "Misty Memory",
+          "short": "Erases witness memories; protects The Veil."
+        },
+        {
+          "tier": 3,
+          "cost": 2,
+          "spoiler": 2,
+          "name": "Puppet String",
+          "short": "Bends strong wills; +2 Suggestion Dice."
+        },
+        {
+          "tier": 4,
+          "cost": 3,
+          "spoiler": 2,
+          "name": "Shadow Circle",
+          "short": "Shapes crowd perception; lowers alert."
+        },
+        {
+          "tier": 5,
+          "cost": 4,
+          "spoiler": 2,
+          "name": "Mind Architecture",
+          "short": "MASTER: Rewrites Council and hunter ranks."
+        }
+      ]
+    },
+    {
+      "id": "kan",
+      "name": "Crimson Vein",
+      "color": "#d93848",
+      "desc": "Raw predation of blood: instinct, resilience, ancient authority.",
+      "skills": [
+        {
+          "tier": 1,
+          "cost": 1,
+          "spoiler": 0,
+          "name": "Hunter's Instinct",
+          "short": "Senses ambushes; Flawless Hunt (+35 Blood)."
+        },
+        {
+          "tier": 2,
+          "cost": 1,
+          "spoiler": 0,
+          "name": "Blood Armor",
+          "short": "Absorbs lethal blows; +1 Die."
+        },
+        {
+          "tier": 3,
+          "cost": 2,
+          "spoiler": 2,
+          "name": "Ancient Decree",
+          "short": "Silences a room with blood authority; +2 Dice."
+        },
+        {
+          "tier": 4,
+          "cost": 3,
+          "spoiler": 2,
+          "name": "Crimson Storm",
+          "short": "Absolute supremacy in True Nature clashes."
+        },
+        {
+          "tier": 5,
+          "cost": 4,
+          "spoiler": 2,
+          "name": "Blood Sovereign",
+          "short": "MASTER: Daywalking + Critical Crack (1) immunity."
+        }
+      ]
+    },
+    {
+      "id": "yanki",
+      "name": "Time Echo",
+      "color": "#5cd6ff",
+      "desc": "Fissures of fate left in Aras by an erased timeline.",
+      "skills": [
+        {
+          "tier": 1,
+          "cost": 1,
+          "spoiler": 0,
+          "name": "Déjà Vu Rift",
+          "short": "Foresight dialogue; Strain -22 balance."
+        },
+        {
+          "tier": 2,
+          "cost": 1,
+          "spoiler": 0,
+          "name": "Broken Second",
+          "short": "Second chance in critical bargains; +1 Die."
+        },
+        {
+          "tier": 3,
+          "cost": 2,
+          "spoiler": 2,
+          "name": "Seal Reading",
+          "short": "Decodes Crimson Relic ciphers; +2 Dice."
+        },
+        {
+          "tier": 4,
+          "cost": 3,
+          "spoiler": 2,
+          "name": "Time Anchor",
+          "short": "Halves Strain cost; Paradox shield."
+        },
+        {
+          "tier": 5,
+          "cost": 4,
+          "spoiler": 2,
+          "name": "Sealbearer of Time",
+          "short": "MASTER: Rewind Relic Die + True Timeline."
+        }
+      ]
+    }
+  ],
+  "comics": [
+    {
+      "issue": "Issue 1",
+      "title": "The Shattered Seal (Prologue)",
+      "status": "Ready",
+      "pages": 13,
+      "spoiler": 0,
+      "file": "assets/comics/sayi1.pdf",
+      "desc": "Final night of the Silence Purge in 2026 Corvina, the shattering of the Crimson Relic, and the fall into 1026."
+    },
+    {
+      "issue": "Issue 2",
+      "title": "First Nights & The Crimson Ball",
+      "status": "Ready",
+      "pages": null,
+      "spoiler": 1,
+      "file": "assets/comics/sayi2.pdf",
+      "desc": "Awakening in Stone Vault, Velvet Manor, Cistern Bazaar, Chronicler's Tower, and the Crimson Founding Ball."
+    },
+    {
+      "issue": "Issue 3",
+      "title": "Silver Night Raid & Full Moon Finale",
+      "status": "Ready",
+      "pages": null,
+      "spoiler": 2,
+      "file": "assets/comics/sayi3.pdf",
+      "desc": "Old Shipyard and Emerald Sanctum alliances, the Silver Night Raid, and the Full Moon Altar showdown."
+    }
+  ]
+}

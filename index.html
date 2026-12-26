@@ -3,63 +3,67 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Eternity in Vain — Corvina Evren Kodeksi</title>
-  <meta name="description" content="Pale Lantern Studios yapımı Eternity in Vain için 1026/2026 çağ geçişli ve spoiler kalkanlı evren wiki'si." />
+  <title>Eternity in Vain - Viki</title>
+  <link rel="icon" type="image/png" href="assets/img/favicon.png" />
+  <link rel="shortcut icon" href="favicon.ico" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,600;0,700;1,400&family=Cormorant+Garamond:wght@600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,600;0,700;1,400&family=Cormorant+Garamond:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header class="site-header">
-    <div class="header-inner">
-      <div class="brand brand-row">
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
         <img src="assets/img/logo_eiv.webp" alt="Eternity in Vain" class="brand-logo" />
-        <div>
-          <span class="studio-badge"><img src="assets/img/logo_pale_lantern.webp" alt="Pale Lantern Studios" class="studio-icon" />PALE LANTERN STUDIOS</span>
-          <h1>ETERNITY IN VAIN</h1>
-          <p id="eraTagline" class="tagline">Corvina Evren Kodeksi</p>
+        <span class="studio-badge">
+          <img src="assets/img/logo_pale_lantern.webp" alt="Pale Lantern Studios" class="studio-icon" />
+          PALE LANTERN STUDIOS
+        </span>
+        <h1>ETERNITY IN VAIN</h1>
+      </div>
+
+      <div class="sidebar-controls">
+        <div class="control-group">
+          <span class="control-label" id="langLabel">Dil / Language</span>
+          <div class="segmented" role="group">
+            <button type="button" class="seg-btn active" data-lang-btn="tr">TR</button>
+            <button type="button" class="seg-btn" data-lang-btn="en">EN</button>
+          </div>
+        </div>
+
+        <div class="control-group">
+          <span class="control-label" id="eraLabel">Çağ</span>
+          <div class="segmented" role="group">
+            <button type="button" class="seg-btn active" data-era-btn="1026" id="eraBtn1026">1026 • Kadim</button>
+            <button type="button" class="seg-btn" data-era-btn="2026" id="eraBtn2026">2026 • Modern</button>
+          </div>
+        </div>
+
+        <div class="control-group">
+          <label class="control-label" for="spoilerSelect" id="spoilerLabel">Spoiler Kalkanı</label>
+          <select id="spoilerSelect" class="sidebar-select"></select>
         </div>
       </div>
 
-      <div class="controls">
-        <div class="era-toggle" role="group" aria-label="Çağ Seçimi">
-          <button type="button" class="era-btn active" data-era-btn="1026">1026 • Kadim</button>
-          <button type="button" class="era-btn" data-era-btn="2026">2026 • Modern</button>
-        </div>
+      <nav class="side-nav" id="sideNav" role="tablist"></nav>
 
-        <label class="spoiler-control">
-          <span>Spoiler Kalkanı</span>
-          <select id="spoilerSelect" aria-label="Spoiler seviyesi">
-            <option value="0">Önsöz & Temel (Güvenli)</option>
-            <option value="1">Perde I: Gece 1–3</option>
-            <option value="2">Perde I: Tamamı (Gece 1–7)</option>
-          </select>
-        </label>
-      </div>
+      <footer class="sidebar-footer">
+        <p class="footer-brand">
+          <img src="assets/img/logo_pale_lantern.webp" alt="Pale Lantern Studios" class="studio-icon" />
+          <span>Pale Lantern Studios • v0.5.0</span>
+        </p>
+      </footer>
+    </aside>
+
+    <div class="main-wrap">
+      <header class="topbar">
+        <p id="eraTagline" class="tagline"></p>
+        <input id="searchInput" type="search" class="search-box" />
+      </header>
+      <main id="contentArea" class="content-area"></main>
     </div>
-
-    <div class="nav-wrap">
-      <nav class="tabs" role="tablist">
-        <button class="tab active" data-tab="overview">Genel & Mekanikler</button>
-        <button class="tab" data-tab="characters">Karakterler</button>
-        <button class="tab" data-tab="locations">Mekânlar</button>
-        <button class="tab" data-tab="factions">Gruplar</button>
-        <button class="tab" data-tab="comics">Çizgi Romanlar</button>
-      </nav>
-      <input id="searchInput" type="search" class="search-box" placeholder="Kodekste ara (ör. Nyx, Örtü, Sarnıç)..." />
-    </div>
-  </header>
-
-  <main class="container">
-    <section id="contentArea" class="content-area"></section>
-  </main>
-
-  <footer class="site-footer">
-    <p class="footer-brand"><img src="assets/img/logo_pale_lantern.webp" alt="Pale Lantern Studios" class="studio-icon" />Eternity in Vain • Pale Lantern Studios • Playtest v0.5.0</p>
-    <p class="footer-note">İpuçlarını açmak veya ileri bölümleri görmek için üstteki <strong>Spoiler Kalkanı</strong> menüsünü kullanabilirsin.</p>
-  </footer>
-
+  </div>
   <script src="app.js"></script>
 </body>
 </html>
