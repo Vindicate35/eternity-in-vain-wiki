@@ -841,8 +841,10 @@ html[data-era="2026"] .tl-item {
   cursor: zoom-out;
 }
 .eiv-lightbox img {
-  max-width: 92vw;
-  max-height: 82vh;
+  width: min(92vw, 1500px);
+  height: auto;
+  max-height: 84vh;
+  object-fit: contain;
   border: 1px solid var(--accent);
   box-shadow: 0 20px 60px rgba(0, 0, 0, 0.85);
 }
